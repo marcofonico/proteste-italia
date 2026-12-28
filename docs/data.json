@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:53",
+ "updated": "2026-12-28T01:21",
  "sources": [
   [
    "CGIL · calendario scioperi 12–18 ott",
@@ -21123,20 +21123,12 @@
    "t": "Il piccolo Vikrambir viene alla luce e salva il punto nascita: sono 500 i parti, il presidio non chiuderà"
   },
   {
-   "id": "e-2026-12-21-in-sciopero-i-lavoratori-dei-supermercati-gs",
-   "t": "In sciopero i lavoratori dei supermercati GS"
-  },
-  {
    "id": "e-2026-12-21-ascoli-gli-ambulanti-alla-tradizionale-manifestaz",
    "t": "Ascoli, gli ambulanti alla tradizionale manifestazione: «Bene gli acquisti alla Fiera di Natale ma si spende meno»"
   },
   {
    "id": "e-2026-12-21-la-protesta-dei-padri-separati-a-milano",
    "t": "La protesta dei padri separati a Milano"
-  },
-  {
-   "id": "e-2026-12-21-la-protesta-contro-le-chiusure-nei-week-end-dei-c",
-   "t": "La protesta contro le chiusure nei week end dei centri commerciali"
   },
   {
    "id": "e-2026-12-21-roma-la-curva-sud-protesta-sotto-la-sede-dell-aia",
@@ -21171,12 +21163,16 @@
    "t": "Sulla bufalina nessun segnale, ancora proteste e domani gli allevatori fanno il ‘funerale’"
   },
   {
-   "id": "e-2026-12-21-scontri-a-beirut-un-morto-e-tre-feriti-durante-un",
-   "t": "Scontri a Beirut: un morto e tre feriti durante una protesta di Hezbollah contro il governo"
-  },
-  {
    "id": "e-2026-12-21-sovraffollamento-e-disagi-protesta-dei-detenuti-n",
    "t": "Sovraffollamento e disagi, protesta dei detenuti nel carcere di Enna"
+  },
+  {
+   "id": "e-2026-12-21-sciopero-dei-lavoratori-ex-carrefour",
+   "t": "Sciopero dei lavoratori ex Carrefour"
+  },
+  {
+   "id": "e-2026-12-21-sciopero-di-un-ora-alla-hp-composites-i-sindacati",
+   "t": "Sciopero di un'ora alla Hp Composites. I sindacati: \"Vogliamo certezze sul futuro\""
   },
   {
    "id": "e-2026-12-21-riapre-la-biblioteca-quarticciolo-dopo-i-lavori-f",
@@ -21197,10 +21193,6 @@
   {
    "id": "e-2026-12-21-israele-cresce-la-protesta-contro-netanyahu",
    "t": "Israele, cresce la protesta contro Netanyahu"
-  },
-  {
-   "id": "e-2026-12-21-tutte-le-news-su-manifestazione",
-   "t": "Tutte le news su manifestazione"
   },
   {
    "id": "e-2026-12-21-india-protestano-parenti-dei-minatori-intrappolat",
@@ -21235,10 +21227,6 @@
    "t": "Netanyahu accusa il governo israeliano di aver bloccato un attacco all'Iran contro lo sviluppo di \"armi di distruzione di massa\". Yashar: \"Bugie e falsità\""
   },
   {
-   "id": "e-2026-12-21-pagatela-voi-la-vostra-crisi-in-sciopero-anche-co",
-   "t": "«Pagatela voi la vostra crisi» In sciopero anche Cobas, Cub e Sdl"
-  },
-  {
    "id": "e-2026-12-21-prezzo-dell-idroelettrico-la-decisione-che-ha-fat",
    "t": "Prezzo dell'idroelettrico, la decisione che ha fatto litigare il centrodestra: quanto scendono davvero le bollette e perché le Regioni protestano"
   },
@@ -21257,6 +21245,22 @@
   {
    "id": "e-2026-12-21-i-musei-civici-soffocano-presidio-dei-lavoratori-",
    "t": "I Musei civici \"soffocano\", presidio dei lavoratori sotto Palazzo Vecchio. Il Comune: \"Interventi a maggio 2027\"\\ VIDEO"
+  },
+  {
+   "id": "e-2026-12-21-la-protesta-contro-le-chiusure-nei-week-end-dei-c",
+   "t": "La protesta contro le chiusure nei week end dei centri commerciali"
+  },
+  {
+   "id": "e-2026-12-21-scontri-a-beirut-un-morto-e-tre-feriti-durante-un",
+   "t": "Scontri a Beirut: un morto e tre feriti durante una protesta di Hezbollah contro il governo"
+  },
+  {
+   "id": "e-2026-12-21-tutte-le-news-su-manifestazione",
+   "t": "Tutte le news su manifestazione"
+  },
+  {
+   "id": "e-2026-12-21-pagatela-voi-la-vostra-crisi-in-sciopero-anche-co",
+   "t": "«Pagatela voi la vostra crisi» In sciopero anche Cobas, Cub e Sdl"
   },
   {
    "id": "e-2026-12-21-auto-sul-marciapiede-bloccato-con-la-carrozzina-i",
@@ -21305,10 +21309,6 @@
   {
    "id": "e-2026-12-21-centinaia-di-persone-in-piazza-a-sostegno-dello-s",
    "t": "Centinaia di persone in piazza a sostegno dello sciopero delle lavoratrici in appalto dei musei pratesi – ASCOLTA"
-  },
-  {
-   "id": "e-2026-12-21-sciopero-di-un-ora-alla-hp-composites-i-sindacati",
-   "t": "Sciopero di un'ora alla Hp Composites. I sindacati: \"Vogliamo certezze sul futuro\""
   },
   {
    "id": "e-2026-12-21-prezzo-basso-latte-buttato-a-terra-nuova-mobilita",
@@ -21447,10 +21447,6 @@
    "t": "Brindisi, gli stalli bianchi diventano blu: monta la protesta dei pendolari"
   },
   {
-   "id": "e-2026-12-22-crotone-si-insedia-il-nuovo-questore-marino-prest",
-   "t": "Crotone, si insedia il nuovo questore Marino. «Presto il presidio di Cirò Marina». Sui migranti: «Mai scelte avventate» - VIDEO"
-  },
-  {
    "id": "e-2026-12-22-dalle-feste-ai-vaccini-le-farmacie-presidio-conti",
    "t": "Dalle feste ai vaccini,le farmacie presidio continuo"
   },
@@ -21500,7 +21496,7 @@
   },
   {
    "id": "e-2026-12-22-caos-voli-rischio-scioperi-a-natale-tutte-le-date",
-   "t": "Caos voli, rischio scioperi a Natale: tutte le date"
+   "t": "“Caos voli!”. Rischio scioperi a Natale: tutte le date"
   },
   {
    "id": "e-2026-12-22-solidariet-ai-rider-spagnoli-in-sciopero-a-natale",
@@ -21523,12 +21519,16 @@
    "t": "Daico vuole chiudere, sciopero e sit-in dei 35 lavoratori"
   },
   {
-   "id": "e-2026-12-22-il-sindacato-degli-operai-stradali-elie-radu-orga",
-   "t": "Il Sindacato degli Operai Stradali „Elie Radu” organizza proteste a Bucarest e in diverse contee, chiedendo l’indicizzazione degli stipendi in base all’inflazione"
-  },
-  {
    "id": "e-2026-12-22-sciopero-generale-e-mobilitazione-contro-il-riarm",
    "t": "Sciopero generale e mobilitazione contro il riarmo, due cortei a Firenze. Cgil: 'In piazza 70mila persone'"
+  },
+  {
+   "id": "e-2026-12-22-crotone-si-insedia-il-nuovo-questore-marino-prest",
+   "t": "Crotone, si insedia il nuovo questore Marino. «Presto il presidio di Cirò Marina». Sui migranti: «Mai scelte avventate» - VIDEO"
+  },
+  {
+   "id": "e-2026-12-22-il-sindacato-degli-operai-stradali-elie-radu-orga",
+   "t": "Il Sindacato degli Operai Stradali „Elie Radu” organizza proteste a Bucarest e in diverse contee, chiedendo l’indicizzazione degli stipendi in base all’inflazione"
   },
   {
    "id": "e-2026-12-22-tumore-al-seno-scoperto-il-microrna-dietro-le-met",
@@ -21575,8 +21575,8 @@
    "t": "Tunisia: i giovani medici proclamano uno sciopero nazionale il 21 e 22 dicembre"
   },
   {
-   "id": "e-2026-12-23-sciopero-del-23-dicembre-anche-a-pollein-per-i-pu",
-   "t": "Sciopero del 23 dicembre anche a Pollein per i punti vendita a gestione GS, ex Carrefour"
+   "id": "e-2026-12-23-ex-carrefour-sciopero-in-tangenziale-ovest-per-sa",
+   "t": "Ex Carrefour, sciopero in Tangenziale Ovest per salari e futuro"
   },
   {
    "id": "e-2026-12-23-incidente-in-a22-traffico-bloccato-in-corsia-nord",
@@ -21647,6 +21647,10 @@
    "t": "Lotito, sciopero dei tifosi? Parlano i risultati, non é problema mio..."
   },
   {
+   "id": "e-2026-12-23-i-ragazzi-violenti-incitati-da-netanyahu-l-ex-pre",
+   "t": "I ragazzi violenti incitati da Netanyahu. L’ex premier appicca il fuoco della protesta mentre Eisenkot incontra Trump"
+  },
+  {
    "id": "e-2026-12-23-brindisi-manifestazione-regionale-contro-il-genoc",
    "t": "Brindisi, manifestazione regionale contro il genocidio, gli affari e la complicità con Israele"
   },
@@ -21663,10 +21667,6 @@
    "t": "Scioperi aerei settembre 2026: date e fasce garantite"
   },
   {
-   "id": "e-2026-12-23-il-portogallo-stabilisce-i-servizi-minimi-per-lo-",
-   "t": "Il Portogallo stabilisce i servizi minimi per lo sciopero delle compagnie aeree di Capodanno"
-  },
-  {
    "id": "e-2026-12-23-banca-ifis-cessione-npl-a-firenze-i-sindacati-chi",
    "t": "Banca Ifis, cessione Npl a Firenze: i sindacati chiedono garanzie sull'occupazione"
   },
@@ -21675,12 +21675,12 @@
    "t": "Air Campania, sciopero di otto ore e presidio alla Regione: disagi e cancellazioni"
   },
   {
-   "id": "e-2026-12-23-sale-su-una-gru-di-30-metri-per-protesta-sono-sen",
-   "t": "Sale su una gru di 30 metri per protesta: «Sono senza stipendio da mesi»"
+   "id": "e-2026-12-23-il-portogallo-stabilisce-i-servizi-minimi-per-lo-",
+   "t": "Il Portogallo stabilisce i servizi minimi per lo sciopero delle compagnie aeree di Capodanno"
   },
   {
-   "id": "e-2026-12-23-i-ragazzi-violenti-incitati-da-netanyahu-l-ex-pre",
-   "t": "I ragazzi violenti incitati da Netanyahu. L’ex premier appicca il fuoco della protesta mentre Eisenkot incontra Trump"
+   "id": "e-2026-12-23-sale-su-una-gru-di-30-metri-per-protesta-sono-sen",
+   "t": "Sale su una gru di 30 metri per protesta: «Sono senza stipendio da mesi»"
   },
   {
    "id": "e-2026-12-23-israele-medici-in-sciopero-contro-le-violenze-e-i",
@@ -21767,6 +21767,10 @@
    "t": "Caos sui binari, protesta in Sardegna: «Troppi disagi, Trenitalia riveda gli orari»"
   },
   {
+   "id": "e-2026-12-24-fiumicino-l-ira-dei-passeggeri-bloccati-in-aeropo",
+   "t": "Fiumicino, l'ira dei passeggeri bloccati in aeroporto: \"Chiamiamo i carabinieri\""
+  },
+  {
    "id": "e-2026-12-24-vallerotonda-il-corteo-con-le-bare-di-arianna-e-o",
    "t": "Vallerotonda, il corteo con le bare di Arianna e Ornella raggiunge la chiesa per i funerali"
   },
@@ -21807,12 +21811,12 @@
    "t": "A un anno dagli arresti, la solidarietà con i prigionieri politici palestinesi non si ferma. Domenica corteo a Milano."
   },
   {
-   "id": "e-2026-12-24-sono-stati-annunciati-scioperi-della-metropolitan",
-   "t": "Sono stati annunciati scioperi della metropolitana per la notte di Capodanno"
-  },
-  {
    "id": "e-2026-12-24-spagna-sciopero-dei-rider-a-natale-ferma-glovo-ub",
    "t": "Spagna, sciopero dei rider a Natale ferma Glovo, Uber Eats e Just Eat e minaccia Capodanno"
+  },
+  {
+   "id": "e-2026-12-24-sono-stati-annunciati-scioperi-della-metropolitan",
+   "t": "Sono stati annunciati scioperi della metropolitana per la notte di Capodanno"
   },
   {
    "id": "e-2026-12-24-protesta-autotrasportatori-fuori-controllo-la-gra",
@@ -21863,10 +21867,6 @@
    "t": "Gerusalemme, idranti contro i manifestanti antigovernativi"
   },
   {
-   "id": "e-2026-12-25-spagna-sciopero-dei-rider-a-natale-ferma-glovo-ub",
-   "t": "Spagna, sciopero dei rider a Natale ferma Glovo, Uber Eats e Just Eat e minaccia Capodanno"
-  },
-  {
    "id": "e-2026-12-25-manovra-2027-incentivi-potenziati-bonus-mamme-rin",
    "t": "Manovra 2027: incentivi potenziati, bonus mamme rinnovato e nuove detassazioni per rilanciare occupazione e salari"
   },
@@ -21883,12 +21883,16 @@
    "t": "Sciopero mezzi pubblici gennaio 2027: bus, tram, metro e fasce garantite in Italia"
   },
   {
-   "id": "e-2026-12-25-oggi-lo-sciopero-il-corteo-parte-alle-9-da-san-fa",
-   "t": "Oggi lo sciopero. Il corteo parte alle 9 da San Faustino"
+   "id": "e-2026-12-25-sciopero-10mila-in-piazza-corteo-pacifico-tra-ban",
+   "t": "Sciopero, 10mila in piazza: corteo pacifico tra bandiere e striscioni"
   },
   {
    "id": "e-2026-12-25-chiusura-henkel-anche-quadrini-al-presidio-dei-la",
    "t": "Chiusura Henkel, anche Quadrini al presidio dei lavoratori a Ferentino"
+  },
+  {
+   "id": "e-2026-12-25-spagna-sciopero-dei-rider-a-natale-ferma-glovo-ub",
+   "t": "Spagna, sciopero dei rider a Natale ferma Glovo, Uber Eats e Just Eat e minaccia Capodanno"
   },
   {
    "id": "e-2026-12-25-salvato-l-alpinista-bloccato-sul-cervino-recupera",
@@ -21917,10 +21921,6 @@
   {
    "id": "e-2026-12-25-il-tar-impone-di-istituire-il-parco-degli-iblei-d",
    "t": "Il Tar impone di istituire il Parco degli Iblei dopo quasi 20 anni di attesa. E la destra prova a ridurne l’estensione"
-  },
-  {
-   "id": "e-2026-12-26-l-ultimatum-di-eisenkot-hamas-disarmi-in-4-mesi-o",
-   "t": "L’ultimatum di Eisenkot: “Hamas disarmi in 4 mesi o attaccheremo Gaza”"
   },
   {
    "id": "e-2026-12-26-netanyahu-il-governo-eisenkot-una-dittatura-come-",
@@ -21959,8 +21959,12 @@
    "t": "Spagna, autisti verso lo sciopero a oltranza per conquistare la pensione anticipata"
   },
   {
-   "id": "e-2026-12-26-scioperi-gennaio-2027-26-agitazioni-tra-treni-e-v",
-   "t": "Scioperi gennaio 2027, 26 agitazioni tra treni e voli"
+   "id": "e-2026-12-26-scioperi-gennaio-2027-le-26-date-tra-treni-voli-e",
+   "t": "Scioperi gennaio 2027, le 26 date tra treni, voli e bus"
+  },
+  {
+   "id": "e-2026-12-26-l-ultimatum-di-eisenkot-hamas-disarmi-in-4-mesi-o",
+   "t": "L’ultimatum di Eisenkot: “Hamas disarmi in 4 mesi o attaccheremo Gaza”"
   },
   {
    "id": "e-2026-12-26-viola-mercurio-le-molte-ragioni-di-una-protesta-g",
@@ -21995,10 +21999,6 @@
    "t": "\"Babbo Natale non esiste, Gesù sì\", le parole del parroco a messa e la protesta dei genitori"
   },
   {
-   "id": "e-2026-12-27-franck-sauz-e-ha-un-altra-vita-mistero-risolto-e-",
-   "t": "Franck Sauzée ha un’altra vita, mistero risolto e preoccupazioni cancellate in Francia: cosa fa oggi l’ex calciatore"
-  },
-  {
    "id": "e-2026-12-27-mobilitazione-alla-barco-il-piano-della-direzione",
    "t": "Mobilitazione alla Barco. Il piano della direzione non piace ai sindacati"
   },
@@ -22013,6 +22013,10 @@
   {
    "id": "e-2026-12-27-scontri-e-tensione-alle-proteste-a-tel-aviv-caric",
    "t": "Scontri e tensione alle proteste a Tel Aviv, carica la polizia a cavallo"
+  },
+  {
+   "id": "e-2026-12-27-taglio-dei-pini-in-via-cagliari-la-protesta-corre",
+   "t": "Taglio dei pini in via Cagliari, la protesta corre sul Web: “Lasciate post-it sui tronchi”"
   },
   {
    "id": "e-2026-12-27-taggia-atti-vandalici-al-parcheggio-quart-la-prot",
@@ -22035,10 +22039,6 @@
    "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\""
   },
   {
-   "id": "e-2026-12-27-inceneritore-di-gioia-tauro-i-portuali-sul-tornan",
-   "t": "Inceneritore di Gioia Tauro, i portuali SUL tornano alla mobilitazione contro il raddoppio"
-  },
-  {
    "id": "e-2026-12-27-indagati-per-la-manifestazione-anti-eolico-l-atti",
    "t": "Indagati per la manifestazione anti-eolico, l’attivista: «Violata la libertà di protestare»"
   },
@@ -22059,12 +22059,28 @@
    "t": "Nuovo sciopero dei treni in arrivo a gennaio: stop di 24 ore dopo le feste"
   },
   {
+   "id": "e-2026-12-27-la-legge-anti-sciopero-colpisce-anche-la-logistic",
+   "t": "La legge anti-sciopero colpisce anche la logistica: coordiniamoci contro la repressione"
+  },
+  {
+   "id": "e-2026-12-27-franck-sauz-e-ha-un-altra-vita-mistero-risolto-e-",
+   "t": "Franck Sauzée ha un’altra vita, mistero risolto e preoccupazioni cancellate in Francia: cosa fa oggi l’ex calciatore"
+  },
+  {
+   "id": "e-2026-12-27-inceneritore-di-gioia-tauro-i-portuali-sul-tornan",
+   "t": "Inceneritore di Gioia Tauro, i portuali SUL tornano alla mobilitazione contro il raddoppio"
+  },
+  {
    "id": "e-2026-12-27-cuba-sotto-pressione-accademici-e-ricercatori-ita",
    "t": "Cuba sotto pressione, accademici e ricercatori italiani partono con valigie di farmaci: “Pronti a fare da scudi umani”"
   },
   {
    "id": "e-2026-12-27-usa-cuba-gli-abitanti-dell-isola-tra-calma-e-preo",
    "t": "Usa-Cuba, gli abitanti dell'isola tra calma e preoccupazione"
+  },
+  {
+   "id": "e-2026-12-28-pace-e-disarmo-il-208-presidio-a-la-spezia-il-28-",
+   "t": "Pace e Disarmo, il 208° presidio a La Spezia il 28 dicembre: «Le armi passano dai porti»"
   },
   {
    "id": "e-2026-12-29-il-29-dicembre-l-evento-corteo-funebre-a-napoli-l",
@@ -22099,8 +22115,8 @@
    "t": "Sciopero aerei il 15 gennaio 2027: stop di 24 ore del personale ENAV"
   },
   {
-   "id": "e-2027-01-20-sciopero-treni-italia-19-20-gennaio-2027-orari-e-",
-   "t": "Sciopero treni Italia 19-20 gennaio 2027: orari e garanzie"
+   "id": "e-2027-01-20-sciopero-treni-gennaio-2027-date-rfi-19-20-gennai",
+   "t": "Sciopero treni gennaio 2027: date, RFI, 19-20 gennaio, Sicilia e garantiti"
   },
   {
    "id": "e-2027-01-31-la-guerriglia-era-il-vero-scopo-del-corteo-del-31",
@@ -103893,6 +103909,10 @@
     ],
     [
      "l'occupazione",
+     "temi"
+    ],
+    [
+     "lasciate",
      "temi"
     ],
     [
@@ -230662,7 +230682,7 @@
      "temi"
     ],
     [
-     "pace",
+     "pace disarmo",
      "temi"
     ]
    ],
@@ -242155,6 +242175,10 @@
     ],
     [
      "energia",
+     "temi"
+    ],
+    [
+     "passano",
      "temi"
     ],
     [
@@ -254479,6 +254503,10 @@
     }
    ],
    "terms": [
+    [
+     "l'ira",
+     "temi"
+    ],
     [
      "londra",
      "temi"
@@ -267158,23 +267186,15 @@
    ],
    "terms": [
     [
-     "10mila",
+     "10mila piazza",
      "temi"
     ],
     [
-     "bandiere",
+     "bandiere striscioni",
      "temi"
     ],
     [
-     "pacifico",
-     "temi"
-    ],
-    [
-     "piazza",
-     "temi"
-    ],
-    [
-     "striscioni",
+     "pacifico bandiere",
      "temi"
     ]
    ],
@@ -302940,168 +302960,6 @@
   },
   {
    "d": "2026-12-21",
-   "t": "Sciopero",
-   "h": "Lavoro",
-   "r": "Liguria",
-   "l": "Genova",
-   "a": "lavoratori",
-   "x": "In sciopero i lavoratori dei supermercati GS",
-   "m": [
-    "lavorator",
-    "sindacat",
-    "salari",
-    "vertenza"
-   ],
-   "o": "In sciopero i lavoratori dei supermercati GS    RaiNews",
-   "s": [
-    29,
-    31,
-    38,
-    53,
-    75,
-    134,
-    175,
-    455,
-    508,
-    1136
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Lavoratori ancora in sciopero e sindacati a caccia di risposte: è la settimana decisiva per il futuro di The Italian Sea Group",
-     "o": "La Nazione",
-     "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWHRkNk1SZFd0Z1RobWJ0MUxVcDA5Y2RZeE52Y1N4YnlmZkFUeHBoMm1iV3VjTkFJYlZWeWhxQ1FRM0xPZVRlX1BXTDd2cWs5SUdrUGlNTFJuSGd5Ym0zRlowWURWdVVKdlhmQXBhRmxVTldWSFZfZ2hia3N1dElqVWl3NzFiZXFHbXhtdEFKdUVMSDZuVEtqMHA4WlY1STI0TUJqVmY4NnRGZWF3b1hUdEw4MEpfc3ZoTjlFN0pHV3R3OWFvbGN1YnNoMGtnMXRQUElMZS10dFpvekg3V1l0QjNpWmNxQlh2ZW5wUG9tTW1YNXFKYVJHQkRYcEVzamZTZ1pV?oc=5",
-     "d": "2026-12-21"
-    },
-    {
-     "t": "Sciopero di un'ora alla Hp Composites. I sindacati: \"Vogliamo certezze sul futuro\"",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNc2ZUSXdzaVc3M2psMWVrTW95RWlBSVR0a3FURzNBa01aQ3pxWU5Tc2tqV0dIZFVQRFdoVDVTMW1CQ051LVN5dHljRThTWnpOYm52M21PMFdyWTREQXFnM1FFMVJ4MHFwOFFKN2JWdkZEV0NHRkhCcmZGREtXblhQMzl3VTRLUmNETHl6dEVCOF9LdzdZdFlfUmNaOHBxOEhTMXlIQ29LQWY2dm9zalZ6RHR6cHdBNHV5MlVDWEVQM2NfblVTS3VjS2FPZFpiNkJNeWpzd3VoSnMxRW56MkVtMjVjbWYwaVJlTnZ6YVBQakdkbEQ0RmFiNHllR2xPVTDSAYQCQVVfeXFMUGlPYnZpbFh5OHg3R2ZJVXZ1U1lHWmx5bXRtcnlTQ21veUtQazhtZ0tacW9LNE1mQkhWMUk5MU5xYmozVWRiNFJHcVd4SFhva0U2TDl6TWNtZXZZU2hNaXExaHg2Q3pyOEttTjFZdTBKMkM2VnFwQ3RHNG05NUxockdQRHlMTmVXbzdXS2llNFFPZ3Q1eG5DUzdhMG5FQzJ3M3BGNThxaVBLZ3VMRVotZ25JbUZhZ3JWcC00WjJyYW5DUXFyaEJKc0tBWi0zYS1heGNKSWhKenBhUFRub1JOeTZZQ1dPaUdxdk5XYzFLQ2RJZjczU1ZDNFY3TlVKR05ZbklZeUg?oc=5",
-     "d": "2026-12-21"
-    },
-    {
-     "t": "Sciopero Gs-Carrefour, lavoratori in protesta davanti al Carosello: cosa chiedono i sindacati",
-     "o": "MilanoToday",
-     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclNRbDRiMXJSbjNHaktxNFpUcTdERVpuYmVDUHdVZWV1RVQ3RVZIbXhMWWpXMl9CMzBHR1NVb1psUVg1UGY2a2JMSklVdnEzYXE5Z1NhMndKSGlaM1NUcUtnejJtaHhwWmFMV2xoSlY3SXNjMkVXZktzVWQ2OTJmOWhRTm83LWozZC14dWhsNktyN1BwZmlObDhkMzZRVndGU21F?oc=5",
-     "d": "2026-12-22"
-    },
-    {
-     "t": "Supermercati, sciopero a due giorni da Natale. A Genova il presidio davanti al Carrefour",
-     "o": "- genovaquotidiana.com",
-     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNkdCajNUUHYxRXZpWm1lYloyM24zeUFNYVFxQkNDb0tib3lWdVVKOWhOdmZ1SFk3NG1nZXB2TFhQaDBvbHFPUUR1LS1yc2RvQ2FiVU9zMjEzaEZvS2QzTnRYcEtPT0dSaDNEYXhydE0wdW1uaTBudXNfblpCenNKLUkxcm4xeFpTSk5ZbWp2UGRkWE1hV0Vpa09OblBjbENOLWc5OExfQlpMVElwTkF4dHgxR1Y4VXFEX25ZeTBSdUp4U21TTkE?oc=5",
-     "d": "2026-12-22"
-    },
-    {
-     "t": "Ex Carrefour, oggi lo sciopero nazionale: quali sono i motivi della protesta",
-     "o": "La Stampa",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZTVuMU9YQkVrczcxUi1rZGhkb3RxWTRQbUNTM3hhOGY2Q3BpSjNYSXNKQ3pKUVBWQnl3VVkwZUhZZ0hNaXJNYjVRQ2UyV2t2TnZod051S2pNQlY2N01oSUhySXpwZWNQeFctMlEzU0k5UDBQazBXNzJYU0hRa2Vna3E2REM0aHN3Zmxvb2daT2RyMmxkSmFpeFJOSWhHcEFaOEdrc0ZLcEtlLTIz?oc=5",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "Ex Carrefour, sciopero in Tangenziale Ovest per salari e futuro",
-     "o": "La Stampa",
-     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOelBVYVdFV1MydUNaWXN6N2UzZUJHdld2VHdrcXBrR25qNjhWVWk5NVFjTElhVENFQ2FaSXc5MTNjVU0tdmlxRVN3c0o0TlJmcFhUeENXZ0dEX0dtT0UxTTZqVjQ3QVNNWHUxU19FSGdnN3VsQlpMdmJ0X3FaNGVuT2hvbFJ0TnM1QnVzSVZpUGF1TmRKZ0JudFBGVHJNSENRdnBEWW9jMnh3T2xIMVd1NUhnODBCRkRKTWhpdERsVDV3MG1RZVpaYk93?oc=5",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "Sciopero nei supermercati a marchio Carrefour. Presidio a Carugate mercoledì 23 dicembre: le ragioni della protesta",
-     "o": "Il Giorno",
-     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BVVJOdjJUSVEzVzVSeXZreU1VWnhTYUFuVUl4LVEtZ3p6aVY5bUlBbEZ3UW01eDRpdU1IOWhxbmh5TFoyMFduMHRHMTQtYU1FdmdnNnBQTWNGNnA5UWRtZVZXR0M3cTIzUW5iOHpqVEJJQW9oQ3c?oc=5",
-     "d": "2026-12-22"
-    },
-    {
-     "t": "Fiorentina, Natale ad alta tensione: la Fiesole prepara la protesta, la squadra stacca per tre giorni",
-     "o": "La Nazione",
-     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04cTdlcDVKbHBncUYxWkc0ZXU3NzUyZVFUMGUwbjZpRjQ5NzJobHZGVG9sY1dXMVRtbUEtRGdma2hWQ0VJem9mS2FHUnVwZUJQNmJQZzFrZ3N3a0pLbHhFS0t6SnhIR2hCQ3llazZRcDg5aUtjSFppWTZFUVRZd3M?oc=5",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "Sciopero dei dipendenti dei supermercati Carrefour acquisiti da New Princes",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQXAtMHhLUmZtaDhvc1FucnNvaVNzMFlVaDJjQ3FkVW5veDN1UF9COXpuMnhtdTg2Y0dGZER5ZFpWNS1iUHlXWGQ2OUhIeXBqNFhYeE1TNV9TY0VHeU50ZnNZTklfS1c3eDUwX0FLX05sdkJFZHBieUtRM19mMFZwdUNFc0NTZDUyZlRaNGdPTGc5TVdOMkVyMmJ2VHRFN3hGYlJULUtJclozOU1DTjhtVjRkUzRVQl95RWpEdHBOMDdQd1hyRVZxLXBfR3RUZW45VFRlZ2xSTUJxVGY0SlROTmZTczJmUWpDd3AxemFtMWdRRG9NMmlHMHViLU5ONTjSAYQCQVVfeXFMUEctRnhVSk01NnZVNWFPenpZTlItOUUxVFYxMEpJLUZMZXpCcUR6QUIzUEJXeW9PN3JraUxTZ3ppcnAzRUFVczlfSE5IMXNYN3l6ckRMUkxRR2JnS3BtdDFkLUhXa0hTeWhLbENIOEFCS2FDTFotaDlJWWlDRjBmVkkwMk13SjlCVGVWazVwbFd0cVJTZnpZSUZab05sdy1GeWRzN1ZzQlZTeU9raWtJVlJMbkN0cmREckJBdWY5elQzVTBQVHFKYzF4NWNzVUkyTnp5aGxHd2VTWHJHRW1Mb1UwLXJOXzlLWDI0bk1YRUtCUWxUN1Vtb3Rmd1hMdjNGeHJ0XzM?oc=5",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "In sciopero i lavoratori dei supermercati GS",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVW1xQ1NhSlZScXhiQ1JtMGZIdUlyRVdRNVRxNF9saVVCQmd4QnpKcld5M0wtLW1QcHhFTGVQN1VMY0RyN0pGODh2cFhLcnRFU1NVSzRhdEhES0VDaHpnbTJnSGZvZnFSTC1pOWlLR0RTcVBlYVdtM01LVWVEZkp1WVRuX1lSc1poQmtoemszenM3S3NBYTlBTXVLa21FX1hMSkRqYXhLRnl6X1IyYUU0RXI5d1RyT2o0SnFxUG9XRDN0RHM3Q252eXR6X0ZMX3E3U3FV0gHYAUFVX3lxTE45Tk04UmtsbWRrVW5qb1NmVFpMbmlGMWoyX3A1T1pjTEctVGFmMHFwZ0FHVjBCY2VkUURJNERPTG80eGp5LXQzMGRzZmlldHFIeURuR2F0Z05tUWF0Mk96aEwxSmpWQUx5OExOWnlJQkc1QTJ4Z3Nab25ORml5MzRULTE0cWtJdk0wZDBCc3plNW9yc3lzRzU2OHZoU21oenp5THpDdmdrOWVVZ0ZWUEJtNFhseFdObEY4Zl82QmdrNUNsSHdDQkkweVMwUHdDTnlKX3VrZ0h0Xw?oc=5",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "Sciopero supermercati Carrefour, lavoratori in piazza a Genova",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdkpURk5fNnRQeEYzQnhpSTlKR1dGZHBpWmhXSzcwQ1U0OENlZmpQVHltVGwtSEFabjhOclBKVzZ0a3JuNEFoeGpCaElSOWZtUDdHcVpXS1pMNmZRMWROWTE4V053V3QzV1MxY0tBRWdsMXBFX1JKTjAycUxaeXZZVjU1aEhqNjNPLTV6bHZFOWZZd2wtYkt2aVBlMVpGOVYwMGwtTXZJLWhsUV9KM2dxSFFhOEVxd1ZaMUNzeUJDWTlDVFBUZjlqeVp4VlRjNmlzTl9zNEZ3c2IzSHc4QWt6T2EwM2lYcGFRemZF0gHwAUFVX3lxTE5pQk1ZT0pISTBlTUtNWXJDMmVYOHVoT0dHRDE3N1Y3dS1NcDFoaTFwZEdyeTBfclpzdVM5UVhzYlNUMzFrQnBwWGhGSzZMR3pZbGZlY0hfT1FnbVhMcE56VjZRMzByZ3pVNmVNeWJ2YzFrb1l0WkFJQ1ZHOU1DQlo3X2NwR1BweE50Q1p1MFQtcEg5UW1mZ3FPYlVlMjlldEZKMkxGbnpRaG1sVVBRRWdDZ3NQdXVXT2U2cGswUTJPZHVBZS1FMllYQVY0dV9iVHltQ1ZpTlREalN2ZkZER1BMSThYUEJRazdsSjR5V3owTQ?oc=5",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "Carrefour, 23 dicembre giornata di sciopero e presidio a Nichelino",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMl94aGhMNnlWMXRrU3ZqWmVhNXFBUjhJU2g0SS1WTms3YjJzTXJVY0JiQ2xkcG5td1Bkdmd1X2Zhc3pOaHlER3hhdWpzZnZNTVdGbC1xZzQ4UmNqQVpva0xhTlZLRXhsVWJSbG9zV2RITGxQazN3SjdNUER1RXRMbW1yYkk5RzNnQVJSWk9rZ0J5NktsWDA3ZE14MWRZTU5TOHBlcTBIWm5nbE9iRXpYU0kzb21XSzRlZmxRMVp1TGNwcnYzLXFrVncxUDEzUmJoSEl1d1JNVFUyWlRRRWZrYXhlZTFjYlFkM3JLSHl3NnAzLTjSAfgBQVVfeXFMT0tVLXpQMVFURXo5VGN2dzgzemJ0blR3ZE1hTGZTWWhuVDlKWWF6c0ZDUGp1ZzV0VzVPVDFVNUtnVWQ5cWlJQ04zb3Z4VTBxVnBrcUd0bWhnbVN6N0tIWWZ6SHU1YnRhVjJYcDlWckxRX1JPN2pCbzF2dkRDTHVVOTNGaTgxWkxkQWVYTjN4WTFoUTFDd2NXSXJoMXFnZUdQbGRNZjVvUzg1eHRlSE1sV19Ga25Rc1RZLWN2QVpfdGNDc0dRZGdOckJ0b0VBYnBqSnpIWThMTTctUVloelFoaVBfaVdiaFRpd2hleVpMdVNFZ1dzQ3JMMUM?oc=5",
-     "d": "2026-12-22"
-    },
-    {
-     "t": "Sciopero del 23 dicembre anche a Pollein per i punti vendita a gestione GS, ex Carrefour",
-     "o": "AostaSera -",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWVBPd3UxWHJqUXhyQWItT0ktS2h3Zl9wTVhlWnRJcnFfRlgyRWVJbXNoNHgxRi0xb2FSVk9xQXg3Z054ZGdtNFVFRnpYMUoybFFUYUtlUzZqRTRpbnREcUNzRHJXSDhpVUxDcUNxS1FvYnJ0YzF1S2R2ZGxNVTZHVEIwUFpnOVR0c25KMWc3R0RrZmRxSnhaNmF3aV9JM0pKMVZJZWZFMHpWZnpBXzJ6SjZ0dUdpNnZDNmkyT2dxSFQ3elE?oc=5",
-     "d": "2026-12-22"
-    },
-    {
-     "t": "Sciopero GS ex Carrefour 23 dicembre: le due versioni",
-     "o": "Capitalist.it",
-     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCd0ZMY2Q1SkdSWGZvUy1mU0xaSVRyTHJ5aGVpaEQyUWJDRkRPNzk3MVVEZFQ3WU1sTnN6ZjhlWFlMSHJWZzB6QUswQV9zSEd6ak4xTko5VTdwWUhkOGZHMElybWpCWjRHRzFv?oc=5",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "Sciopero generale, anche Avellino in piazza: «Qui per la vertenza Irpinia, territorio dimenticato",
-     "o": "Orticalab",
-     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX012ZjQ1NXI4Njdzd2VPN1NhTXN3S2gzV1FIT1FrSjAtVTNyWTJDQWNXQUNNZ3BwdGp1d0hMUThIUFJIUDdOUGtjRHpCRVVFV3l3bVNzZEd6b3dhenF1Q3NXS3F5NFdSckNDVTktLXlRNFVoelBCNW5oUGhqZTBwbEN0d3U3VlJBYjNOUkFjWFhuR2ZCUE5SajFQN1N4QmpEOGQ4WmJIWU5VaU8zUkpsdGZYVjU1WXoxY1E?oc=5",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "GS ex Carrefour, sciopero nazionale dei lavoratori: nel Torinese annunciato un presidio a Nichelino",
-     "o": "TorinoToday",
-     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORWtYZzhqNEszclNlcTQ1cVM5SThkM0FHSEtpUjIzNkpoZUlfYXRzR3kyWnFJbEJYb0ttbDVCb2pvMDI5bmVFcEM5N1BtV2NiUXF5eFhCeGxyamlURXB3WlBORml4Vm0zVEV0UzNvanRYbzBaRHV2VmxocXVqTkdnX1ZwN3ZRb2s?oc=5",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "Sciopero dei lavoratori ex Carrefour",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWtLTE5oQ2FSSW0tbHJhUE5CbkNUS3VqQ1B4TnNFczZGMmRUa0xPRzFpTFpnZWtacE9XN3pqZk1paFR4VEltTkZtUUtGeGtSOERhRjcxNVE3SGFNVmtxTXFmdk5mdnZZSTFlM2hjMEw1REdCc1pLQXFPdTVWMUp5T0UwLXhFYWQ5Wi1YSVczbW5SVGxYQnAxR21MelFHT3BOTzk5SXA4OHpkYlctS2ItbFh6WTlENXFsNExJblhrd2HSAcYBQVVfeXFMTjk1RW0tRmtEQ3RUTEVTOHhNZjJaZTZ0SGpvblAteHdkejhpMkdBUjRvbk16dWFVeU5XaVd4dktpenU4N2ZMV1J4M0JFSlhPUXZuSnFkWkNLaUw4bF95bG01THRMS2x3WHQzUlZXNmt2M3M5QW1DR1ZtcnNqOWdBSnpzNkVDTGRMZkJxTnlRU0M4OFlVRzlsLWpGZ3dhRl9LcW9TS1VoZllXQ3gyS0NRSHFieG9JZVVQbV9NN3ZOZ3lOaTVUV1BR?oc=5",
-     "d": "2026-12-21"
-    },
-    {
-     "t": "Sciopero dei lavoratori ex Carrefour - RaiNews",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdm5mZjVjc3JvbjlnSGthcDNucGZEU1poaFE2aXRWNWd1aEdBa1hLaGRJdWZxU240VGRyNkxTbHc0cUM5a19HOFpIVWY1RlhIcjBSVXFid2h0WWF3TS1MQmdWNlRrNUhJZGJrbmhCcFhwZWg5YjhiRGFYV2lZdlZfNzZjd1RNdnliY24tRXZ0WlNDR2NqRUZ2LVpaUjZMRjNtSTRnZGVQTTlMZkcxYnJoSU5mc2I5UGFFY28xQTJndFJZcmtPdTc5ag?oc=5",
-     "d": "2026-12-21"
-    }
-   ],
-   "terms": [
-    [
-     "lavorator",
-     "temi"
-    ],
-    [
-     "salari",
-     "temi"
-    ],
-    [
-     "sindacat",
-     "temi"
-    ],
-    [
-     "supermercati",
-     "temi"
-    ],
-    [
-     "vertenza",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-21-in-sciopero-i-lavoratori-dei-supermercati-gs"
-  },
-  {
-   "d": "2026-12-21",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Marche",
@@ -303187,42 +303045,6 @@
     ]
    ],
    "v": "e-2026-12-21-la-protesta-dei-padri-separati-a-milano"
-  },
-  {
-   "d": "2026-12-21",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Lazio",
-   "l": "Roma",
-   "a": "da verificare",
-   "x": "La protesta contro le chiusure nei week end dei centri commerciali",
-   "m": [
-    "da verificare"
-   ],
-   "o": "La protesta contro le chiusure nei week end dei centri commerciali    Il Messaggero",
-   "s": [
-    41
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "La protesta contro le chiusure nei week end dei centri commerciali",
-     "o": "Il Messaggero",
-     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYkwwT1dDN0Q1UkxGUnBYcUQxUld3bU5aX29PR1JBUjQyMzd2OFhMaVBDV2NYTkFnaGFnMXZERDlfUFJ0OXBmRDJwVGg5cWlHbkYxZEI0NlVDRzVudzhzUDVKVHpEWUVJd1F1YU5HTm0xSUE5TGo4RV9rT204UDRuSVhlVG1lMlBvYUJ2d05ucllzTHY2b1JiMENBUS14V01pLVhCQVdobjhsSUNZSjF1NTJqd1hPb2p5QktlSlIzemxJUXAtWUJqNnhNSm9tQWVCNDFN0gGkAUFVX3lxTE1uVjRiMW12bDQwZEFJZkVwTE9PZW1WMEh2TjBTdllqODdualBMc2xIbWZCcGt3a3JzclZPTExjZEVUN3dSRGRVdmNDdnNORUhCc3pmLXE0TUV0YTBRSVdiZUVyODBncjJrNUJkX1YyMGFrcVkzaUVvTUVkTHpfakc2NkwxN2lrOThJU01hM0M3c0R2MmY1SGtqZnhOeUNCTng3Qml1?oc=5",
-     "d": "2026-12-21"
-    }
-   ],
-   "terms": [
-    [
-     "centri",
-     "temi"
-    ],
-    [
-     "chiusure",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-21-la-protesta-contro-le-chiusure-nei-week-end-dei-c"
   },
   {
    "d": "2026-12-21",
@@ -303627,46 +303449,6 @@
    "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Nazionale",
-   "l": "Beirut",
-   "a": "da verificare",
-   "x": "Scontri a Beirut: un morto e tre feriti durante una protesta di Hezbollah contro il governo",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Scontri a Beirut: un morto e tre feriti durante una protesta di Hezbollah contro il governo    RaiNews",
-   "s": [
-    53
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Scontri a Beirut: un morto e tre feriti durante una protesta di Hezbollah contro il governo",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbEVZTXdiUk10T21FMzFheXVITnhkRlBvb203YXMyNnFQYXlJSlptTi14dGZVWGowZEllbWRYbEVNY3dtMTM4cm5JLUU0dk90S2pvSmN4M0QwTkFiVFRmdXhzTlJfbFg1SklhbjNCMzlzb3BKTTd4UlRjemViV2gzNGt2ZkJQamp1bzJTdXJSSEwxVTdmUmU0Ylh5TG5zXzhaWDVDVW94YVZSMXNtMHpfNHVvSlF2eTFHRU1QY2dVbEdjSm90bnNoR21IVHlTeEZzMkRzZDVBY3BhSWFUMURWS0lQRHhKWjBKeWw0SVhKTHBvcmVYVkxBLWptQ05hWG5u0gGGAkFVX3lxTE45MnhIVXNiTmtCbWdOc1hFUWIwMkNBdUdMSllqNWZuR0lpS041Rm5Fc3FDeElMR2U4UmYzZVhvVk41cDV2OHNIS21SaU51RlZpS2NXVFB3ZlR0c05RbURqSjBaQk5MQjRmcjBhUzh1czNrX3FyQ0diZkVIUlpnYkV6QVJfbTVpR2JkeElzTkR0NUE2TWF0d2J6aFF1S0RNN2pic3lQMmlyMGFqelJtd0FGQlh0RXlic0syYW1ScUt3aWxhNko5XzRkbTZrUXdPRGZvQjJFSS1nZHBOeC1TTTE0SEs5cjE0ME5jX0VadWFKcXcyU3VSVkpyb2YwYUdQVW85WXNqYkE?oc=5",
-     "d": "2026-12-21"
-    }
-   ],
-   "terms": [
-    [
-     "hezbollah",
-     "temi"
-    ],
-    [
-     "morto feriti",
-     "temi"
-    ],
-    [
-     "scontri",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-21-scontri-a-beirut-un-morto-e-tre-feriti-durante-un"
-  },
-  {
-   "d": "2026-12-21",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
    "l": "Italia",
    "a": "da verificare",
    "x": "Sovraffollamento e disagi, protesta dei detenuti nel carcere di Enna",
@@ -303697,6 +303479,189 @@
     ]
    ],
    "v": "e-2026-12-21-sovraffollamento-e-disagi-protesta-dei-detenuti-n"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Sciopero",
+   "h": "Lavoro",
+   "r": "Liguria",
+   "l": "Genova",
+   "a": "lavoratori",
+   "x": "Sciopero dei lavoratori ex Carrefour",
+   "m": [
+    "lavorator",
+    "sindacat",
+    "vertenza"
+   ],
+   "o": "Sciopero dei lavoratori ex Carrefour    RaiNews",
+   "s": [
+    75,
+    508,
+    1136,
+    31,
+    38,
+    29,
+    175,
+    455,
+    53,
+    134
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Sciopero dei lavoratori ex Carrefour",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWtLTE5oQ2FSSW0tbHJhUE5CbkNUS3VqQ1B4TnNFczZGMmRUa0xPRzFpTFpnZWtacE9XN3pqZk1paFR4VEltTkZtUUtGeGtSOERhRjcxNVE3SGFNVmtxTXFmdk5mdnZZSTFlM2hjMEw1REdCc1pLQXFPdTVWMUp5T0UwLXhFYWQ5Wi1YSVczbW5SVGxYQnAxR21MelFHT3BOTzk5SXA4OHpkYlctS2ItbFh6WTlENXFsNExJblhrd2HSAcYBQVVfeXFMTjk1RW0tRmtEQ3RUTEVTOHhNZjJaZTZ0SGpvblAteHdkejhpMkdBUjRvbk16dWFVeU5XaVd4dktpenU4N2ZMV1J4M0JFSlhPUXZuSnFkWkNLaUw4bF95bG01THRMS2x3WHQzUlZXNmt2M3M5QW1DR1ZtcnNqOWdBSnpzNkVDTGRMZkJxTnlRU0M4OFlVRzlsLWpGZ3dhRl9LcW9TS1VoZllXQ3gyS0NRSHFieG9JZVVQbV9NN3ZOZ3lOaTVUV1BR?oc=5",
+     "d": "2026-12-21"
+    },
+    {
+     "t": "Sciopero dei lavoratori ex Carrefour - RaiNews",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdm5mZjVjc3JvbjlnSGthcDNucGZEU1poaFE2aXRWNWd1aEdBa1hLaGRJdWZxU240VGRyNkxTbHc0cUM5a19HOFpIVWY1RlhIcjBSVXFid2h0WWF3TS1MQmdWNlRrNUhJZGJrbmhCcFhwZWg5YjhiRGFYV2lZdlZfNzZjd1RNdnliY24tRXZ0WlNDR2NqRUZ2LVpaUjZMRjNtSTRnZGVQTTlMZkcxYnJoSU5mc2I5UGFFY28xQTJndFJZcmtPdTc5ag?oc=5",
+     "d": "2026-12-21"
+    },
+    {
+     "t": "Sciopero Gs-Carrefour, lavoratori in protesta davanti al Carosello: cosa chiedono i sindacati",
+     "o": "MilanoToday",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclNRbDRiMXJSbjNHaktxNFpUcTdERVpuYmVDUHdVZWV1RVQ3RVZIbXhMWWpXMl9CMzBHR1NVb1psUVg1UGY2a2JMSklVdnEzYXE5Z1NhMndKSGlaM1NUcUtnejJtaHhwWmFMV2xoSlY3SXNjMkVXZktzVWQ2OTJmOWhRTm83LWozZC14dWhsNktyN1BwZmlObDhkMzZRVndGU21F?oc=5",
+     "d": "2026-12-22"
+    },
+    {
+     "t": "Supermercati, sciopero a due giorni da Natale. A Genova il presidio davanti al Carrefour",
+     "o": "- genovaquotidiana.com",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNkdCajNUUHYxRXZpWm1lYloyM24zeUFNYVFxQkNDb0tib3lWdVVKOWhOdmZ1SFk3NG1nZXB2TFhQaDBvbHFPUUR1LS1yc2RvQ2FiVU9zMjEzaEZvS2QzTnRYcEtPT0dSaDNEYXhydE0wdW1uaTBudXNfblpCenNKLUkxcm4xeFpTSk5ZbWp2UGRkWE1hV0Vpa09OblBjbENOLWc5OExfQlpMVElwTkF4dHgxR1Y4VXFEX25ZeTBSdUp4U21TTkE?oc=5",
+     "d": "2026-12-22"
+    },
+    {
+     "t": "Ex Carrefour, oggi lo sciopero nazionale: quali sono i motivi della protesta",
+     "o": "La Stampa",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZTVuMU9YQkVrczcxUi1rZGhkb3RxWTRQbUNTM3hhOGY2Q3BpSjNYSXNKQ3pKUVBWQnl3VVkwZUhZZ0hNaXJNYjVRQ2UyV2t2TnZod051S2pNQlY2N01oSUhySXpwZWNQeFctMlEzU0k5UDBQazBXNzJYU0hRa2Vna3E2REM0aHN3Zmxvb2daT2RyMmxkSmFpeFJOSWhHcEFaOEdrc0ZLcEtlLTIz?oc=5",
+     "d": "2026-12-23"
+    },
+    {
+     "t": "Sciopero nei supermercati a marchio Carrefour. Presidio a Carugate mercoledì 23 dicembre: le ragioni della protesta",
+     "o": "Il Giorno",
+     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BVVJOdjJUSVEzVzVSeXZreU1VWnhTYUFuVUl4LVEtZ3p6aVY5bUlBbEZ3UW01eDRpdU1IOWhxbmh5TFoyMFduMHRHMTQtYU1FdmdnNnBQTWNGNnA5UWRtZVZXR0M3cTIzUW5iOHpqVEJJQW9oQ3c?oc=5",
+     "d": "2026-12-22"
+    },
+    {
+     "t": "Fiorentina, Natale ad alta tensione: la Fiesole prepara la protesta, la squadra stacca per tre giorni",
+     "o": "La Nazione",
+     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04cTdlcDVKbHBncUYxWkc0ZXU3NzUyZVFUMGUwbjZpRjQ5NzJobHZGVG9sY1dXMVRtbUEtRGdma2hWQ0VJem9mS2FHUnVwZUJQNmJQZzFrZ3N3a0pLbHhFS0t6SnhIR2hCQ3llazZRcDg5aUtjSFppWTZFUVRZd3M?oc=5",
+     "d": "2026-12-23"
+    },
+    {
+     "t": "Sciopero dei dipendenti dei supermercati Carrefour acquisiti da New Princes",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQXAtMHhLUmZtaDhvc1FucnNvaVNzMFlVaDJjQ3FkVW5veDN1UF9COXpuMnhtdTg2Y0dGZER5ZFpWNS1iUHlXWGQ2OUhIeXBqNFhYeE1TNV9TY0VHeU50ZnNZTklfS1c3eDUwX0FLX05sdkJFZHBieUtRM19mMFZwdUNFc0NTZDUyZlRaNGdPTGc5TVdOMkVyMmJ2VHRFN3hGYlJULUtJclozOU1DTjhtVjRkUzRVQl95RWpEdHBOMDdQd1hyRVZxLXBfR3RUZW45VFRlZ2xSTUJxVGY0SlROTmZTczJmUWpDd3AxemFtMWdRRG9NMmlHMHViLU5ONTjSAYQCQVVfeXFMUEctRnhVSk01NnZVNWFPenpZTlItOUUxVFYxMEpJLUZMZXpCcUR6QUIzUEJXeW9PN3JraUxTZ3ppcnAzRUFVczlfSE5IMXNYN3l6ckRMUkxRR2JnS3BtdDFkLUhXa0hTeWhLbENIOEFCS2FDTFotaDlJWWlDRjBmVkkwMk13SjlCVGVWazVwbFd0cVJTZnpZSUZab05sdy1GeWRzN1ZzQlZTeU9raWtJVlJMbkN0cmREckJBdWY5elQzVTBQVHFKYzF4NWNzVUkyTnp5aGxHd2VTWHJHRW1Mb1UwLXJOXzlLWDI0bk1YRUtCUWxUN1Vtb3Rmd1hMdjNGeHJ0XzM?oc=5",
+     "d": "2026-12-23"
+    },
+    {
+     "t": "In sciopero i lavoratori dei supermercati GS",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVW1xQ1NhSlZScXhiQ1JtMGZIdUlyRVdRNVRxNF9saVVCQmd4QnpKcld5M0wtLW1QcHhFTGVQN1VMY0RyN0pGODh2cFhLcnRFU1NVSzRhdEhES0VDaHpnbTJnSGZvZnFSTC1pOWlLR0RTcVBlYVdtM01LVWVEZkp1WVRuX1lSc1poQmtoemszenM3S3NBYTlBTXVLa21FX1hMSkRqYXhLRnl6X1IyYUU0RXI5d1RyT2o0SnFxUG9XRDN0RHM3Q252eXR6X0ZMX3E3U3FV0gHYAUFVX3lxTE45Tk04UmtsbWRrVW5qb1NmVFpMbmlGMWoyX3A1T1pjTEctVGFmMHFwZ0FHVjBCY2VkUURJNERPTG80eGp5LXQzMGRzZmlldHFIeURuR2F0Z05tUWF0Mk96aEwxSmpWQUx5OExOWnlJQkc1QTJ4Z3Nab25ORml5MzRULTE0cWtJdk0wZDBCc3plNW9yc3lzRzU2OHZoU21oenp5THpDdmdrOWVVZ0ZWUEJtNFhseFdObEY4Zl82QmdrNUNsSHdDQkkweVMwUHdDTnlKX3VrZ0h0Xw?oc=5",
+     "d": "2026-12-23"
+    },
+    {
+     "t": "Sciopero supermercati Carrefour, lavoratori in piazza a Genova",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdkpURk5fNnRQeEYzQnhpSTlKR1dGZHBpWmhXSzcwQ1U0OENlZmpQVHltVGwtSEFabjhOclBKVzZ0a3JuNEFoeGpCaElSOWZtUDdHcVpXS1pMNmZRMWROWTE4V053V3QzV1MxY0tBRWdsMXBFX1JKTjAycUxaeXZZVjU1aEhqNjNPLTV6bHZFOWZZd2wtYkt2aVBlMVpGOVYwMGwtTXZJLWhsUV9KM2dxSFFhOEVxd1ZaMUNzeUJDWTlDVFBUZjlqeVp4VlRjNmlzTl9zNEZ3c2IzSHc4QWt6T2EwM2lYcGFRemZF0gHwAUFVX3lxTE5pQk1ZT0pISTBlTUtNWXJDMmVYOHVoT0dHRDE3N1Y3dS1NcDFoaTFwZEdyeTBfclpzdVM5UVhzYlNUMzFrQnBwWGhGSzZMR3pZbGZlY0hfT1FnbVhMcE56VjZRMzByZ3pVNmVNeWJ2YzFrb1l0WkFJQ1ZHOU1DQlo3X2NwR1BweE50Q1p1MFQtcEg5UW1mZ3FPYlVlMjlldEZKMkxGbnpRaG1sVVBRRWdDZ3NQdXVXT2U2cGswUTJPZHVBZS1FMllYQVY0dV9iVHltQ1ZpTlREalN2ZkZER1BMSThYUEJRazdsSjR5V3owTQ?oc=5",
+     "d": "2026-12-23"
+    },
+    {
+     "t": "Carrefour, 23 dicembre giornata di sciopero e presidio a Nichelino",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMl94aGhMNnlWMXRrU3ZqWmVhNXFBUjhJU2g0SS1WTms3YjJzTXJVY0JiQ2xkcG5td1Bkdmd1X2Zhc3pOaHlER3hhdWpzZnZNTVdGbC1xZzQ4UmNqQVpva0xhTlZLRXhsVWJSbG9zV2RITGxQazN3SjdNUER1RXRMbW1yYkk5RzNnQVJSWk9rZ0J5NktsWDA3ZE14MWRZTU5TOHBlcTBIWm5nbE9iRXpYU0kzb21XSzRlZmxRMVp1TGNwcnYzLXFrVncxUDEzUmJoSEl1d1JNVFUyWlRRRWZrYXhlZTFjYlFkM3JLSHl3NnAzLTjSAfgBQVVfeXFMT0tVLXpQMVFURXo5VGN2dzgzemJ0blR3ZE1hTGZTWWhuVDlKWWF6c0ZDUGp1ZzV0VzVPVDFVNUtnVWQ5cWlJQ04zb3Z4VTBxVnBrcUd0bWhnbVN6N0tIWWZ6SHU1YnRhVjJYcDlWckxRX1JPN2pCbzF2dkRDTHVVOTNGaTgxWkxkQWVYTjN4WTFoUTFDd2NXSXJoMXFnZUdQbGRNZjVvUzg1eHRlSE1sV19Ga25Rc1RZLWN2QVpfdGNDc0dRZGdOckJ0b0VBYnBqSnpIWThMTTctUVloelFoaVBfaVdiaFRpd2hleVpMdVNFZ1dzQ3JMMUM?oc=5",
+     "d": "2026-12-22"
+    },
+    {
+     "t": "Sciopero del 23 dicembre anche a Pollein per i punti vendita a gestione GS, ex Carrefour",
+     "o": "AostaSera -",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWVBPd3UxWHJqUXhyQWItT0ktS2h3Zl9wTVhlWnRJcnFfRlgyRWVJbXNoNHgxRi0xb2FSVk9xQXg3Z054ZGdtNFVFRnpYMUoybFFUYUtlUzZqRTRpbnREcUNzRHJXSDhpVUxDcUNxS1FvYnJ0YzF1S2R2ZGxNVTZHVEIwUFpnOVR0c25KMWc3R0RrZmRxSnhaNmF3aV9JM0pKMVZJZWZFMHpWZnpBXzJ6SjZ0dUdpNnZDNmkyT2dxSFQ3elE?oc=5",
+     "d": "2026-12-22"
+    },
+    {
+     "t": "Sciopero GS ex Carrefour 23 dicembre: le due versioni",
+     "o": "Capitalist.it",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCd0ZMY2Q1SkdSWGZvUy1mU0xaSVRyTHJ5aGVpaEQyUWJDRkRPNzk3MVVEZFQ3WU1sTnN6ZjhlWFlMSHJWZzB6QUswQV9zSEd6ak4xTko5VTdwWUhkOGZHMElybWpCWjRHRzFv?oc=5",
+     "d": "2026-12-23"
+    },
+    {
+     "t": "Sciopero generale, anche Avellino in piazza: «Qui per la vertenza Irpinia, territorio dimenticato",
+     "o": "Orticalab",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX012ZjQ1NXI4Njdzd2VPN1NhTXN3S2gzV1FIT1FrSjAtVTNyWTJDQWNXQUNNZ3BwdGp1d0hMUThIUFJIUDdOUGtjRHpCRVVFV3l3bVNzZEd6b3dhenF1Q3NXS3F5NFdSckNDVTktLXlRNFVoelBCNW5oUGhqZTBwbEN0d3U3VlJBYjNOUkFjWFhuR2ZCUE5SajFQN1N4QmpEOGQ4WmJIWU5VaU8zUkpsdGZYVjU1WXoxY1E?oc=5",
+     "d": "2026-12-23"
+    },
+    {
+     "t": "GS ex Carrefour, sciopero nazionale dei lavoratori: nel Torinese annunciato un presidio a Nichelino",
+     "o": "TorinoToday",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORWtYZzhqNEszclNlcTQ1cVM5SThkM0FHSEtpUjIzNkpoZUlfYXRzR3kyWnFJbEJYb0ttbDVCb2pvMDI5bmVFcEM5N1BtV2NiUXF5eFhCeGxyamlURXB3WlBORml4Vm0zVEV0UzNvanRYbzBaRHV2VmxocXVqTkdnX1ZwN3ZRb2s?oc=5",
+     "d": "2026-12-23"
+    }
+   ],
+   "terms": [
+    [
+     "carrefour",
+     "temi"
+    ],
+    [
+     "lavorator",
+     "temi"
+    ],
+    [
+     "sindacat",
+     "temi"
+    ],
+    [
+     "vertenza",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-21-sciopero-dei-lavoratori-ex-carrefour"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Sciopero",
+   "h": "Lavoro",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Sciopero di un'ora alla Hp Composites. I sindacati: \"Vogliamo certezze sul futuro\"",
+   "m": [
+    "sindacat"
+   ],
+   "o": "Sciopero di un'ora alla Hp Composites. I sindacati: \"Vogliamo certezze sul futuro\"    RaiNews",
+   "s": [
+    53
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Sciopero di un'ora alla Hp Composites. I sindacati: \"Vogliamo certezze sul futuro\"",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNc2ZUSXdzaVc3M2psMWVrTW95RWlBSVR0a3FURzNBa01aQ3pxWU5Tc2tqV0dIZFVQRFdoVDVTMW1CQ051LVN5dHljRThTWnpOYm52M21PMFdyWTREQXFnM1FFMVJ4MHFwOFFKN2JWdkZEV0NHRkhCcmZGREtXblhQMzl3VTRLUmNETHl6dEVCOF9LdzdZdFlfUmNaOHBxOEhTMXlIQ29LQWY2dm9zalZ6RHR6cHdBNHV5MlVDWEVQM2NfblVTS3VjS2FPZFpiNkJNeWpzd3VoSnMxRW56MkVtMjVjbWYwaVJlTnZ6YVBQakdkbEQ0RmFiNHllR2xPVTDSAYQCQVVfeXFMUGlPYnZpbFh5OHg3R2ZJVXZ1U1lHWmx5bXRtcnlTQ21veUtQazhtZ0tacW9LNE1mQkhWMUk5MU5xYmozVWRiNFJHcVd4SFhva0U2TDl6TWNtZXZZU2hNaXExaHg2Q3pyOEttTjFZdTBKMkM2VnFwQ3RHNG05NUxockdQRHlMTmVXbzdXS2llNFFPZ3Q1eG5DUzdhMG5FQzJ3M3BGNThxaVBLZ3VMRVotZ25JbUZhZ3JWcC00WjJyYW5DUXFyaEJKc0tBWi0zYS1heGNKSWhKenBhUFRub1JOeTZZQ1dPaUdxdk5XYzFLQ2RJZjczU1ZDNFY3TlVKR05ZbklZeUg?oc=5",
+     "d": "2026-12-21"
+    }
+   ],
+   "terms": [
+    [
+     "certezze",
+     "temi"
+    ],
+    [
+     "sindacat",
+     "temi"
+    ],
+    [
+     "sindacati vogliamo",
+     "temi"
+    ],
+    [
+     "un'ora",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-21-sciopero-di-un-ora-alla-hp-composites-i-sindacati"
   },
   {
    "d": "2026-12-21",
@@ -303932,38 +303897,6 @@
     ]
    ],
    "v": "e-2026-12-21-israele-cresce-la-protesta-contro-netanyahu"
-  },
-  {
-   "d": "2026-12-21",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Tutte le news su manifestazione",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Tutte le news su manifestazione    Sky TG24",
-   "s": [
-    9
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Tutte le news su manifestazione",
-     "o": "Sky TG24",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56NmZTTHEtREFUb0hidEhCWE5ob29YbTlrMjNHMGhCcnNkRnV2aGN0VzA3dGFpZFQ0S293eWo3X0M4bExKRGZob0V6Q0Uydll5aXliSHRMckpOM0VGanF4bw?oc=5",
-     "d": "2026-12-21"
-    }
-   ],
-   "terms": [
-    [
-     "news",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-21-tutte-le-news-su-manifestazione"
   },
   {
    "d": "2026-12-21",
@@ -304377,46 +304310,6 @@
   },
   {
    "d": "2026-12-21",
-   "t": "Sciopero",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "Cobas",
-   "x": "«Pagatela voi la vostra crisi» In sciopero anche Cobas, Cub e Sdl",
-   "m": [
-    "da verificare"
-   ],
-   "o": "«Pagatela voi la vostra crisi» In sciopero anche Cobas, Cub e Sdl    il manifesto",
-   "s": [
-    62
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "«Pagatela voi la vostra crisi» In sciopero anche Cobas, Cub e Sdl",
-     "o": "il manifesto",
-     "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQLXFmUU5KamRrcUhxZlZRQVNORjNSbmRxU3p4MzRiZDhOdlUxalZLYmRvQ25LVDhjYnp6Q2tWa2V6ejNHWW9hbk00OWJIaDJJT1JVYw?oc=5",
-     "d": "2026-12-21"
-    }
-   ],
-   "terms": [
-    [
-     "cobas",
-     "attori"
-    ],
-    [
-     "crisi",
-     "temi"
-    ],
-    [
-     "cub",
-     "attori"
-    ]
-   ],
-   "v": "e-2026-12-21-pagatela-voi-la-vostra-crisi-in-sciopero-anche-co"
-  },
-  {
-   "d": "2026-12-21",
    "t": "Manifestazione",
    "h": "Costo della vita",
    "r": "Nazionale",
@@ -304666,6 +304559,154 @@
     ]
    ],
    "v": "e-2026-12-21-i-musei-civici-soffocano-presidio-dei-lavoratori-"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Lazio",
+   "l": "Roma",
+   "a": "da verificare",
+   "x": "La protesta contro le chiusure nei week end dei centri commerciali",
+   "m": [
+    "da verificare"
+   ],
+   "o": "La protesta contro le chiusure nei week end dei centri commerciali    Il Messaggero",
+   "s": [
+    41
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "La protesta contro le chiusure nei week end dei centri commerciali",
+     "o": "Il Messaggero",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYkwwT1dDN0Q1UkxGUnBYcUQxUld3bU5aX29PR1JBUjQyMzd2OFhMaVBDV2NYTkFnaGFnMXZERDlfUFJ0OXBmRDJwVGg5cWlHbkYxZEI0NlVDRzVudzhzUDVKVHpEWUVJd1F1YU5HTm0xSUE5TGo4RV9rT204UDRuSVhlVG1lMlBvYUJ2d05ucllzTHY2b1JiMENBUS14V01pLVhCQVdobjhsSUNZSjF1NTJqd1hPb2p5QktlSlIzemxJUXAtWUJqNnhNSm9tQWVCNDFN0gGkAUFVX3lxTE1uVjRiMW12bDQwZEFJZkVwTE9PZW1WMEh2TjBTdllqODdualBMc2xIbWZCcGt3a3JzclZPTExjZEVUN3dSRGRVdmNDdnNORUhCc3pmLXE0TUV0YTBRSVdiZUVyODBncjJrNUJkX1YyMGFrcVkzaUVvTUVkTHpfakc2NkwxN2lrOThJU01hM0M3c0R2MmY1SGtqZnhOeUNCTng3Qml1?oc=5",
+     "d": "2026-12-21"
+    }
+   ],
+   "terms": [
+    [
+     "centri",
+     "temi"
+    ],
+    [
+     "chiusure",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-21-la-protesta-contro-le-chiusure-nei-week-end-dei-c"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Beirut",
+   "a": "da verificare",
+   "x": "Scontri a Beirut: un morto e tre feriti durante una protesta di Hezbollah contro il governo",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Scontri a Beirut: un morto e tre feriti durante una protesta di Hezbollah contro il governo    RaiNews",
+   "s": [
+    53
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Scontri a Beirut: un morto e tre feriti durante una protesta di Hezbollah contro il governo",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbEVZTXdiUk10T21FMzFheXVITnhkRlBvb203YXMyNnFQYXlJSlptTi14dGZVWGowZEllbWRYbEVNY3dtMTM4cm5JLUU0dk90S2pvSmN4M0QwTkFiVFRmdXhzTlJfbFg1SklhbjNCMzlzb3BKTTd4UlRjemViV2gzNGt2ZkJQamp1bzJTdXJSSEwxVTdmUmU0Ylh5TG5zXzhaWDVDVW94YVZSMXNtMHpfNHVvSlF2eTFHRU1QY2dVbEdjSm90bnNoR21IVHlTeEZzMkRzZDVBY3BhSWFUMURWS0lQRHhKWjBKeWw0SVhKTHBvcmVYVkxBLWptQ05hWG5u0gGGAkFVX3lxTE45MnhIVXNiTmtCbWdOc1hFUWIwMkNBdUdMSllqNWZuR0lpS041Rm5Fc3FDeElMR2U4UmYzZVhvVk41cDV2OHNIS21SaU51RlZpS2NXVFB3ZlR0c05RbURqSjBaQk5MQjRmcjBhUzh1czNrX3FyQ0diZkVIUlpnYkV6QVJfbTVpR2JkeElzTkR0NUE2TWF0d2J6aFF1S0RNN2pic3lQMmlyMGFqelJtd0FGQlh0RXlic0syYW1ScUt3aWxhNko5XzRkbTZrUXdPRGZvQjJFSS1nZHBOeC1TTTE0SEs5cjE0ME5jX0VadWFKcXcyU3VSVkpyb2YwYUdQVW85WXNqYkE?oc=5",
+     "d": "2026-12-21"
+    }
+   ],
+   "terms": [
+    [
+     "hezbollah",
+     "temi"
+    ],
+    [
+     "morto feriti",
+     "temi"
+    ],
+    [
+     "scontri",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-21-scontri-a-beirut-un-morto-e-tre-feriti-durante-un"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Tutte le news su manifestazione",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Tutte le news su manifestazione    Sky TG24",
+   "s": [
+    9
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Tutte le news su manifestazione",
+     "o": "Sky TG24",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56NmZTTHEtREFUb0hidEhCWE5ob29YbTlrMjNHMGhCcnNkRnV2aGN0VzA3dGFpZFQ0S293eWo3X0M4bExKRGZob0V6Q0Uydll5aXliSHRMckpOM0VGanF4bw?oc=5",
+     "d": "2026-12-21"
+    }
+   ],
+   "terms": [
+    [
+     "news",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-21-tutte-le-news-su-manifestazione"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Sciopero",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "Cobas",
+   "x": "«Pagatela voi la vostra crisi» In sciopero anche Cobas, Cub e Sdl",
+   "m": [
+    "da verificare"
+   ],
+   "o": "«Pagatela voi la vostra crisi» In sciopero anche Cobas, Cub e Sdl    il manifesto",
+   "s": [
+    62
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "«Pagatela voi la vostra crisi» In sciopero anche Cobas, Cub e Sdl",
+     "o": "il manifesto",
+     "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQLXFmUU5KamRrcUhxZlZRQVNORjNSbmRxU3p4MzRiZDhOdlUxalZLYmRvQ25LVDhjYnp6Q2tWa2V6ejNHWW9hbk00OWJIaDJJT1JVYw?oc=5",
+     "d": "2026-12-21"
+    }
+   ],
+   "terms": [
+    [
+     "cobas",
+     "attori"
+    ],
+    [
+     "crisi",
+     "temi"
+    ],
+    [
+     "cub",
+     "attori"
+    ]
+   ],
+   "v": "e-2026-12-21-pagatela-voi-la-vostra-crisi-in-sciopero-anche-co"
   },
   {
    "d": "2026-12-21",
@@ -305259,97 +305300,6 @@
     ]
    ],
    "v": "e-2026-12-21-centinaia-di-persone-in-piazza-a-sostegno-dello-s"
-  },
-  {
-   "d": "2026-12-21",
-   "t": "Sciopero",
-   "h": "Lavoro",
-   "r": "Piemonte",
-   "l": "Torino",
-   "a": "lavoratori",
-   "x": "Sciopero di un'ora alla Hp Composites. I sindacati: \"Vogliamo certezze sul futuro\"",
-   "m": [
-    "lavorator",
-    "sindacat"
-   ],
-   "o": "Sciopero di un'ora alla Hp Composites. I sindacati: \"Vogliamo certezze sul futuro\"    RaiNews",
-   "s": [
-    38,
-    53,
-    130,
-    134,
-    525,
-    661,
-    876
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Lavoratori ancora in sciopero e sindacati a caccia di risposte: è la settimana decisiva per il futuro di The Italian Sea Group",
-     "o": "La Nazione",
-     "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWHRkNk1SZFd0Z1RobWJ0MUxVcDA5Y2RZeE52Y1N4YnlmZkFUeHBoMm1iV3VjTkFJYlZWeWhxQ1FRM0xPZVRlX1BXTDd2cWs5SUdrUGlNTFJuSGd5Ym0zRlowWURWdVVKdlhmQXBhRmxVTldWSFZfZ2hia3N1dElqVWl3NzFiZXFHbXhtdEFKdUVMSDZuVEtqMHA4WlY1STI0TUJqVmY4NnRGZWF3b1hUdEw4MEpfc3ZoTjlFN0pHV3R3OWFvbGN1YnNoMGtnMXRQUElMZS10dFpvekg3V1l0QjNpWmNxQlh2ZW5wUG9tTW1YNXFKYVJHQkRYcEVzamZTZ1pV?oc=5",
-     "d": "2026-12-21"
-    },
-    {
-     "t": "Sciopero di un'ora alla Hp Composites. I sindacati: \"Vogliamo certezze sul futuro\"",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNc2ZUSXdzaVc3M2psMWVrTW95RWlBSVR0a3FURzNBa01aQ3pxWU5Tc2tqV0dIZFVQRFdoVDVTMW1CQ051LVN5dHljRThTWnpOYm52M21PMFdyWTREQXFnM1FFMVJ4MHFwOFFKN2JWdkZEV0NHRkhCcmZGREtXblhQMzl3VTRLUmNETHl6dEVCOF9LdzdZdFlfUmNaOHBxOEhTMXlIQ29LQWY2dm9zalZ6RHR6cHdBNHV5MlVDWEVQM2NfblVTS3VjS2FPZFpiNkJNeWpzd3VoSnMxRW56MkVtMjVjbWYwaVJlTnZ6YVBQakdkbEQ0RmFiNHllR2xPVTDSAYQCQVVfeXFMUGlPYnZpbFh5OHg3R2ZJVXZ1U1lHWmx5bXRtcnlTQ21veUtQazhtZ0tacW9LNE1mQkhWMUk5MU5xYmozVWRiNFJHcVd4SFhva0U2TDl6TWNtZXZZU2hNaXExaHg2Q3pyOEttTjFZdTBKMkM2VnFwQ3RHNG05NUxockdQRHlMTmVXbzdXS2llNFFPZ3Q1eG5DUzdhMG5FQzJ3M3BGNThxaVBLZ3VMRVotZ25JbUZhZ3JWcC00WjJyYW5DUXFyaEJKc0tBWi0zYS1heGNKSWhKenBhUFRub1JOeTZZQ1dPaUdxdk5XYzFLQ2RJZjczU1ZDNFY3TlVKR05ZbklZeUg?oc=5",
-     "d": "2026-12-21"
-    },
-    {
-     "t": "Sciopero GS SpA (ex Carrefour), presidio a Castelletto: “Vogliamo chiarezza sul futuro”",
-     "o": "GenovaToday",
-     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LdElOUWdkTEJHMzdQTkQtRzdYbXZxWU13R09xVUw3cVlGdWdKVHozZWgzTVA3b1lIMGVveDJyenFjdUxtN0RwVGVRa2pFd3h6S2dEYzFQZ09mVWg3Q3ZGMXNxRFhjeW9kOFV6anF5MVRtcDBEY1FhOFJn?oc=5",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "Sciopero Carrefour, oggi il presidio a Nichelino: la protesta di Natale e la replica di GS",
-     "o": "Torino Top News",
-     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV3VIQ1llZzJWRlM2cUJ1RjkwdVVJVjVOMi02MGoxR0xfcUwwazZjdVh3T0wzakphMV9VSlRqMWhEQ0FuYkZZNlhWbEJGRVoySmFRUE1XejBVM2RZQW1WYUdOX1J2Q29DUmhrQzdKOEtxMmpZeU1wLXVhYUNxMlk0RVRrMGZqNUQxRTVyVmpoNmxnV1U?oc=5",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "Ex Carrefour, a Genova sciopero e presidio dei lavoratori: \"Vogliamo risposte sul futuro\"",
-     "o": "Genova24",
-     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUENOWTg4Qkt5N1YyOVo3YWlTWWdDVWNSRzJUUWdBb2dWQ2haekxFMmJlT280cV9tZGJCaUNpcXdhc0NmQTJZeFpLenR4YUp6S0RuV2FONEJLbmM4TzRTb3FKaWFtWHcxWjFVTHZSTC1KOWNuMHM4a0tpZkNRQ2gyTGFhYw?oc=5",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "GS ex Carrefour, sciopero nazionale dei lavoratori: nel Torinese annunciato un presidio a Nichelino",
-     "o": "TorinoToday",
-     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORWtYZzhqNEszclNlcTQ1cVM5SThkM0FHSEtpUjIzNkpoZUlfYXRzR3kyWnFJbEJYb0ttbDVCb2pvMDI5bmVFcEM5N1BtV2NiUXF5eFhCeGxyamlURXB3WlBORml4Vm0zVEV0UzNvanRYbzBaRHV2VmxocXVqTkdnX1ZwN3ZRb2s?oc=5",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "Carrefour, un Natale di rabbia e incertezze. Lavoratori in sciopero il 23 dicembre",
-     "o": "Giornale La Voce",
-     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVFzdEpib2k4akdhS0hVdUFIRnlockZyc2xkZllJUWdiczRzUXF5dXhZSFdRemlReHlPdG53emJjQ2JRVWZ0ZWoxazRGNWszM09WaktKanQtN0d2RE5TSlZvWFFKY19aZGF6ejVtNGRQMWxGTnpXc3FrSHMyaXIzN19MU1VMZzVrNG1UWWVFWWtCV3JVRVRrNTFwejZTeVc1N21XaGZRLS11UWZjczlab2xSWVdFN1B2UjM0VWxFU282SlJYYVFjcVhtcFhVc25meEtv?oc=5",
-     "d": "2026-12-21"
-    }
-   ],
-   "terms": [
-    [
-     "certezze",
-     "temi"
-    ],
-    [
-     "lavorator",
-     "temi"
-    ],
-    [
-     "sindacat",
-     "temi"
-    ],
-    [
-     "sindacati vogliamo",
-     "temi"
-    ],
-    [
-     "un'ora",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-21-sciopero-di-un-ora-alla-hp-composites-i-sindacati"
   },
   {
    "d": "2026-12-21",
@@ -307103,66 +307053,6 @@
   {
    "d": "2026-12-22",
    "t": "Manifestazione",
-   "h": "Migrazioni e accoglienza",
-   "r": "Calabria",
-   "l": "Crotone",
-   "a": "da verificare",
-   "x": "Crotone, si insedia il nuovo questore Marino. «Presto il presidio di Cirò Marina». Sui migranti: «Mai scelte avventate» - VIDEO",
-   "m": [
-    "migrant"
-   ],
-   "o": "Crotone, si insedia il nuovo questore Marino. «Presto il presidio di Cirò Marina». Sui migranti: «Mai scelte avventate» - VIDEO    Corriere della Calabria",
-   "s": [
-    47
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Crotone, si insedia il nuovo questore Marino. «Presto il presidio di Cirò Marina». Sui migranti: «Mai scelte avventate» - VIDEO",
-     "o": "Corriere della Calabria",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmgwVENSN2JwaTduWXkwVjRySTlndDdkd3dCODVmaEMzZjI3bUstSXlwYTNTZlRvaXh6STJjUXJVS3o4TW90cDc5MjRrclNRZ0FVN1hJbTJPTi15NFQ4NzlqRWV3SEZ5TWktS1hsb1JSRzU2Zy03LVhvYU1FWUR3WkpjNWZwbFdCbEZvMkgxVERKNzJZd0R1TEhkV1d6d3NiSTZsVjdPbFIxYVMw?oc=5",
-     "d": "2026-12-22"
-    }
-   ],
-   "terms": [
-    [
-     "marina",
-     "temi"
-    ],
-    [
-     "marino",
-     "temi"
-    ],
-    [
-     "migrant",
-     "temi"
-    ],
-    [
-     "migranti",
-     "temi"
-    ],
-    [
-     "presto",
-     "temi"
-    ],
-    [
-     "questore",
-     "temi"
-    ],
-    [
-     "scelte",
-     "temi"
-    ],
-    [
-     "video",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-22-crotone-si-insedia-il-nuovo-questore-marino-prest"
-  },
-  {
-   "d": "2026-12-22",
-   "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Sicilia",
    "l": "Sicilia",
@@ -307749,13 +307639,12 @@
    "r": "Lombardia",
    "l": "Milano",
    "a": "da verificare",
-   "x": "Caos voli, rischio scioperi a Natale: tutte le date",
+   "x": "“Caos voli!”. Rischio scioperi a Natale: tutte le date",
    "m": [
     "da verificare"
    ],
-   "o": "Caos voli, rischio scioperi a Natale: tutte le date    Business.it",
+   "o": "“Caos voli!”. Rischio scioperi a Natale: tutte le date    The Social Post",
    "s": [
-    1076,
     839,
     227,
     1074,
@@ -307793,12 +307682,6 @@
      "t": "“Caos voli!”. Rischio scioperi a Natale: tutte le date",
      "o": "The Social Post",
      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQlJCNlU3eThuWGNUOWVrUXlBSktoRTRJemp2LWp6RlpSTDlxbHg2T1I4RDlEQjJYdUY5WG5kTDZ5clRjQi1sTUgwRGUyV1poNDZ4MWk1dzRoZnR0U2w1RkVtMEpGdWNNX2RuVlk4VEVIY1l1RVQwR1ZQdDQ5N05MbmR5elF2V2p4YWlXXzJjOGNkbWlU?oc=5",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "Caos voli, rischio scioperi a Natale: tutte le date",
-     "o": "Business.it",
-     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fZ2pMdmc3SlNLUUo5UFdETWpNQVhjSWFvMUpLTS1FTmh4WTl2b1NJcE1qeWlNNFE4UnM2MFlhVndDbTZSRTF0LWdfWndhM2d0aHlDUnVJRjFoSUNvbU1YX0p6bGVUZWRaR2VYVkozZ0czamFrRFJnaGVCam93LVU?oc=5",
      "d": "2026-12-23"
     },
     {
@@ -308092,6 +307975,122 @@
   },
   {
    "d": "2026-12-22",
+   "t": "Sciopero",
+   "h": "Pace e riarmo",
+   "r": "Toscana",
+   "l": "Firenze",
+   "a": "da verificare",
+   "x": "Sciopero generale e mobilitazione contro il riarmo, due cortei a Firenze. Cgil: 'In piazza 70mila persone'",
+   "m": [
+    "guerra",
+    "riarmo"
+   ],
+   "o": "Sciopero generale e mobilitazione contro il riarmo, due cortei a Firenze. Cgil: 'In piazza 70mila persone'    055 Firenze",
+   "s": [
+    303,
+    994
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "“L’Abruzzo è alla frutta”: sciopero sindacale e mobilitazione in piazza a Pescara contro bollette, guerra, rincari e morti sul lavoro",
+     "o": "Terre Marsicane",
+     "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZ2hZNUNrcVJNUEx0Q2tUNzBJcGpNQnoxbEZMT2w2SHAwS3VZbHVaVTBhdXptVkxMdzRVaVJSZEQtclJmOGNHa081MmdtbkcybV9GOWphVHJ3bkQxb3c1UFpxMzhMZE0yMjd6NlZnbjNiU2h3S3N6bDU1MnpKQW5takZ1YTFka0pPTEZWZktXWXBJclhoSUFQVVQ0ZzU5R1hUTXlsNVQ2aTlYWmVUNWl4WWVTYjA4VnI5MWcySnhVdi1yeWdVWjlXVjBDcDBjc2pWYVpDZHBQZEduQUtrMVczVGxuNzM4VW45b3k2UURzc255bVVERDlBNXNOMlM?oc=5",
+     "d": "2026-12-22"
+    },
+    {
+     "t": "Sciopero generale e mobilitazione contro il riarmo, due cortei a Firenze. Cgil: 'In piazza 70mila persone'",
+     "o": "055 Firenze",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmIxTm5XaTU0b2ZzOElZY0VXLWZVUzV3eDF6UWZpM0VUZ2s4V2JUUXgtbi1PQmRPS2lLSkFuTEJqaHNxcVp0cEEyOFFrWVcyLWFsVFlUZkVMRm1renhFbEY1MGY3RkZCdUR1Yi1ieHQxakZhZlZ0WU92T2tCY2YzSDRaUmxXcTY1dzNxWTBfUEF3YzFhVzVqLU5NbDNoNURqOElFc3B0X3NTblR5SUV6NkJB?oc=5",
+     "d": "2026-12-24"
+    }
+   ],
+   "terms": [
+    [
+     "70mila",
+     "temi"
+    ],
+    [
+     "cgil piazza",
+     "temi"
+    ],
+    [
+     "guerra",
+     "temi"
+    ],
+    [
+     "riarmo",
+     "temi"
+    ],
+    [
+     "sciopero generale",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-22-sciopero-generale-e-mobilitazione-contro-il-riarm"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "Manifestazione",
+   "h": "Migrazioni e accoglienza",
+   "r": "Calabria",
+   "l": "Crotone",
+   "a": "da verificare",
+   "x": "Crotone, si insedia il nuovo questore Marino. «Presto il presidio di Cirò Marina». Sui migranti: «Mai scelte avventate» - VIDEO",
+   "m": [
+    "migrant"
+   ],
+   "o": "Crotone, si insedia il nuovo questore Marino. «Presto il presidio di Cirò Marina». Sui migranti: «Mai scelte avventate» - VIDEO    Corriere della Calabria",
+   "s": [
+    47
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Crotone, si insedia il nuovo questore Marino. «Presto il presidio di Cirò Marina». Sui migranti: «Mai scelte avventate» - VIDEO",
+     "o": "Corriere della Calabria",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmgwVENSN2JwaTduWXkwVjRySTlndDdkd3dCODVmaEMzZjI3bUstSXlwYTNTZlRvaXh6STJjUXJVS3o4TW90cDc5MjRrclNRZ0FVN1hJbTJPTi15NFQ4NzlqRWV3SEZ5TWktS1hsb1JSRzU2Zy03LVhvYU1FWUR3WkpjNWZwbFdCbEZvMkgxVERKNzJZd0R1TEhkV1d6d3NiSTZsVjdPbFIxYVMw?oc=5",
+     "d": "2026-12-22"
+    }
+   ],
+   "terms": [
+    [
+     "marina",
+     "temi"
+    ],
+    [
+     "marino",
+     "temi"
+    ],
+    [
+     "migrant",
+     "temi"
+    ],
+    [
+     "migranti",
+     "temi"
+    ],
+    [
+     "presto",
+     "temi"
+    ],
+    [
+     "questore",
+     "temi"
+    ],
+    [
+     "scelte",
+     "temi"
+    ],
+    [
+     "video",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-22-crotone-si-insedia-il-nuovo-questore-marino-prest"
+  },
+  {
+   "d": "2026-12-22",
    "t": "Manifestazione",
    "h": "Lavoro",
    "r": "Nazionale",
@@ -308150,62 +308149,6 @@
     ]
    ],
    "v": "e-2026-12-22-il-sindacato-degli-operai-stradali-elie-radu-orga"
-  },
-  {
-   "d": "2026-12-22",
-   "t": "Sciopero",
-   "h": "Pace e riarmo",
-   "r": "Toscana",
-   "l": "Firenze",
-   "a": "da verificare",
-   "x": "Sciopero generale e mobilitazione contro il riarmo, due cortei a Firenze. Cgil: 'In piazza 70mila persone'",
-   "m": [
-    "guerra",
-    "riarmo"
-   ],
-   "o": "Sciopero generale e mobilitazione contro il riarmo, due cortei a Firenze. Cgil: 'In piazza 70mila persone'    055 Firenze",
-   "s": [
-    303,
-    994
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "“L’Abruzzo è alla frutta”: sciopero sindacale e mobilitazione in piazza a Pescara contro bollette, guerra, rincari e morti sul lavoro",
-     "o": "Terre Marsicane",
-     "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZ2hZNUNrcVJNUEx0Q2tUNzBJcGpNQnoxbEZMT2w2SHAwS3VZbHVaVTBhdXptVkxMdzRVaVJSZEQtclJmOGNHa081MmdtbkcybV9GOWphVHJ3bkQxb3c1UFpxMzhMZE0yMjd6NlZnbjNiU2h3S3N6bDU1MnpKQW5takZ1YTFka0pPTEZWZktXWXBJclhoSUFQVVQ0ZzU5R1hUTXlsNVQ2aTlYWmVUNWl4WWVTYjA4VnI5MWcySnhVdi1yeWdVWjlXVjBDcDBjc2pWYVpDZHBQZEduQUtrMVczVGxuNzM4VW45b3k2UURzc255bVVERDlBNXNOMlM?oc=5",
-     "d": "2026-12-22"
-    },
-    {
-     "t": "Sciopero generale e mobilitazione contro il riarmo, due cortei a Firenze. Cgil: 'In piazza 70mila persone'",
-     "o": "055 Firenze",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmIxTm5XaTU0b2ZzOElZY0VXLWZVUzV3eDF6UWZpM0VUZ2s4V2JUUXgtbi1PQmRPS2lLSkFuTEJqaHNxcVp0cEEyOFFrWVcyLWFsVFlUZkVMRm1renhFbEY1MGY3RkZCdUR1Yi1ieHQxakZhZlZ0WU92T2tCY2YzSDRaUmxXcTY1dzNxWTBfUEF3YzFhVzVqLU5NbDNoNURqOElFc3B0X3NTblR5SUV6NkJB?oc=5",
-     "d": "2026-12-24"
-    }
-   ],
-   "terms": [
-    [
-     "70mila",
-     "temi"
-    ],
-    [
-     "cgil piazza",
-     "temi"
-    ],
-    [
-     "guerra",
-     "temi"
-    ],
-    [
-     "riarmo",
-     "temi"
-    ],
-    [
-     "sciopero generale",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-22-sciopero-generale-e-mobilitazione-contro-il-riarm"
   },
   {
    "d": "2026-12-22",
@@ -308726,21 +308669,28 @@
   {
    "d": "2026-12-23",
    "t": "Sciopero",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Pollein",
+   "h": "Lavoro",
+   "r": "Piemonte",
+   "l": "Torino",
    "a": "da verificare",
-   "x": "Sciopero del 23 dicembre anche a Pollein per i punti vendita a gestione GS, ex Carrefour",
+   "x": "Ex Carrefour, sciopero in Tangenziale Ovest per salari e futuro",
    "m": [
-    "da verificare"
+    "salari"
    ],
-   "o": "Sciopero del 23 dicembre anche a Pollein per i punti vendita a gestione GS, ex Carrefour    AostaSera -",
+   "o": "Ex Carrefour, sciopero in Tangenziale Ovest per salari e futuro    La Stampa",
    "s": [
+    29,
     30,
     91
    ],
    "auto": true,
    "news": [
+    {
+     "t": "Ex Carrefour, sciopero in Tangenziale Ovest per salari e futuro",
+     "o": "La Stampa",
+     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOelBVYVdFV1MydUNaWXN6N2UzZUJHdld2VHdrcXBrR25qNjhWVWk5NVFjTElhVENFQ2FaSXc5MTNjVU0tdmlxRVN3c0o0TlJmcFhUeENXZ0dEX0dtT0UxTTZqVjQ3QVNNWHUxU19FSGdnN3VsQlpMdmJ0X3FaNGVuT2hvbFJ0TnM1QnVzSVZpUGF1TmRKZ0JudFBGVHJNSENRdnBEWW9jMnh3T2xIMVd1NUhnODBCRkRKTWhpdERsVDV3MG1RZVpaYk93?oc=5",
+     "d": "2026-12-23"
+    },
     {
      "t": "Sciopero del 23 dicembre anche a Pollein per i punti vendita a gestione GS, ex Carrefour",
      "o": "Aostasera",
@@ -308760,19 +308710,15 @@
      "temi"
     ],
     [
-     "gestione",
+     "salari",
      "temi"
     ],
     [
-     "punti",
-     "temi"
-    ],
-    [
-     "vendita",
+     "tangenziale",
      "temi"
     ]
    ],
-   "v": "e-2026-12-23-sciopero-del-23-dicembre-anche-a-pollein-per-i-pu"
+   "v": "e-2026-12-23-ex-carrefour-sciopero-in-tangenziale-ovest-per-sa"
   },
   {
    "d": "2026-12-23",
@@ -309590,6 +309536,66 @@
    "d": "2026-12-23",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "I ragazzi violenti incitati da Netanyahu. L’ex premier appicca il fuoco della protesta mentre Eisenkot incontra Trump",
+   "m": [
+    "da verificare"
+   ],
+   "o": "I ragazzi violenti incitati da Netanyahu. L’ex premier appicca il fuoco della protesta mentre Eisenkot incontra Trump    Quotidiano Nazionale",
+   "s": [
+    11
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "I ragazzi violenti incitati da Netanyahu. L’ex premier appicca il fuoco della protesta mentre Eisenkot incontra Trump",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPekNmQkNoREN4OEtwZnQ4b3gzamlXMEhTeTVWVHl4bXFUX0RpT1VJOXdxcl9HSFh4dEdLdUtQU0M0OW91VjdiWWIxZWhoSUtaMGpGWC1mNURTUDZOVDB4bFBWTmxUb1JoaU51Y3ZXZjF4c2ZMeGNUZFB1MnNIVUljQ2dMX3hQMkhyM0J3?oc=5",
+     "d": "2026-12-23"
+    }
+   ],
+   "terms": [
+    [
+     "eisenkot",
+     "temi"
+    ],
+    [
+     "fuoco",
+     "temi"
+    ],
+    [
+     "incontra",
+     "temi"
+    ],
+    [
+     "l'ex premier",
+     "temi"
+    ],
+    [
+     "netanyahu",
+     "temi"
+    ],
+    [
+     "ragazzi",
+     "temi"
+    ],
+    [
+     "trump",
+     "temi"
+    ],
+    [
+     "violenti",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-23-i-ragazzi-violenti-incitati-da-netanyahu-l-ex-pre"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
    "r": "Puglia",
    "l": "Brindisi",
    "a": "da verificare",
@@ -309777,61 +309783,6 @@
   },
   {
    "d": "2026-12-23",
-   "t": "Sciopero",
-   "h": "Sfruttamento",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "rider",
-   "x": "Il Portogallo stabilisce i servizi minimi per lo sciopero delle compagnie aeree di Capodanno",
-   "m": [
-    "rider"
-   ],
-   "o": "Il Portogallo stabilisce i servizi minimi per lo sciopero delle compagnie aeree di Capodanno    The Portugal News",
-   "s": [
-    12,
-    1149
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Il Portogallo stabilisce i servizi minimi per lo sciopero delle compagnie aeree di Capodanno",
-     "o": "The Portugal News",
-     "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTzZrNE5TZjA2eXZyd2pKYkZGY3ZCdk56ZklPclNqNEtPZENZRFA1dlRpTjZkSTRzNnFSTDYyNDdWVEVTN2VCTEtDRHN1RUE4eU1qNkd0akMwMlg5TVJWU3Z4OU5mb1NlOFN0eDdUVXMtM2J1SHhzUmd2T2xDei1PT1AzZzhrWENINERfSElteHVmX0hSZXpmczVHdTJrREM4ME1WOF81bWNmWjFpY3BBaFpDRkdwRFNROFc4TVFQZVFCN3huS2VycHQ4MHJjbW5lb2tCSEZJWW9lWjAtNEZ1NTJPQVZ0eTl3c1E?oc=5",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "Sciopero dei rider in Spagna: servizi Glovo, Uber Eats e Just Eat a rischio a Natale e Capodanno",
-     "o": "Euronews",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSjNwdHJMQjU1NGFUN0VObUJHSkZFWXpSNjNJa3o0ZndSMlZYdHpvZ3VmeV9nR251SmVQZXpuaVlzZVJ2N21oZWZZN1lDV1hWVi1NT0xOMzA3TnR1VmNlaDV0QUtqR1R3bWo2dnBWdUQyTlJvelpIdC0xX1FrU3lYYWdDMG1lWEVIc19VZWpncUZ3VFhWb181Z1Y0OWpFY2VDTlcwYlozQ1RyWGRGOHFZM2pzSUJtd25zVnZaREtrbGpuaTA?oc=5",
-     "d": "2026-12-25"
-    }
-   ],
-   "terms": [
-    [
-     "capodanno",
-     "temi"
-    ],
-    [
-     "compagnie",
-     "temi"
-    ],
-    [
-     "portogallo",
-     "temi"
-    ],
-    [
-     "rider",
-     "attori"
-    ],
-    [
-     "servizi minimi",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-23-il-portogallo-stabilisce-i-servizi-minimi-per-lo-"
-  },
-  {
-   "d": "2026-12-23",
    "t": "Occupazione",
    "h": "Lavoro",
    "r": "Toscana",
@@ -309924,6 +309875,61 @@
   },
   {
    "d": "2026-12-23",
+   "t": "Sciopero",
+   "h": "Sfruttamento",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "rider",
+   "x": "Il Portogallo stabilisce i servizi minimi per lo sciopero delle compagnie aeree di Capodanno",
+   "m": [
+    "rider"
+   ],
+   "o": "Il Portogallo stabilisce i servizi minimi per lo sciopero delle compagnie aeree di Capodanno    The Portugal News",
+   "s": [
+    12,
+    1149
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Il Portogallo stabilisce i servizi minimi per lo sciopero delle compagnie aeree di Capodanno",
+     "o": "The Portugal News",
+     "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTzZrNE5TZjA2eXZyd2pKYkZGY3ZCdk56ZklPclNqNEtPZENZRFA1dlRpTjZkSTRzNnFSTDYyNDdWVEVTN2VCTEtDRHN1RUE4eU1qNkd0akMwMlg5TVJWU3Z4OU5mb1NlOFN0eDdUVXMtM2J1SHhzUmd2T2xDei1PT1AzZzhrWENINERfSElteHVmX0hSZXpmczVHdTJrREM4ME1WOF81bWNmWjFpY3BBaFpDRkdwRFNROFc4TVFQZVFCN3huS2VycHQ4MHJjbW5lb2tCSEZJWW9lWjAtNEZ1NTJPQVZ0eTl3c1E?oc=5",
+     "d": "2026-12-23"
+    },
+    {
+     "t": "Sciopero dei rider in Spagna: servizi Glovo, Uber Eats e Just Eat a rischio a Natale e Capodanno",
+     "o": "Euronews",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSjNwdHJMQjU1NGFUN0VObUJHSkZFWXpSNjNJa3o0ZndSMlZYdHpvZ3VmeV9nR251SmVQZXpuaVlzZVJ2N21oZWZZN1lDV1hWVi1NT0xOMzA3TnR1VmNlaDV0QUtqR1R3bWo2dnBWdUQyTlJvelpIdC0xX1FrU3lYYWdDMG1lWEVIc19VZWpncUZ3VFhWb181Z1Y0OWpFY2VDTlcwYlozQ1RyWGRGOHFZM2pzSUJtd25zVnZaREtrbGpuaTA?oc=5",
+     "d": "2026-12-25"
+    }
+   ],
+   "terms": [
+    [
+     "capodanno",
+     "temi"
+    ],
+    [
+     "compagnie",
+     "temi"
+    ],
+    [
+     "portogallo",
+     "temi"
+    ],
+    [
+     "rider",
+     "attori"
+    ],
+    [
+     "servizi minimi",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-23-il-portogallo-stabilisce-i-servizi-minimi-per-lo-"
+  },
+  {
+   "d": "2026-12-23",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Veneto",
@@ -309965,66 +309971,6 @@
     ]
    ],
    "v": "e-2026-12-23-sale-su-una-gru-di-30-metri-per-protesta-sono-sen"
-  },
-  {
-   "d": "2026-12-23",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "I ragazzi violenti incitati da Netanyahu. L’ex premier appicca il fuoco della protesta mentre Eisenkot incontra Trump",
-   "m": [
-    "da verificare"
-   ],
-   "o": "I ragazzi violenti incitati da Netanyahu. L’ex premier appicca il fuoco della protesta mentre Eisenkot incontra Trump    Quotidiano Nazionale",
-   "s": [
-    11
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "I ragazzi violenti incitati da Netanyahu. L’ex premier appicca il fuoco della protesta mentre Eisenkot incontra Trump",
-     "o": "Quotidiano.net",
-     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPekNmQkNoREN4OEtwZnQ4b3gzamlXMEhTeTVWVHl4bXFUX0RpT1VJOXdxcl9HSFh4dEdLdUtQU0M0OW91VjdiWWIxZWhoSUtaMGpGWC1mNURTUDZOVDB4bFBWTmxUb1JoaU51Y3ZXZjF4c2ZMeGNUZFB1MnNIVUljQ2dMX3hQMkhyM0J3?oc=5",
-     "d": "2026-12-23"
-    }
-   ],
-   "terms": [
-    [
-     "eisenkot",
-     "temi"
-    ],
-    [
-     "fuoco",
-     "temi"
-    ],
-    [
-     "incontra",
-     "temi"
-    ],
-    [
-     "l'ex premier",
-     "temi"
-    ],
-    [
-     "netanyahu",
-     "temi"
-    ],
-    [
-     "ragazzi",
-     "temi"
-    ],
-    [
-     "trump",
-     "temi"
-    ],
-    [
-     "violenti",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-23-i-ragazzi-violenti-incitati-da-netanyahu-l-ex-pre"
   },
   {
    "d": "2026-12-23",
@@ -310914,7 +310860,6 @@
     53,
     201,
     245,
-    876,
     948
    ],
    "auto": true,
@@ -310941,18 +310886,6 @@
      "t": "I Gigli di Firenze aperto il 26 dicembre: indetto lo sciopero",
      "o": "Collettiva",
      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMUtqMDRHVHp2Ym81YzNlOFEzLW0wMEszMXJGbktMd21lVnhxNE9TcmphdnFKTFZ1ZEtNQ0V5VU9Nbnd4dlNfcE9XVEFQV1JpbzdoZFdJREl6UU1hcGN5RzFCN1h2TFVtOTRZVDN3eUhoc1NkR2trcll6bWtEbnZRNVNJeE4xN2hMTmc?oc=5",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "Vigilia con sciopero ai supermercati Borello: \"Non siamo solo numeri\"",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdnlzejBCTExGNk41bkJaUC1la2VUZkJTSmN3MGZ4Z0hjU01HbFZXNjZKSGVYUlBmZ2hmMkFwcXZja05UTERkc0xyU2pOZDd2ZE9LdGRCNlNrQlR4MVRhQjd0cjFsU1ptbGdPTW1HTDU4eWNFX00zWE5icVdMNGx1Yk5RU29uUXlRbEpzbW50ZHRScWk1X3F6SlVYUWRQRjhRakJhNXFDSXFiOXhNdXMzUDJSd09ycDBjQlgxdG5yUG0xOHdYQ0FJamoxYnEyLVVkMEFhenpmY0ZsYXFYNHp3aUQyXzhjOGREcS1nX1VDczU4NWVvcE5zSmZxc2ctbWpzMU5uamxSb0ZiQdIBjwJBVV95cUxPZGttcEVoTWNOWHpmSFBGX09pNTlvbzNod24xbzgxaEUwQWxEN1U1MEVYY1E4N2FuTGE0c002WFBjeVFZbDZGdU54S0xNaDEteGZvYWxxTVBzOGFyQnlmcmU2YXZIYnNUQ3pFdkl6OTlEYU9PR0lpYWlvd3ZQYWV1SERKV1B2WGZwQWQ2WnlLcXdVamxoVjQ3UVY3WUJpbU1DaWFBMkh0Y3RpaGdaampZOFgybjFFcHlwUzI1dUllUDZ2Zk1LRkdGbVRYOW9sREJfaHk3a1EzTUtwU1gtYW5rVWRyZnVRMmY5Ynk0dncyWTFmUU5BUkxJbk5aRVczTkNCbW5JX3NmNW1faVJGQ1ZB?oc=5",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "Sciopero Borello oggi 24 dicembre: 42 supermercati coinvolti",
-     "o": "Torino Top News",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTJkazl3Nnh0TVpzaE5vMEFxNk9fUFMwLW54Q3A3amxBWlRjTDBjUWF3aE5rQXpMcnQyal92SlItYVF6eEN6cXJFWG5zeHpzZnRQM3d6dG1rcHk4NHRWZFZzeE5KSFdWd1praGhXSFBFUUJhT3hXSEg1bG1SdE5MRHN0UUo4aEJIX2VQSGdLNDlXR2pOX1pOWHRBMWJLZ01qOUFZTlpFVk5QSzlQ?oc=5",
      "d": "2026-12-24"
     },
     {
@@ -311174,6 +311107,54 @@
   },
   {
    "d": "2026-12-24",
+   "t": "Blocco",
+   "h": "Diritti e libertà",
+   "r": "Sardegna",
+   "l": "Cagliari",
+   "a": "da verificare",
+   "x": "Fiumicino, l'ira dei passeggeri bloccati in aeroporto: \"Chiamiamo i carabinieri\"",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Fiumicino, l'ira dei passeggeri bloccati in aeroporto: \"Chiamiamo i carabinieri\"    L'Unione Sarda",
+   "s": [
+    49
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Fiumicino, l'ira dei passeggeri bloccati in aeroporto: \"Chiamiamo i carabinieri\"",
+     "o": "L'Unione Sarda",
+     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY2Q2N003bFlvT1FHYXJaeU5GTlhabkFTTThWY0E2TWVkc1hQUWZRbF82anMzRGlvYlhkN0dqX3Z1aXhxb2daRGRFZVZLYk4yVFBQY1VtR2toNWg1OGJoeW5od1YxcWc5OE9QQlpaakR1bHRnQ3p0SWVwZFVGYmhodjJsb2RzM3Ezakktb0ozc2Z6S2NKLU5YLWpoTmJtWDJKWWkwendyNnNIbm05MHZxMG1OSVpxSEpYZ2hIdlF5VHduelJ5dWxBZTFza3V2THJ2WnBwZGt3UdIB3wFBVV95cUxPSGdKNThibk9UUVBmYk4wOGkxNER5cFlmeV8xNURyQXYxODRPZVVwVldmamVsV2xNeXJSV2FvQmg4UXh1NFE1aHROTVRCcGUzZGdtMmRmZDNScnNVSVVGUEwyVzBWT2s1ZG5YR3dRNkE0RWEtamdld1NhcXZxVjhkTUFWVTFXQllhcFNyc1lxS2tlQlQweElVcmdQVmVacnIzYlRlUHRldzcxWXVZeTZQZFlkMjdUQmx0UTNFQkczZVpxRHpMVVJfbHY2d29ZWHZpUWU0TnJBWDZobXpQelMw?oc=5",
+     "d": "2026-12-24"
+    }
+   ],
+   "terms": [
+    [
+     "aeroporto",
+     "temi"
+    ],
+    [
+     "carabinieri",
+     "temi"
+    ],
+    [
+     "fiumicino",
+     "temi"
+    ],
+    [
+     "l'ira",
+     "temi"
+    ],
+    [
+     "passeggeri bloccati",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-24-fiumicino-l-ira-dei-passeggeri-bloccati-in-aeropo"
+  },
+  {
+   "d": "2026-12-24",
    "t": "Corteo",
    "h": "Diritti e libertà",
    "r": "Nazionale",
@@ -311239,6 +311220,12 @@
      "t": "Coin, sciopero della Vigilia - RaiNews",
      "o": "Rai News",
      "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWEZVQXFCVUt1djBCNXZBV2x4X08wSWxQS2hmczlySHlMX0x0eEpFeDVQNUtXNlk3Y2VkWThJYnMtSERHcTVtM0FQakVKUGgxZGZneUpGa3pDR2FrNzhjdEgtV3dkUEU1Z2NRenp2SFRVZWx3OHZvYlo3SHZ3ZlJhUG40RzZBWkFwNUw4QUZ2NDlublpvbEdBZF96eWR5azVsUHpuX1FiQ3czVEFVTGk0LWRVcXpZVDd2Q09IZDE0dksta1hi?oc=5",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "Vigilia con sciopero ai supermercati Borello: \"Non siamo solo numeri\"",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdnlzejBCTExGNk41bkJaUC1la2VUZkJTSmN3MGZ4Z0hjU01HbFZXNjZKSGVYUlBmZ2hmMkFwcXZja05UTERkc0xyU2pOZDd2ZE9LdGRCNlNrQlR4MVRhQjd0cjFsU1ptbGdPTW1HTDU4eWNFX00zWE5icVdMNGx1Yk5RU29uUXlRbEpzbW50ZHRScWk1X3F6SlVYUWRQRjhRakJhNXFDSXFiOXhNdXMzUDJSd09ycDBjQlgxdG5yUG0xOHdYQ0FJamoxYnEyLVVkMEFhenpmY0ZsYXFYNHp3aUQyXzhjOGREcS1nX1VDczU4NWVvcE5zSmZxc2ctbWpzMU5uamxSb0ZiQdIBjwJBVV95cUxPZGttcEVoTWNOWHpmSFBGX09pNTlvbzNod24xbzgxaEUwQWxEN1U1MEVYY1E4N2FuTGE0c002WFBjeVFZbDZGdU54S0xNaDEteGZvYWxxTVBzOGFyQnlmcmU2YXZIYnNUQ3pFdkl6OTlEYU9PR0lpYWlvd3ZQYWV1SERKV1B2WGZwQWQ2WnlLcXdVamxoVjQ3UVY3WUJpbU1DaWFBMkh0Y3RpaGdaampZOFgybjFFcHlwUzI1dUllUDZ2Zk1LRkdGbVRYOW9sREJfaHk3a1EzTUtwU1gtYW5rVWRyZnVRMmY5Ynk0dncyWTFmUU5BUkxJbk5aRVczTkNCbW5JX3NmNW1faVJGQ1ZB?oc=5",
      "d": "2026-12-24"
     }
    ],
@@ -311622,50 +311609,6 @@
   {
    "d": "2026-12-24",
    "t": "Sciopero",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Sono stati annunciati scioperi della metropolitana per la notte di Capodanno",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Sono stati annunciati scioperi della metropolitana per la notte di Capodanno    Secret London",
-   "s": [
-    961
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Sono stati annunciati scioperi della metropolitana per la notte di Capodanno",
-     "o": "Secret London",
-     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV1JhQ0lFaUFpWVYtQnZXT0YtakFhSXVpcGFZM2tpbmRfMHNHdGZrSFppcHNDdlpHX1lTVGxWcWpGa2s2WWhPTVNjRGlzTVpCMFhWUjhYN3lZbG1SOVhuQU9mQURNTFRtal84NkJrYlMtNE4xejFyanBRNnpBY0pOSQ?oc=5",
-     "d": "2026-12-24"
-    }
-   ],
-   "terms": [
-    [
-     "annunciati",
-     "temi"
-    ],
-    [
-     "capodanno",
-     "temi"
-    ],
-    [
-     "metropolitana",
-     "temi"
-    ],
-    [
-     "stati",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-24-sono-stati-annunciati-scioperi-della-metropolitan"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "Sciopero",
    "h": "Sfruttamento",
    "r": "Nazionale",
    "l": "Italia",
@@ -311677,20 +311620,26 @@
    "o": "Spagna, sciopero dei rider a Natale ferma Glovo, Uber Eats e Just Eat e minaccia Capodanno    Euronews.com",
    "s": [
     12,
-    609
+    315
    ],
    "auto": true,
    "news": [
     {
-     "t": "Si potrà chiedere la consegna a domicilio a Natale? Ecco come lo sciopero influisce su Glovo, Uber Eats e Just Eat",
-     "o": "Demócrata",
-     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONnJVQjZ2eUwxN2Z4N3dNTDJ4eUtyci1jRTljd2xxVG5OblJ6U1FHcC1rVl9TbmdfajRDM2psVkJod2QwcEVEeDRRQXp5bkU5dVZTXzl0eVpUc2lwazZEQXV1aG9EUUZXRjRFWFF4UnJGUDRlaGs3RnpaV0t0bTlnMmpaMWdVLUh0MWdCYk0tYjQwenlYOHfSAZsBQVVfeXFMTXN0czVKbnMzMkdLWFpPNVpUYVpUSzdOUlZDTmpVQTJSNldxZnlnZk8zVWNySmNvbFhHamFNNHozVENFbHJWT212Zy1FV0haSnllWGU4LU1SRkc4X1IxMUtaQWRsZlRUTVFxeEhkRjUzOEJYNGstbjNaWnowX3lGTC1FaXBfTE1rRmxtTkJaOE5KaDRETDJPeU1FM28?oc=5",
+     "t": "Scioperi a Natale e Capodanno, possibili disagi per chi vola in Portogallo e Spagna: chi si ferma",
+     "o": "The Flight Club",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU043aVZVaEdqal9ZMUlHc2RFUG92Z3Bxbmg5VzRkcWxQUEVzb3FxTnZhcF82c3JZMkhuTzJiYjVXS2FTRmZvV3ljX3VIamZ4ejA1VXpmQTQtTl85VU1pblJjM2FjUzU1dEt2djhWaU9VSVBSR3JQdHdHbzQyVE5OUGVBQjdudnlJT2dIVlJzNDZrOHpZMlEzd3ZieXZWd9IBowFBVV95cUxNZlZiRVNDVGpLa0hrMUNuV3VTQmM5MUNXS3g3WHFiYXhLZkhtR05GS2F4NHR6NkJMd0Vta2N4cmhGU0xraWo0TkhBYmVnNzJrUEhDNV82c0pIT21tZnluQU5KV3c0bUhMaWZSVGlVX1BrRmk5RjdySnFZdndFd1c4eHpGRTJRbTFJejJKNlYwZUVWendGWG1SZXdLVFB2M2wtcUtR?oc=5",
      "d": "2026-12-24"
     },
     {
      "t": "Spagna, sciopero dei rider a Natale ferma Glovo, Uber Eats e Just Eat e minaccia Capodanno",
      "o": "Euronews",
      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPalNkbm51THc1bmFDN3Z3c0U3Q25JLUNiVG1mZWpaQm0zTW9lSUlRTmV6SV96MjJMRlZHNVNkd2ZwdXdDSHVqaXEzSmVFQ0FGeXNfRWZSdXhyNFNkYUVrMWh6Y05fd3YwRmJscFVuXy0xTFdNWUI2N3M3REl4eXBmVnp4ZURJUVJ5eTBEd2xlaDdXTU5JaTYySFdMQVFJQ1hEenF6amNUcXR1X0t0bl9SQUFENFJhN2d2b2JPM3RqVS0?oc=5",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "Sciopero dei rider in Spagna: servizi Glovo, Uber Eats e Just Eat a rischio a Natale e Capodanno",
+     "o": "Euronews",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSjNwdHJMQjU1NGFUN0VObUJHSkZFWXpSNjNJa3o0ZndSMlZYdHpvZ3VmeV9nR251SmVQZXpuaVlzZVJ2N21oZWZZN1lDV1hWVi1NT0xOMzA3TnR1VmNlaDV0QUtqR1R3bWo2dnBWdUQyTlJvelpIdC0xX1FrU3lYYWdDMG1lWEVIc19VZWpncUZ3VFhWb181Z1Y0OWpFY2VDTlcwYlozQ1RyWGRGOHFZM2pzSUJtd25zVnZaREtrbGpuaTA?oc=5",
      "d": "2026-12-25"
     }
    ],
@@ -311733,6 +311682,50 @@
     ]
    ],
    "v": "e-2026-12-24-spagna-sciopero-dei-rider-a-natale-ferma-glovo-ub"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "Sciopero",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Sono stati annunciati scioperi della metropolitana per la notte di Capodanno",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Sono stati annunciati scioperi della metropolitana per la notte di Capodanno    Secret London",
+   "s": [
+    961
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Sono stati annunciati scioperi della metropolitana per la notte di Capodanno",
+     "o": "Secret London",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV1JhQ0lFaUFpWVYtQnZXT0YtakFhSXVpcGFZM2tpbmRfMHNHdGZrSFppcHNDdlpHX1lTVGxWcWpGa2s2WWhPTVNjRGlzTVpCMFhWUjhYN3lZbG1SOVhuQU9mQURNTFRtal84NkJrYlMtNE4xejFyanBRNnpBY0pOSQ?oc=5",
+     "d": "2026-12-24"
+    }
+   ],
+   "terms": [
+    [
+     "annunciati",
+     "temi"
+    ],
+    [
+     "capodanno",
+     "temi"
+    ],
+    [
+     "metropolitana",
+     "temi"
+    ],
+    [
+     "stati",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-24-sono-stati-annunciati-scioperi-della-metropolitan"
   },
   {
    "d": "2026-12-24",
@@ -312332,77 +312325,6 @@
   },
   {
    "d": "2026-12-25",
-   "t": "Sciopero",
-   "h": "Sfruttamento",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "rider",
-   "x": "Spagna, sciopero dei rider a Natale ferma Glovo, Uber Eats e Just Eat e minaccia Capodanno",
-   "m": [
-    "rider"
-   ],
-   "o": "Spagna, sciopero dei rider a Natale ferma Glovo, Uber Eats e Just Eat e minaccia Capodanno    Euronews.com",
-   "s": [
-    12,
-    1102
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Spagna, sciopero dei rider a Natale ferma Glovo, Uber Eats e Just Eat e minaccia Capodanno",
-     "o": "Euronews",
-     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPalNkbm51THc1bmFDN3Z3c0U3Q25JLUNiVG1mZWpaQm0zTW9lSUlRTmV6SV96MjJMRlZHNVNkd2ZwdXdDSHVqaXEzSmVFQ0FGeXNfRWZSdXhyNFNkYUVrMWh6Y05fd3YwRmJscFVuXy0xTFdNWUI2N3M3REl4eXBmVnp4ZURJUVJ5eTBEd2xlaDdXTU5JaTYySFdMQVFJQ1hEenF6amNUcXR1X0t0bl9SQUFENFJhN2d2b2JPM3RqVS0?oc=5",
-     "d": "2026-12-25"
-    },
-    {
-     "t": "Londra, revocato lo sciopero della metro a Capodanno",
-     "o": "Londra Da Vivere",
-     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRE8tWHVjZW5uZ1lsVkg2dFR4dTE3N0ZKMG1DOUxqZG5mQWp6MDBLX09uaGp5Wm1LNjdzMmVGbU1tVG1SR3JkTk5UdWttZE56blhTSVYteU51ZENVZDctS2p3NEhTZ2dyMzRCenhUTnlmbnBoR1ZlYW5OaldIcjJtTk9oWmRUeURrY1JyMHg4Zi1RWHIyaTc2Yw?oc=5",
-     "d": "2026-12-25"
-    }
-   ],
-   "terms": [
-    [
-     "eats just",
-     "temi"
-    ],
-    [
-     "ferma glovo",
-     "temi"
-    ],
-    [
-     "glovo uber",
-     "temi"
-    ],
-    [
-     "just minaccia",
-     "temi"
-    ],
-    [
-     "minaccia capodanno",
-     "temi"
-    ],
-    [
-     "natale ferma",
-     "temi"
-    ],
-    [
-     "rider natale",
-     "temi"
-    ],
-    [
-     "spagna",
-     "temi"
-    ],
-    [
-     "uber eats",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-25-spagna-sciopero-dei-rider-a-natale-ferma-glovo-ub"
-  },
-  {
-   "d": "2026-12-25",
    "t": "Occupazione",
    "h": "Lavoro",
    "r": "Nazionale",
@@ -312564,7 +312486,8 @@
    ],
    "o": "Sciopero mezzi pubblici gennaio 2027: bus, tram, metro e fasce garantite in Italia    missionline",
    "s": [
-    279
+    279,
+    1102
    ],
    "auto": true,
    "news": [
@@ -312585,6 +312508,12 @@
      "o": "missionline",
      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1X0FmUHhLQjZZaE5wMVB4QlVzc2ZzX2FHMG9mRU85MTJaM2lYRmpPOVFjem9sUHJxNkQ5aEF4VFUxZGJ0QlNYaUJaSUhhN2lDYzN6TGNYdkV4MnJiTmFZNHlOWUxMWXp3aDlBWnJrSkw1dzN5?oc=5",
      "d": "2026-12-27"
+    },
+    {
+     "t": "Londra, revocato lo sciopero della metro a Capodanno",
+     "o": "Londra Da Vivere",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRE8tWHVjZW5uZ1lsVkg2dFR4dTE3N0ZKMG1DOUxqZG5mQWp6MDBLX09uaGp5Wm1LNjdzMmVGbU1tVG1SR3JkTk5UdWttZE56blhTSVYteU51ZENVZDctS2p3NEhTZ2dyMzRCenhUTnlmbnBoR1ZlYW5OaldIcjJtTk9oWmRUeURrY1JyMHg4Zi1RWHIyaTc2Yw?oc=5",
+     "d": "2026-12-25"
     }
    ],
    "terms": [
@@ -312618,22 +312547,16 @@
    "r": "Nazionale",
    "l": "Italia",
    "a": "da verificare",
-   "x": "Oggi lo sciopero. Il corteo parte alle 9 da San Faustino",
+   "x": "Sciopero, 10mila in piazza: corteo pacifico tra bandiere e striscioni",
    "m": [
     "da verificare"
    ],
-   "o": "Oggi lo sciopero. Il corteo parte alle 9 da San Faustino    ÈliveBrescia TV",
+   "o": "Sciopero, 10mila in piazza: corteo pacifico tra bandiere e striscioni    ÈliveBrescia TV",
    "s": [
     970
    ],
    "auto": true,
    "news": [
-    {
-     "t": "Oggi lo sciopero. Il corteo parte alle 9 da San Faustino",
-     "o": "ÈliveBrescia TV",
-     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN0lFaVR0YnBfMGcyODZ2cUt1VERKQnZPRFZ2Z0NPZVNZYUVyRlRYZnN0NmNqY2swZmNGaDNrTUh1dGZmeG10MHVpekFxQ2l3NjFCdmlpMTN4Smx4OEtzWThQdFlCc3QwY1U2WldfQlZ1Z0g3MENDNDdGRGJKLTFWTzU3NXdyRE5RanhZZ2pn0gGWAUFVX3lxTE1JeHRfVVZKUHFOS2ZTQ1pMOHNJNVZVNkEzYmNVQVQ4OVFqenR1dnFyOVVEeFNXMXYtMllDLV9DN24zSFAyM0oxSFBHUW1lN2NxcjlINUZCS0w3dVhIZFowMW0yRUdpelBSTjJFVUotdkRTTmZMb0lBamFGTlNBWVhhMXBReGRKcmZCbzVPc3J4c1ZfQ3dadw?oc=5",
-     "d": "2026-12-25"
-    },
     {
      "t": "Sciopero, 10mila in piazza: corteo pacifico tra bandiere e striscioni",
      "o": "ÈliveBrescia TV",
@@ -312641,8 +312564,21 @@
      "d": "2026-12-25"
     }
    ],
-   "terms": [],
-   "v": "e-2026-12-25-oggi-lo-sciopero-il-corteo-parte-alle-9-da-san-fa"
+   "terms": [
+    [
+     "10mila piazza",
+     "temi"
+    ],
+    [
+     "bandiere striscioni",
+     "temi"
+    ],
+    [
+     "pacifico bandiere",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-25-sciopero-10mila-in-piazza-corteo-pacifico-tra-ban"
   },
   {
    "d": "2026-12-25",
@@ -312691,6 +312627,77 @@
     ]
    ],
    "v": "e-2026-12-25-chiusura-henkel-anche-quadrini-al-presidio-dei-la"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "Sciopero",
+   "h": "Sfruttamento",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "rider",
+   "x": "Spagna, sciopero dei rider a Natale ferma Glovo, Uber Eats e Just Eat e minaccia Capodanno",
+   "m": [
+    "rider"
+   ],
+   "o": "Spagna, sciopero dei rider a Natale ferma Glovo, Uber Eats e Just Eat e minaccia Capodanno    Euronews.com",
+   "s": [
+    12,
+    1102
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Spagna, sciopero dei rider a Natale ferma Glovo, Uber Eats e Just Eat e minaccia Capodanno",
+     "o": "Euronews",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPalNkbm51THc1bmFDN3Z3c0U3Q25JLUNiVG1mZWpaQm0zTW9lSUlRTmV6SV96MjJMRlZHNVNkd2ZwdXdDSHVqaXEzSmVFQ0FGeXNfRWZSdXhyNFNkYUVrMWh6Y05fd3YwRmJscFVuXy0xTFdNWUI2N3M3REl4eXBmVnp4ZURJUVJ5eTBEd2xlaDdXTU5JaTYySFdMQVFJQ1hEenF6amNUcXR1X0t0bl9SQUFENFJhN2d2b2JPM3RqVS0?oc=5",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "Londra, revocato lo sciopero della metro a Capodanno",
+     "o": "Londra Da Vivere",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRE8tWHVjZW5uZ1lsVkg2dFR4dTE3N0ZKMG1DOUxqZG5mQWp6MDBLX09uaGp5Wm1LNjdzMmVGbU1tVG1SR3JkTk5UdWttZE56blhTSVYteU51ZENVZDctS2p3NEhTZ2dyMzRCenhUTnlmbnBoR1ZlYW5OaldIcjJtTk9oWmRUeURrY1JyMHg4Zi1RWHIyaTc2Yw?oc=5",
+     "d": "2026-12-25"
+    }
+   ],
+   "terms": [
+    [
+     "eats just",
+     "temi"
+    ],
+    [
+     "ferma glovo",
+     "temi"
+    ],
+    [
+     "glovo uber",
+     "temi"
+    ],
+    [
+     "just minaccia",
+     "temi"
+    ],
+    [
+     "minaccia capodanno",
+     "temi"
+    ],
+    [
+     "natale ferma",
+     "temi"
+    ],
+    [
+     "rider natale",
+     "temi"
+    ],
+    [
+     "spagna",
+     "temi"
+    ],
+    [
+     "uber eats",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-25-spagna-sciopero-dei-rider-a-natale-ferma-glovo-ub"
   },
   {
    "d": "2026-12-25",
@@ -313092,55 +313099,6 @@
   },
   {
    "d": "2026-12-26",
-   "t": "Blocco",
-   "h": "Pace e riarmo",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "L’ultimatum di Eisenkot: “Hamas disarmi in 4 mesi o attaccheremo Gaza”",
-   "m": [
-    "armi",
-    "gaza"
-   ],
-   "o": "Centinaia di manifestanti pro-Netanyahu hanno bloccato l’autostrada Ayalon e si sono scontrati con la polizia. L’Idf uccide il capo di Stato maggiore di Hezbollah",
-   "s": [
-    25
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "L’ultimatum di Eisenkot: “Hamas disarmi in 4 mesi o attaccheremo Gaza”",
-     "o": "la Repubblica · Homepage",
-     "u": "https://www.repubblica.it/esteri/2026/12/26/news/hamas_israele_cessate_il_fuoco_cosa_serve-425826784/",
-     "d": "2026-12-26"
-    }
-   ],
-   "terms": [
-    [
-     "armi",
-     "temi"
-    ],
-    [
-     "eisenkot",
-     "temi"
-    ],
-    [
-     "gaza",
-     "temi"
-    ],
-    [
-     "hamas",
-     "temi"
-    ],
-    [
-     "mesi",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-26-l-ultimatum-di-eisenkot-hamas-disarmi-in-4-mesi-o"
-  },
-  {
-   "d": "2026-12-26",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Nazionale",
@@ -313209,9 +313167,21 @@
      "d": "2026-12-27"
     },
     {
-     "t": "Israele, Eisenkot: \"Linea dura contro i manifestanti violenti\"",
+     "t": "Scontri e tensione alle proteste a Tel Aviv, carica la polizia a cavallo",
      "o": "Il Sole 24 Ore",
-     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdTRTbWozbWtoYlBoOEs3d0xKY2xSZk1rMk4zSkFhZF83My13MHdCNXdxUEd2Ti1LZlotWVNmNjhLRXA0akRSQ25oYlkwQ0ZqN1g5MEZCNDVKcWNPeUNkOTJCRDB2WkdMb09RV0lJQ2RhcHAxTmpkMS1FU0Vtc0lKWTc3V0VqajBBS3hJbWhCOXp6ZHk5bnFPa29ZZG82WWhLQk9mZGNVSXBkQ09lRE1v?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUdJV2Rfdy1Ha2t4SThmUThpdXNrLVlZX1V4TTBBZ04zZlFySnROZVVxOUtwTDNLYTEzUXp2czhFZldteVAxLWdrcDBkY3BadE5vNlVmSzNMeVVOSVprRXRyWnV5UjlJQzc1X2xMOUJpd3QtV2xxc1NUY3FNNTNLRVVfV19rVDhHYzBXcm9lQ3VTUFVaZU9uOU9kUjgwZlBJRzZCWXZpTHh2ekh5RDNPSEpMdw?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "Israele, a Tel Aviv proteste contro il governo: scontri e arresti",
+     "o": "Il Sole 24 Ore",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOemRqTzRRVFVxZUxocU1Eb1pJbnN2LXBsTFlkTnFLalFtV2FIMmh6ZUZtVHVBVHhSYzN2b2F1elgxbTE2eFhpOHBaN1E2SWJpZ2pIdlVQekxEOFBaN1JyWGxLV1J0RG1wYlZKNmhPOFk5ZlU0VEc3NXRZQWY0ekFTeGtYYlBRU1owX0tCVVQ1S195ZlNQTXBodFZKRG5NdFpBaUxiM3UzdWhGUDl0aGgwOWZn?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "Israele, esplode la protesta antigovernativa: 100 arresti, oltre 70 feriti",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDdzR1pTYkQ0dWZGSHdOd256a19XNTlVaUNyal9PQkdfeGVWR1R1T1NSX2hpTW5RVkRoeVVQUTc5YUZuQkFwTXR3WWZLSXlCRUFZZC1uWWV2NU1aTndqMkRTU1RYeVRvc2JWLXZvMUlvNlZpVGo1dWNGRkh2MGl3UHBR?oc=5",
      "d": "2026-12-27"
     },
     {
@@ -313224,6 +313194,12 @@
      "t": "Israele, a Tel Aviv proteste contro il governo: scontri e arresti · Video",
      "o": "Quotidiano.net",
      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1JhZDlSemlWcXgyN2lxQ0I5QjFiUEVOZ2pWZU5YYWJWT0ZmNW5FUXp1aG5UNVZIeHJiVndwMU9GZnJ2a1FnZUFFTEpjQnJDeTJZRmdkeWdLRHkzWXZNVjN5NXFKenNuQXdnUkplenVfSnB0NWhiVEdTbzBKN2V2YThaVUJWM1AyVEwwOEhZRmM4dDBQRmVJeEdZejRWTWxlbGIxYm0xeWlIdlF5b1otdjV3?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "Tel Aviv, proteste contro il nuovo governo: scontri e arresti · Video",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcU5ESlFORE9UMjlDNEJpN3ZLSWpHa0ctTGdMTzYwTnNLSzZJNF9Md0NHX1diZU1zYnI2VmtiMlhDMGIxVHBwNVVpUzJtNklybjVwYkl2QWxxRDFSUmE1ZHJUWUZOclQzNHRKd0tzNGtIeHJGT25sd0IteFJfb29fSlEwMF9FVnNkWWNTdWt3UDd1UUxZbk9oeEI4c0NYMTU4dlhIaU05bEFTQQ?oc=5",
      "d": "2026-12-27"
     },
     {
@@ -313251,15 +313227,15 @@
      "d": "2026-12-27"
     },
     {
-     "t": "Israele, esplode la protesta antigovernativa: 100 arresti, oltre 70 feriti",
-     "o": "Quotidiano.net",
-     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDdzR1pTYkQ0dWZGSHdOd256a19XNTlVaUNyal9PQkdfeGVWR1R1T1NSX2hpTW5RVkRoeVVQUTc5YUZuQkFwTXR3WWZLSXlCRUFZZC1uWWV2NU1aTndqMkRTU1RYeVRvc2JWLXZvMUlvNlZpVGo1dWNGRkh2MGl3UHBR?oc=5",
-     "d": "2026-12-27"
-    },
-    {
      "t": "Tel Aviv, I manifestanti anti-governativi invadono autostrada Ayalon",
      "o": "Rai News",
      "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTkFOQnpvZDNZc253Uzd5Q1BmaEpvT2k4V1gtMWkydDZ2SkFiRHEtbnRjSjZSeTFnS3FSV0phMDRNOFd2cnhYWjJuQlZxSEI4clU2aGdmU3A4MjgxQ2dWM1l0RklxTC1ZeENHZmpsNHV1TjhodFdHdmNGTzRmdkpURHdXM1ZzUVZMUklTVUxDM3J6Rm12aDJBRS0yTEVCVXg2ZzdIS0l2ZUxaY19iN1RMbC1EWnlBR3E0Rm1mY1hXVllSQXh5TWF5REtCbnAxclRxbE00TVN5MjRiWmctVGVF0gHkAUFVX3lxTE1jYnM2azROZWdCZ3hSd05GelVDbmVpRElCYU04aWNVU2dOOUV6NGtfV19PeUREWkFpWm9GSFgzcGZ2b2FqczRlMHpmZEU1QU9LSmJFbUtfcVNBdmlQR0NyTGl4WnA4d0lKeUlwcWZOZjFrUUs3UXd6U29IREViNUJxbHpfeVJ0eG1FM1N2WHlXeGxRVC0tV0g1NWxhRW12cU1VZ3dHZGp4SFkxUW5TOGE0azFDU1VjUzd6dzRGZmlMSTBTSjN1SXUxeFkwcElUeEJBczIwQTJnN2lhTVk3enhpbDRuUg?oc=5",
+     "d": "2026-12-26"
+    },
+    {
+     "t": "A Parigi si sono verificati cortei spontanei e non autorizzati di giovani manifestanti, sgomberati dalla polizia",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQmsySENYckRLeTV0NDlPa3N6R0VOWVR1bmRYR3JYVWdZeWJkblF6VENRUG9PVTR6dEU3ZjkxdWdtTnNPZjkxRUVxcjBsejBwV3RKWnhiclR6REZoNlRBYVZNbnR6Q20tbTBjOXIycmIzQmJ6aWRGNC03MzFkTm5jXzBUSWRZZG9TSWZ2bl9ZbDlQVE9sV015RGNVQUkyX0lpUFIxVWw2cUhNZmtueEpMTnBHTmd4Y1dWcWpzNTVQVFRKSC05cXhIYlFDQmVuZTZNZTAtWk1YSjVfdUIxejZ3WnkzQ0ducnNENVRxQXFaaw?oc=5",
      "d": "2026-12-26"
     }
    ],
@@ -313626,7 +313602,7 @@
    "h": "Scuola e università",
    "r": "Sicilia",
    "l": "Catania",
-   "a": "da verificare",
+   "a": "CGIL",
    "x": "Sciopero dei trasporti dicembre 2026: calendario e orari città per città",
    "m": [
     "scuola",
@@ -313634,6 +313610,7 @@
    ],
    "o": "Sciopero dei trasporti dicembre 2026: calendario e orari città per città    Virgilio",
    "s": [
+    132,
     826,
     227,
     99
@@ -313657,6 +313634,12 @@
      "o": "Qualitytravel.it",
      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONkRFV3ROcHMzRHI2ejRtbDdtTzdyN3hIbTFSaHFaQmg2U1Z3ZHU1OGh3WnNqWlN1Znl0bzFuMlpJNU85V3dueUJxdzhtcGVXV1ZoOUJhcWhHMDdlYXQzQjYxQjZoX1BEWWp6V3FCWkoybFRmbHhGdGtqN0lkeFZyV1NySjc0a201ZW10ekJB?oc=5",
      "d": "2026-12-27"
+    },
+    {
+     "t": "Calendario scioperi 28 dicembre 2026 – 3 gennaio 2027: vertenze, mobilitazioni e iniziative Cgil",
+     "o": "CGIL",
+     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOTh1WHFnaVB2b2JodUozUThyUzVfM0NlSEp0U21qVEJ0aUJXTm92TGU5ZnltUjNZLUQ0QzlCeE9VSTBieElrUGFKNFY3TUJtelQ2YnZXVjdyTGotOGZjRXpzb0NYd1Z2LU0wdTVnVHBuZFUyZ3RLYVBtamJ1TlMzUEsyc0x0NlRqcXR0X2hreV9XNHhSVERBcTJXWUg5d2J5VVVyVFFzd3pQZHF4d09hMzE3cXNGZE5ycVpiMlhtRFRvT3Yyb0xPbl9DbHBEUmFBaGxGc1V5Z0Q4U3NYanZ4WXlKLUVlZw?oc=5",
+     "d": "2026-12-27"
     }
    ],
    "terms": [
@@ -313667,6 +313650,10 @@
     [
      "calendario orari",
      "temi"
+    ],
+    [
+     "cgil",
+     "attori"
     ],
     [
      "scuola",
@@ -313738,11 +313725,11 @@
    "r": "Nazionale",
    "l": "Italia",
    "a": "da verificare",
-   "x": "Scioperi gennaio 2027, 26 agitazioni tra treni e voli",
+   "x": "Scioperi gennaio 2027, le 26 date tra treni, voli e bus",
    "m": [
     "da verificare"
    ],
-   "o": "Scioperi gennaio 2027, 26 agitazioni tra treni e voli    Sbircia la Notizia Magazine",
+   "o": "Scioperi gennaio 2027, le 26 date tra treni, voli e bus    Sbircia la Notizia Magazine",
    "s": [
     1063,
     186
@@ -313756,7 +313743,7 @@
      "d": "2026-12-26"
     },
     {
-     "t": "Scioperi gennaio 2027, 26 agitazioni tra treni e voli",
+     "t": "Scioperi gennaio 2027, le 26 date tra treni, voli e bus",
      "o": "Sbircia la Notizia Magazine",
      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVUotQWZJdnBfTXFWbUFRaDFuR1l5c1BwSEt1SmZ1ei1YWlB3YUhILW0zd01FMmdyQ3FodWhRcFhpMEFPaXdPV2VmQ3NuWlhFLTQ4R2tvLWdHMW0xSjBoaTBwRHdhUGR4RWZBcTZtWUtpeXNTYnhEMUhaS3cwVGE5N2V4LVIxY1hRNV9JZUdBSjZTd255S0JiUXg4c0ZIekhsMmZKYVhLVFJ5OFE?oc=5",
      "d": "2026-12-27"
@@ -313764,7 +313751,7 @@
    ],
    "terms": [
     [
-     "agitazioni",
+     "2027 date",
      "temi"
     ],
     [
@@ -313776,7 +313763,56 @@
      "temi"
     ]
    ],
-   "v": "e-2026-12-26-scioperi-gennaio-2027-26-agitazioni-tra-treni-e-v"
+   "v": "e-2026-12-26-scioperi-gennaio-2027-le-26-date-tra-treni-voli-e"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Blocco",
+   "h": "Pace e riarmo",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "L’ultimatum di Eisenkot: “Hamas disarmi in 4 mesi o attaccheremo Gaza”",
+   "m": [
+    "armi",
+    "gaza"
+   ],
+   "o": "Centinaia di manifestanti pro-Netanyahu hanno bloccato l’autostrada Ayalon e si sono scontrati con la polizia. L’Idf uccide il capo di Stato maggiore di Hezbollah",
+   "s": [
+    25
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "L’ultimatum di Eisenkot: “Hamas disarmi in 4 mesi o attaccheremo Gaza”",
+     "o": "la Repubblica · Homepage",
+     "u": "https://www.repubblica.it/esteri/2026/12/26/news/hamas_israele_cessate_il_fuoco_cosa_serve-425826784/",
+     "d": "2026-12-26"
+    }
+   ],
+   "terms": [
+    [
+     "armi",
+     "temi"
+    ],
+    [
+     "eisenkot",
+     "temi"
+    ],
+    [
+     "gaza",
+     "temi"
+    ],
+    [
+     "hamas",
+     "temi"
+    ],
+    [
+     "mesi",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-26-l-ultimatum-di-eisenkot-hamas-disarmi-in-4-mesi-o"
   },
   {
    "d": "2026-12-26",
@@ -314095,6 +314131,7 @@
    ],
    "o": "'Incarcerati ingiustamente. Non li lasceremo da soli e continueremo la loro battaglia'",
    "s": [
+    10,
     11,
     14,
     22,
@@ -314103,6 +314140,7 @@
     33,
     44,
     45,
+    49,
     57,
     58,
     190
@@ -314152,13 +314190,19 @@
      "d": "2026-12-27"
     },
     {
+     "t": "A Milano al corteo pro-Pal anche Siher: \"Ogni notte in prigione mostra che siamo sulla strada giusta”",
+     "o": "L'Unione Sarda",
+     "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQXZ2TkhVYmFWUEhWQ2lMOXYxM2pNWl82cWswNEFSU3JET3Y1THdpTG5ZalR2MlBTU2xXblBmdkNfSHZNcDMwUVhLWlBUZFRiTXhTbnFlUF9NVjluYkttX2lXZzJkbGpGYkVjYXpubmdRXy1ESlA1TjJ1cEhVN0s4QVRBdG5HLVpjZ1hkOHlqRFp4Q0U2czZyNTR1MktUXzUwMlNZZGpaejh3RFN2MzJLQmpHa3RGQW81OGFSUFFxX2FRX2xYYmxYSEx5TWNfT08zYkxEMjQtdnlWRmdGRmFHV3BHOGd6R1NqTmtoYWw2RDhPQdIB-gFBVV95cUxQQnJ0XzdOSUJ0cTBtVFJaYzFrTDN1NTFpTVRhaGszRnpBVGlKeGtkUVJROXE3UkNEY1pHYzlfek1tbDBVSzhTUHIxMlZRVzBNYkE3VE5nSmdscVZVMTJiVnZ1d2o5M3o5VEdCWTJLV1I2cnhDbzdPWm1aSWRlOUVabWJzUFpTNEdrN0trcmc1VHhXNVVSd01rd0VXa0FrVGZLcHJyR3FOYXdZaTQwUlNVYm85R1p5MTZmM204eTF5WThPa3N5dVBuZEZXR0xPRXBIRGlGX2VfeHVtcmZfNzBKNHgwc1BfNVhoTzIyM3BSTGYyNGFKNnd2MW1R?oc=5",
+     "d": "2026-12-27"
+    },
+    {
      "t": "ESCLUSIVO - Hannoun, a Milano il corteo un anno dopo l’arresto",
      "o": "Il Giornale",
      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUWFjV3ZiWVVYWGNXYVBsWnB2aVFIa0dWbHkzZlo4UEdwY1B3WllyRnVINjBJbGt2XzctS2c3UVRjVmQ1TWZzcE9jT2d5ZGFVbEplR3FXOVoyU2pZUm1jSkNsS2hSMTJTUkRqQlVZaFNmOXRoYTI1TC10eTRPa0dOX1BCOXdrRTNhVGpMZmg1UXJjWEhnbkM3Y05PamE2TGQ2MVQ2S3o0a1ZsakRuSDltQWxPMDNiTWpidENxd0xJRDNhbkxLV3A0RA?oc=5",
      "d": "2026-12-27"
     },
     {
-     "t": "Milano, Siher guida il corteo per Hannoun: “Atto criminale, il governo ci reprime ma non ci fermerà”",
+     "t": "Milano, l’indagato Siher guida il corteo per Hannoun: “Atto criminale, il governo ci reprime ma non ci fermerà”",
      "o": "Il Giornale",
      "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdkJqOWdsT2dWTjdPTWg2SEk1N0R0MGFVMlBiSDN3X3c2cVlDMEw2Q08yNVJCc0dHUEJjVUQtZzNNZW50bnVHSTI5MUQ3OURMRWJ1U0t1WkNpNFJtZGxLM18yQnlEZ3ZGQzh2X0JGaFpUUGdZVEQ2ZWFVU3FyUk1PY1hQeFFvOEZ4TW9HRklqbHRPVmJRSmQ0UjRJVkNkN2JNbHQteUdnZkZSa3dIQnRfNEJ2M0thY3gtU0FNTlRQSnRRVjRKc2VuYnpR?oc=5",
      "d": "2026-12-27"
@@ -314182,15 +314226,21 @@
      "d": "2026-12-27"
     },
     {
+     "t": "A Milano al corteo pro-Pal anche Siher: \"Ogni notte in prigione mostra che siamo sulla strada giusta”",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcElnS0dKWWkyejJkZVF1cjJ6WHBYRHB3R2RiVlFza09Qc0J6V1pUQXJfT2cyTGNtdXRfSkM0UkpxdVdkX1dFNDFNVEVHSGszTzNHbS1EdE1BbzRXTUFmeG9wbDVXcWlWMlR3OWVsUXZQMWhCTzJDZEVGblZEWHNfV2ZaUHdRZ1U3c0tycUcxeEFHd3BRZ2VoVlAwVi04c3ZUeHlZTV9nODNmTnQ3QVJpeXJkaUl4S3F4ZGtQRjIzWUtkcHFORDJsNTVTVC11QWlTNmNpZXFqbFhkOTNaRkgtLWd3?oc=5",
+     "d": "2026-12-27"
+    },
+    {
      "t": "Milano, corteo Pro Pal a un anno dagli arresti degli attivisti palestinesi · Video",
      "o": "Quotidiano.net",
      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUFFIS2dJT1FreUVwazRnMXp0Yl93dDROTjhfQmpTVUt5S1N1ZXNGWnJ6UGRsRXFYTm1qZXRBdHhVRTdiZjA1YWdwczdLVjFJcHZpQ1d2TTI3OTNVMTVObU9iRzRGckhtSGN1eWRjZi10TEFfWVJqRHFQQUljTTBrLWUxWmJfR3lMZDR2QzRlZ2hFYktGSWJvSWlyd1dFVF83dzY5REQ2WXRIT195Y3cxX3pmNzdGaldwYURrS3dDZHg?oc=5",
      "d": "2026-12-27"
     },
     {
-     "t": "A Milano al corteo pro-Pal anche Siher: \"Ogni notte in prigione mostra che siamo sulla strada giusta”",
-     "o": "Quotidiano.net",
-     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcElnS0dKWWkyejJkZVF1cjJ6WHBYRHB3R2RiVlFza09Qc0J6V1pUQXJfT2cyTGNtdXRfSkM0UkpxdVdkX1dFNDFNVEVHSGszTzNHbS1EdE1BbzRXTUFmeG9wbDVXcWlWMlR3OWVsUXZQMWhCTzJDZEVGblZEWHNfV2ZaUHdRZ1U3c0tycUcxeEFHd3BRZ2VoVlAwVi04c3ZUeHlZTV9nODNmTnQ3QVJpeXJkaUl4S3F4ZGtQRjIzWUtkcHFORDJsNTVTVC11QWlTNmNpZXFqbFhkOTNaRkgtLWd3?oc=5",
+     "t": "Milano, al corteo pro-Pal spunta anche Youssef Siher: «Ogni notte in carcere dimostra che siamo sulla strada giusta» - Il video",
+     "o": "Open",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZUNmMmpzcnhSSnd2SjBiVW1xVEMycjZ6V3BqeW95ajNjckhaVE05SWdpTDlNUld0Zl9xWThUbDJ2c2FnZzluSjcwSFo0Tl9WVXRrTnF1anZxeDIwaHVkZlh1eEFMQkNrc0xmOEpDaXM2OWdzbzBzMW4wWk80TDUyTEoyWWx5MEIySTlvM2FB?oc=5",
      "d": "2026-12-27"
     },
     {
@@ -314273,58 +314323,6 @@
     ]
    ],
    "v": "e-2026-12-27-babbo-natale-non-esiste-ges-s-le-parole-del-parro"
-  },
-  {
-   "d": "2026-12-27",
-   "t": "Occupazione",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Franck Sauzée ha un’altra vita, mistero risolto e preoccupazioni cancellate in Francia: cosa fa oggi l’ex calciatore",
-   "m": [
-    "da verificare"
-   ],
-   "o": "L'ex calciatore di Marsiglia e Atalanta, che vinse la Champions League nel 1993, dopo essere stato commentatore in tv e voce della versione francese di FIFA per anni ha fatto perdere le sue tracce. Adesso si sa perché Sauzée ha deciso di ca",
-   "s": [
-    27
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Franck Sauzée ha un’altra vita, mistero risolto e preoccupazioni cancellate in Francia: cosa fa oggi l’ex calciatore",
-     "o": "Fanpage",
-     "u": "https://www.fanpage.it/sport/calcio/franck-sauzee-ha-unaltra-vita-mistero-risolto-e-preoccupazioni-cancellate-cosa-fa-oggi-lex-calciatore/",
-     "d": "2026-12-27"
-    }
-   ],
-   "terms": [
-    [
-     "francia",
-     "temi"
-    ],
-    [
-     "l'ex",
-     "temi"
-    ],
-    [
-     "mistero",
-     "temi"
-    ],
-    [
-     "preoccupazioni",
-     "temi"
-    ],
-    [
-     "un'altra",
-     "temi"
-    ],
-    [
-     "vita",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-27-franck-sauz-e-ha-un-altra-vita-mistero-risolto-e-"
   },
   {
    "d": "2026-12-27",
@@ -314558,6 +314556,50 @@
    "d": "2026-12-27",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
+   "r": "Sardegna",
+   "l": "Cagliari",
+   "a": "da verificare",
+   "x": "Taglio dei pini in via Cagliari, la protesta corre sul Web: “Lasciate post-it sui tronchi”",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Taglio dei pini in via Cagliari, la protesta corre sul Web: “Lasciate post-it sui tronchi”    Il Secolo XIX",
+   "s": [
+    36
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Taglio dei pini in via Cagliari, la protesta corre sul Web: “Lasciate post-it sui tronchi”",
+     "o": "Il Secolo XIX",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV09Od0UwMmFPNkU1X1FUV0dVcTRteEJpR2I5bjRfdVBvT1FBRTd1S3VXVUk1dWVKV01ZNHlHQ0RiVHN2UWJUdUlZSjExbWVMSEVic2VGak4xMV9IcTUyNkpHNmdiUHdPek4xcEZYZk1YeUFfNEhSelZ2cTFjN3ZsWVFEbm16a3QyZFRsalA2WHhLUm54YmU2UWl5b2NkZw?oc=5",
+     "d": "2026-12-27"
+    }
+   ],
+   "terms": [
+    [
+     "corre",
+     "temi"
+    ],
+    [
+     "lasciate",
+     "temi"
+    ],
+    [
+     "pini",
+     "temi"
+    ],
+    [
+     "taglio",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-27-taglio-dei-pini-in-via-cagliari-la-protesta-corre"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
    "r": "Liguria",
    "l": "Genova",
    "a": "da verificare",
@@ -314750,7 +314792,7 @@
     {
      "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
      "o": "La Gazzetta del Mezzogiorno",
-     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVVJmdy1OUjVZTlpBS2pYd2RDZVc3MkhmZEVWS0hTLWFadi0ybGpWQmh3RC1VSmZjMXkxelQ4YTIyUGhWZWdPT2lCSWRWWkMwUjFCTkkwZy0xVS14YkZudVd0cG1NNXgyc2h5bVNsRVNiWHJQM0QtR0lDQ3B4cW44QWV6eVA3U3k3M1lOSHBUbjB6TkNIODI3ZUtka3ZCUlNsNHZrbzd3Ymc0SDhqR3p3eVpLalJnX29GUjZGa25RcDlWcXRrMkJEdU1ZNFF0dWc4amxXVHhPY1FGZlFvQjdtZkZ1MA?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNFROdnBsSFRxb0RpMzcyNlhuc0ZZNXRtQ1c5Q0paVEJoaWl1MW5vYlROSGxuRTI5OFpVMmVzaXpiRS1UNVdxX09mbjExVDlNa0pFWGZybjhhQ21xWjJPOWd4UTJ5OEJBWk00dHU2b3VDb1l1bGhUQ3NzM2h5emxUcjEyRkRlanh0N3hyc3I3VkhTZWcyeEJTLUtzQ0thNEpfVnlZZmJ5blg1VFJxay04VHU2WElwcDFIYk5LMXY5MGx1a19MdFVidThIZUQwTk5NckU3TXJ2ejFtdmc4d25rTFFJQQ?oc=5",
      "d": "2026-12-27"
     }
    ],
@@ -314781,50 +314823,6 @@
     ]
    ],
    "v": "e-2026-12-27-ponte-sullo-stretto-ciucci-studi-confermano-grand"
-  },
-  {
-   "d": "2026-12-27",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Calabria",
-   "l": "Calabria",
-   "a": "da verificare",
-   "x": "Inceneritore di Gioia Tauro, i portuali SUL tornano alla mobilitazione contro il raddoppio",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Inceneritore di Gioia Tauro, i portuali SUL tornano alla mobilitazione contro il raddoppio    Corriere della Calabria",
-   "s": [
-    47
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Inceneritore di Gioia Tauro, i portuali SUL tornano alla mobilitazione contro il raddoppio",
-     "o": "Corriere della Calabria",
-     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWlBoR2NhUHNHVlZWbFRVd1ZhcUVlSm9VSml6SWxydUpqSkYxUEJ1RXBXNGMzN0lNeTI3TXYxMS1lbWEwdXdSN3ZYU3pSR1dxczRGcGNaX0VsMWJvNURKbWFoT2N2ZTNsUGpsYVJUNnBXOUxtNFVXWEpvLWVRdFpvQXRHeFptQWhoanlzeUhlSzNxamJYaTh6bEpRelM5Y0wta01ycHZCcWVERGlsbVh0ZTktVzVUMzBVc20ydllKa1dfWHJ5YVp2SWRmOWZSUHREU3lCcA?oc=5",
-     "d": "2026-12-27"
-    }
-   ],
-   "terms": [
-    [
-     "gioia tauro",
-     "temi"
-    ],
-    [
-     "inceneritore",
-     "temi"
-    ],
-    [
-     "portuali",
-     "temi"
-    ],
-    [
-     "tornano",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-27-inceneritore-di-gioia-tauro-i-portuali-sul-tornan"
   },
   {
    "d": "2026-12-27",
@@ -315028,6 +315026,146 @@
   },
   {
    "d": "2026-12-27",
+   "t": "Sciopero",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "La legge anti-sciopero colpisce anche la logistica: coordiniamoci contro la repressione",
+   "m": [
+    "repressione"
+   ],
+   "o": "La legge anti-sciopero colpisce anche la logistica: coordiniamoci contro la repressione    La Voce delle Lotte",
+   "s": [
+    703
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "La legge anti-sciopero colpisce anche la logistica: coordiniamoci contro la repressione",
+     "o": "La Voce delle Lotte",
+     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3BYaUM2WHpvSDNrbXJIOUUxd2pfMkY5YWNFV1drRlJNMFJkck0yVE1ZRFRLRGVERHFCQzZaY2oxZHhVNG82TVoyY0tPU0dDTU1qVm1wOHZsWEpCek9YRkthUEFmcDVkSk9PcDBBdU5nbFRSU2N6OWhxZF9HaGpPWGVyU3IxMEZGSEozTUpxVF8tSVFzVHJrRjBrRzFQLXc?oc=5",
+     "d": "2026-12-27"
+    }
+   ],
+   "terms": [
+    [
+     "colpisce",
+     "temi"
+    ],
+    [
+     "legge",
+     "temi"
+    ],
+    [
+     "logistica",
+     "temi"
+    ],
+    [
+     "repressione",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-27-la-legge-anti-sciopero-colpisce-anche-la-logistic"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Occupazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Franck Sauzée ha un’altra vita, mistero risolto e preoccupazioni cancellate in Francia: cosa fa oggi l’ex calciatore",
+   "m": [
+    "da verificare"
+   ],
+   "o": "L'ex calciatore di Marsiglia e Atalanta, che vinse la Champions League nel 1993, dopo essere stato commentatore in tv e voce della versione francese di FIFA per anni ha fatto perdere le sue tracce. Adesso si sa perché Sauzée ha deciso di ca",
+   "s": [
+    27
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Franck Sauzée ha un’altra vita, mistero risolto e preoccupazioni cancellate in Francia: cosa fa oggi l’ex calciatore",
+     "o": "Fanpage",
+     "u": "https://www.fanpage.it/sport/calcio/franck-sauzee-ha-unaltra-vita-mistero-risolto-e-preoccupazioni-cancellate-cosa-fa-oggi-lex-calciatore/",
+     "d": "2026-12-27"
+    }
+   ],
+   "terms": [
+    [
+     "francia",
+     "temi"
+    ],
+    [
+     "l'ex",
+     "temi"
+    ],
+    [
+     "mistero",
+     "temi"
+    ],
+    [
+     "preoccupazioni",
+     "temi"
+    ],
+    [
+     "un'altra",
+     "temi"
+    ],
+    [
+     "vita",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-27-franck-sauz-e-ha-un-altra-vita-mistero-risolto-e-"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Calabria",
+   "l": "Calabria",
+   "a": "da verificare",
+   "x": "Inceneritore di Gioia Tauro, i portuali SUL tornano alla mobilitazione contro il raddoppio",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Inceneritore di Gioia Tauro, i portuali SUL tornano alla mobilitazione contro il raddoppio    Corriere della Calabria",
+   "s": [
+    47
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Inceneritore di Gioia Tauro, i portuali SUL tornano alla mobilitazione contro il raddoppio",
+     "o": "Corriere della Calabria",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWlBoR2NhUHNHVlZWbFRVd1ZhcUVlSm9VSml6SWxydUpqSkYxUEJ1RXBXNGMzN0lNeTI3TXYxMS1lbWEwdXdSN3ZYU3pSR1dxczRGcGNaX0VsMWJvNURKbWFoT2N2ZTNsUGpsYVJUNnBXOUxtNFVXWEpvLWVRdFpvQXRHeFptQWhoanlzeUhlSzNxamJYaTh6bEpRelM5Y0wta01ycHZCcWVERGlsbVh0ZTktVzVUMzBVc20ydllKa1dfWHJ5YVp2SWRmOWZSUHREU3lCcA?oc=5",
+     "d": "2026-12-27"
+    }
+   ],
+   "terms": [
+    [
+     "gioia tauro",
+     "temi"
+    ],
+    [
+     "inceneritore",
+     "temi"
+    ],
+    [
+     "portuali",
+     "temi"
+    ],
+    [
+     "tornano",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-27-inceneritore-di-gioia-tauro-i-portuali-sul-tornan"
+  },
+  {
+   "d": "2026-12-27",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Nazionale",
@@ -315129,6 +315267,51 @@
     ]
    ],
    "v": "e-2026-12-27-usa-cuba-gli-abitanti-dell-isola-tra-calma-e-preo"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Manifestazione",
+   "h": "Pace e riarmo",
+   "r": "Liguria",
+   "l": "La Spezia",
+   "a": "da verificare",
+   "x": "Pace e Disarmo, il 208° presidio a La Spezia il 28 dicembre: «Le armi passano dai porti»",
+   "m": [
+    "pace",
+    "armi"
+   ],
+   "o": "Pace e Disarmo, il 208° presidio a La Spezia il 28 dicembre: «Le armi passano dai porti»    Gazzetta della Spezia",
+   "s": [
+    944
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Pace e Disarmo, il 208° presidio a La Spezia il 28 dicembre: «Le armi passano dai porti»",
+     "o": "Gazzetta della Spezia",
+     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSVpIZ0VnZldXNzdPdEpjaGZGTlMzNE1UYi1YWm5vUTBNbWUwTkFqa1FReGRtYjk4a2RhSkNRNkRKcUlfRXU2ZERVZmZfNHFMTlNrUlNpbkltM1lYNWkwbmlha053cEZxNjhVeEsyckdBbGczQWp1eWE5d2VPRXhReEcyRjJzYmIxcjltMmtjVlV2elJuQXVUckV5Uy1LaHlsbHZHZWs4eDY1cnJwOTR4Zkw5Qmx5YnhTMldZNTVPQ0ZUbnB3clphM250RzE?oc=5",
+     "d": "2026-12-24"
+    }
+   ],
+   "terms": [
+    [
+     "armi",
+     "temi"
+    ],
+    [
+     "pace disarmo",
+     "temi"
+    ],
+    [
+     "passano",
+     "temi"
+    ],
+    [
+     "porti",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-28-pace-e-disarmo-il-208-presidio-a-la-spezia-il-28-"
   },
   {
    "d": "2026-12-29",
@@ -315383,7 +315566,6 @@
    "s": [
     53,
     76,
-    96,
     130,
     226,
     1142
@@ -315393,12 +315575,6 @@
     {
      "t": "Pulizie negli ospedali, sciopero l'8 gennaio contro i tagli al servizio",
      "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX1ZEd2E4cmkwM3JrMW42eVVVa3BldndWM1VYYXJxYzVxT2oweEhTeWJEdE9PbVZabWU4clVhQTJGOTZFVTY3b3RiVENqQ0ZDVFA3TzlIOWtqTlJvZmRzbWw0RlA2bjZvNktoY1VINmx4N2l2eHc5ZWF3M25Mak5Mb0JhWHZZY01Md1kzSVVWaENkQ1Bvb2ZlbkkxRkhGM0pKM2tJbjF0TVg2RTV1SU1wSjh4dVczbHVSaFJKdXlVVVl0VnIzWVBLSkF3Mk5JbVF3MEtsb2lMUk5NZUVsNlZ5bkIzQ0lxVWZBdjJPSVhPMllrRVVMUnfSAfsBQVVfeXFMTy00X1BnR1VTSC0yVVhMYjUtUWVOdHAyeWxFaVlOYUtpbUZRMEJWRHdMX0pid3p0enlwLTdHb241WjQ5M2x0NzNScTk0eUIwM21oc1UtYmJ2dy15U3lKTnpGYVlKZm1wRjFiSWk2aFFPeFc5V2FZUTJ0SzRESkJISlNYRDJNNXNEenk3Sko3dnpubU9abDNwZHpSZ2tWdGtlVVZvbkVkbVRyUllmN1ctT2ItTWdHY2VVdjA4M3VjUVZEZGhiSXlWSmNrTFVMUzJMSkFQNExDZG9iQWFKWVAzdEt0VGdaUTNrZ3k1NHJtMUNScFlsOUVHSVdXejQ?oc=5",
-     "d": "2026-12-22"
-    },
-    {
-     "t": "Pulizie negli ospedali, sciopero l'8 gennaio contro i tagli al servizio",
-     "o": "RaiNews",
      "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX1ZEd2E4cmkwM3JrMW42eVVVa3BldndWM1VYYXJxYzVxT2oweEhTeWJEdE9PbVZabWU4clVhQTJGOTZFVTY3b3RiVENqQ0ZDVFA3TzlIOWtqTlJvZmRzbWw0RlA2bjZvNktoY1VINmx4N2l2eHc5ZWF3M25Mak5Mb0JhWHZZY01Md1kzSVVWaENkQ1Bvb2ZlbkkxRkhGM0pKM2tJbjF0TVg2RTV1SU1wSjh4dVczbHVSaFJKdXlVVVl0VnIzWVBLSkF3Mk5JbVF3MEtsb2lMUk5NZUVsNlZ5bkIzQ0lxVWZBdjJPSVhPMllrRVVMUnfSAfsBQVVfeXFMTy00X1BnR1VTSC0yVVhMYjUtUWVOdHAyeWxFaVlOYUtpbUZRMEJWRHdMX0pid3p0enlwLTdHb241WjQ5M2x0NzNScTk0eUIwM21oc1UtYmJ2dy15U3lKTnpGYVlKZm1wRjFiSWk2aFFPeFc5V2FZUTJ0SzRESkJISlNYRDJNNXNEenk3Sko3dnpubU9abDNwZHpSZ2tWdGtlVVZvbkVkbVRyUllmN1ctT2ItTWdHY2VVdjA4M3VjUVZEZGhiSXlWSmNrTFVMUzJMSkFQNExDZG9iQWFKWVAzdEt0VGdaUTNrZ3k1NHJtMUNScFlsOUVHSVdXejQ?oc=5",
      "d": "2026-12-22"
     },
@@ -315520,8 +315696,9 @@
    ],
    "o": "Sciopero aerei il 15 gennaio 2027: stop di 24 ore del personale ENAV    https://web.sassaresemedio.it/",
    "s": [
-    1146,
-    279
+    233,
+    279,
+    1146
    ],
    "auto": true,
    "news": [
@@ -315536,6 +315713,12 @@
      "o": "https://web.sassaresemedio.it/",
      "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40cXF5NG1MU0FpVVBiaWk5NnR5SmtoeWZzdVo3TjgtdDBUWGpXLXIzaW81MjR3cVdZUksyenZCRmFnLUZLNnJ6RkFLQVlTWUNad25WN0V0SWp2Ykd5dGdZOUptVnhUWkVfUmJfLVRBVlNXb0RqMEVuSGNrMUxJNEk?oc=5",
      "d": "2026-12-26"
+    },
+    {
+     "t": "Pensionamento anticipato autotrasporto: sciopero dal 15 gennaio in Spagna",
+     "o": "Trasporti-Italia.com",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVV2a2twRmFSM1JqUUJGXzlTTDRvcjB0NlBIOE5kLU9McFdDU1lmcnhqX0lsV2VmSUEtNGl5Um4xRDdnOUxySEU4dUtRLUJNT2kzY2F1X0RjSlFVVVAxeDhBVG5LVS15R2oydkZTYmpkakhBbERQVmFPS1U1amJvRVRiQTBIbHBnSHdrNUJMaElVZVJqQXZ5Vm5QMS00bGpCa0JhNnVGeFVEd1JvTmkyd9IBuAFBVV95cUxQMzB5ZVIzTVhCYXJTR2U5M0hqcm54VDY3MlRsY2NLSzZjU3Bzb21XbHlvVG5tSW8tMEhFRDZtaW53aXJnaWIyX2lZRzJ2QmhaSmlHOVZBemU0UDRGTFBIRm9GZXA4SWdLODUwcGxmT3V0bWxhUGRtblVwU3B5c2NqdEI1MWdxSUpYUE1lWGpXR0JuS2dzZm01aXA1SjRCMkVCUmlMRndnWTlkczhQbXJRZFFDZGZNRHYt?oc=5",
+     "d": "2026-12-27"
     }
    ],
    "terms": [
@@ -315565,16 +315748,15 @@
    "r": "Lazio",
    "l": "Roma",
    "a": "da verificare",
-   "x": "Sciopero treni Italia 19-20 gennaio 2027: orari e garanzie",
+   "x": "Sciopero treni gennaio 2027: date, RFI, 19-20 gennaio, Sicilia e garantiti",
    "m": [
     "da verificare"
    ],
-   "o": "Sciopero treni Italia 19-20 gennaio 2027: orari e garanzie    Pixidia",
+   "o": "Sciopero treni gennaio 2027: date, RFI, 19-20 gennaio, Sicilia e garantiti    missionline",
    "s": [
     181,
     184,
     218,
-    245,
     279
    ],
    "auto": true,
@@ -315592,12 +315774,6 @@
      "d": "2026-12-22"
     },
     {
-     "t": "Sciopero treni Italia 19-20 gennaio 2027: orari e garanzie",
-     "o": "Pixidia",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OemM2a04yZUZ3U3FXU0k2SXMtd1g3ZTZEbm5WcXpSeDlOZ1JIeC0zejJzZURlZk1GeUswOV9wU25sNkhHVjV6TGpjek40ODdCWkdvaDNtQ2lRWWlxZWxWdndjTGdyMmlUVzVuekFsMWV5UQ?oc=5",
-     "d": "2026-12-21"
-    },
-    {
      "t": "Sciopero dei trasporti il 19 e 20 gennaio 2027, treni a rischio a livello nazionale: chi si ferma",
      "o": "Canale 10",
      "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYm1kd3MtQVFuRFM5TW03RURRNGRzdy1zbXJyWVNoaVVha2ZYNFVCc3d3M3lRZjh2cmZuQ3IwTUUtdHdwUEN4Z0RQZC1mdkMyNEZxeExtWEhKMUp4YjRfUUs0a25NUW5FTl9UZEViNjZOQVZuRW5mNUR3VXoyNFhHWU1SYlpBLVVoZTlMQ09qblVDMnlrZGJ3enoxR1huMEJvTDNpMW5EbXY4dVJKM1VVbFJZQmV1SGVZZW9jT2t6MzNaNG1Wb1YzY1N3?oc=5",
@@ -315612,7 +315788,11 @@
    ],
    "terms": [
     [
-     "garanzie",
+     "2027 date",
+     "temi"
+    ],
+    [
+     "garantiti",
      "temi"
     ],
     [
@@ -315620,7 +315800,7 @@
      "temi"
     ],
     [
-     "orari",
+     "sicilia",
      "temi"
     ],
     [
@@ -315628,7 +315808,7 @@
      "temi"
     ]
    ],
-   "v": "e-2027-01-20-sciopero-treni-italia-19-20-gennaio-2027-orari-e-"
+   "v": "e-2027-01-20-sciopero-treni-gennaio-2027-date-rfi-19-20-gennai"
   },
   {
    "d": "2027-01-31",
