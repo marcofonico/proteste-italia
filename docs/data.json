@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:14",
+ "updated": "2026-12-30T23:46",
  "sources": [
   [
    "CGIL · calendario scioperi 12–18 ott",
@@ -21796,12 +21796,16 @@
    "t": "Grattacielo, il presidio : \"Primo Natale fuori casa, servono soluzioni reali\""
   },
   {
-   "id": "e-2026-12-24-gigli-aperti-a-santo-stefano-lo-sciopero-che-quas",
-   "t": "Gigli aperti a Santo Stefano, lo \"sciopero\" che (quasi) non c'è"
+   "id": "e-2026-12-24-i-gigli-di-firenze-aperto-il-26-dicembre-indetto-",
+   "t": "I Gigli di Firenze aperto il 26 dicembre: indetto lo sciopero"
   },
   {
    "id": "e-2026-12-24-capodanno-con-i-droni-vicino-alla-stazione-la-pro",
    "t": "Capodanno con i droni vicino alla stazione, la protesta degli operatori:«Spostatelo in centro»"
+  },
+  {
+   "id": "e-2026-12-24-proteste-e-blocchi-al-mercato-ortofrutticolo-di-p",
+   "t": "Proteste e blocchi al mercato ortofrutticolo di Palermo dopo i sequestri"
   },
   {
    "id": "e-2026-12-24-prezzo-del-latte-pastori-della-sardegna-verso-la-",
@@ -21832,10 +21836,6 @@
    "t": "Sciopero alla Facit, pagamenti in ritardo e tredicesima frazionata"
   },
   {
-   "id": "e-2026-12-24-polizia-israele-29-manifestanti-arrestati-31-agen",
-   "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'"
-  },
-  {
    "id": "e-2026-12-24-tutti-i-russi-fucilati-la-protesta-ironica-che-in",
    "t": "\"Tutti i russi fucilati\": la protesta ironica che infiamma il web"
   },
@@ -21848,6 +21848,10 @@
    "t": "Babby bike, ciclisti in corteo per beneficenza nel padovano · Video"
   },
   {
+   "id": "e-2026-12-24-israele-destra-in-piazza-contro-eisenkot-scontri-",
+   "t": "Israele, destra in piazza contro Eisenkot: scontri a Gerusalemme. L'allarme dello Shin Bet: «L'Iran soffia sul fuoco delle proteste» - Il video"
+  },
+  {
    "id": "e-2026-12-24-a-un-anno-dagli-arresti-la-solidariet-con-i-prigi",
    "t": "A un anno dagli arresti, la solidarietà con i prigionieri politici palestinesi non si ferma. Domenica corteo a Milano."
   },
@@ -21856,16 +21860,12 @@
    "t": "Scioperi gennaio 2027, treni a rischio il 10 e il 20, aerei il 15"
   },
   {
-   "id": "e-2026-12-24-sciopero-in-spagna-il-23-e-24-dicembre-2026-revoc",
-   "t": "Sciopero in Spagna il 23 e 24 dicembre 2026: revocato"
-  },
-  {
    "id": "e-2026-12-24-sono-stati-annunciati-scioperi-della-metropolitan",
    "t": "Sono stati annunciati scioperi della metropolitana per la notte di Capodanno"
   },
   {
-   "id": "e-2026-12-24-proteste-e-blocchi-al-mercato-ortofrutticolo-di-p",
-   "t": "Proteste e blocchi al mercato ortofrutticolo di Palermo dopo i sequestri"
+   "id": "e-2026-12-24-polizia-israele-29-manifestanti-arrestati-31-agen",
+   "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'"
   },
   {
    "id": "e-2026-12-24-fiumicino-il-rientro-a-olbia-diventa-un-odissea-p",
@@ -21912,10 +21912,6 @@
    "t": "Alpinista bloccato sul Cervino, salvato con elicottero in extremis"
   },
   {
-   "id": "e-2026-12-25-un-2026-ricco-di-manifestazioni-di-piazza-a-bolza",
-   "t": "Un 2026 ricco di manifestazioni di piazza a Bolzano"
-  },
-  {
    "id": "e-2026-12-25-gerusalemme-idranti-contro-i-manifestanti-antigov",
    "t": "Gerusalemme, idranti contro i manifestanti antigovernativi"
   },
@@ -21938,6 +21934,10 @@
   {
    "id": "e-2026-12-25-chiusura-henkel-anche-quadrini-al-presidio-dei-la",
    "t": "Chiusura Henkel, anche Quadrini al presidio dei lavoratori a Ferentino"
+  },
+  {
+   "id": "e-2026-12-25-un-2026-ricco-di-manifestazioni-di-piazza-a-bolza",
+   "t": "Un 2026 ricco di manifestazioni di piazza a Bolzano"
   },
   {
    "id": "e-2026-12-25-sciopero-10mila-in-piazza-corteo-pacifico-tra-ban",
@@ -21972,8 +21972,8 @@
    "t": "Il Tar impone di istituire il Parco degli Iblei dopo quasi 20 anni di attesa. E la destra prova a ridurne l’estensione"
   },
   {
-   "id": "e-2026-12-26-media-67-feriti-alla-manifestazione-a-tel-aviv-fr",
-   "t": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'"
+   "id": "e-2026-12-26-polizia-israele-29-manifestanti-arrestati-31-agen",
+   "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'"
   },
   {
    "id": "e-2026-12-26-regione-marche-nessun-contributo-all-universit-pe",
@@ -21982,10 +21982,6 @@
   {
    "id": "e-2026-12-26-attacco-a-cuba-proteste-sotto-l-ambasciata-usa-a-",
    "t": "Attacco a Cuba, proteste sotto l'ambasciata Usa a Roma - Video"
-  },
-  {
-   "id": "e-2026-12-26-israele-scontri-a-tel-aviv-100-arresti-dopo-corte",
-   "t": "Israele: scontri a Tel Aviv, 100 arresti dopo corteo Netanyahu"
   },
   {
    "id": "e-2026-12-26-la-casa-della-comunit-e-il-presidio-sanitario-fes",
@@ -22016,8 +22012,8 @@
    "t": "Spagna, autisti verso lo sciopero a oltranza per conquistare la pensione anticipata"
   },
   {
-   "id": "e-2026-12-26-a-parigi-si-sono-verificati-cortei-spontanei-e-no",
-   "t": "A Parigi si sono verificati cortei spontanei e non autorizzati di giovani manifestanti, sgomberati dalla polizia"
+   "id": "e-2026-12-26-israele-scontri-a-tel-aviv-100-arresti-dopo-corte",
+   "t": "Israele: scontri a Tel Aviv, 100 arresti dopo corteo Netanyahu"
   },
   {
    "id": "e-2026-12-26-la-francia-cambia-la-data-delle-elezioni-m-lencho",
@@ -22068,8 +22064,8 @@
    "t": "“Anch’io ho dimenticato mia figlia come in ‘Mamma, ho perso l’aereo’. Momenti folli, siamo saliti sul corteo di auto e siamo partiti, l’abbiamo lasciata al Cremlino. È stato traumatico”: il racconto di Hillary Clinton"
   },
   {
-   "id": "e-2026-12-27-milano-alla-guida-del-corteo-pro-pal-proprio-lui-",
-   "t": "Milano, alla guida del corteo pro-Pal proprio lui..."
+   "id": "e-2026-12-27-milano-al-corteo-pro-palestina-sfila-anche-yousse",
+   "t": "Milano, al corteo pro Palestina sfila anche Youssef Siher"
   },
   {
    "id": "e-2026-12-27-la-protesta-dei-genitori-contro-il-caro-scuola",
@@ -22108,8 +22104,8 @@
    "t": "Crescono gli occupati, ma nelle Marche calano gli autonomi: «Aiutate chi fa impresa»"
   },
   {
-   "id": "e-2026-12-27-scontri-e-tensione-alle-proteste-a-tel-aviv-caric",
-   "t": "Scontri e tensione alle proteste a Tel Aviv, carica la polizia a cavallo"
+   "id": "e-2026-12-27-tel-aviv-proteste-pro-netanyahu-scontri-con-la-po",
+   "t": "Tel Aviv, proteste pro-Netanyahu: scontri con la polizia"
   },
   {
    "id": "e-2026-12-27-inceneritore-di-gioia-tauro-i-portuali-sul-tornan",
@@ -22128,12 +22124,12 @@
    "t": "Livorno, 18enne accoltellato nella movida: residenti chiedono un presidio fisso"
   },
   {
-   "id": "e-2026-12-27-violente-proteste-in-israele-oltre-70-feriti-circ",
-   "t": "Violente proteste in Israele: oltre 70 feriti, circa 100 arresti"
-  },
-  {
    "id": "e-2026-12-27-israele-eisenkot-linea-dura-contro-i-manifestanti",
    "t": "Israele, Eisenkot: \"Linea dura contro i manifestanti violenti\""
+  },
+  {
+   "id": "e-2026-12-27-israele-esplode-la-protesta-antigovernativa-100-a",
+   "t": "Israele, esplode la protesta antigovernativa: 100 arresti, oltre 70 feriti"
   },
   {
    "id": "e-2026-12-27-calendario-scioperi-21-27-dicembre-2026-vertenze-",
@@ -22192,6 +22188,10 @@
    "t": "“La gente spera in una svolta, ma ha paura della guerra”. Parla un italiano bloccato all’Avana"
   },
   {
+   "id": "e-2026-12-28-oltre-150-propal-sfilano-per-hannoun-libero-prima",
+   "t": "Oltre 150 ProPal sfilano per “Hannoun libero”. Prima uscita pubblica di Siher in testa al corteo"
+  },
+  {
    "id": "e-2026-12-28-stop-sci-la-protesta-dei-gestori-degli-impianti-a",
    "t": "Stop sci, la protesta dei gestori degli impianti a Livigno: «Delusi e sconcertati»"
   },
@@ -22208,14 +22208,6 @@
    "t": "Logistica, in sciopero i lavoratori dell'appalto Unicoop"
   },
   {
-   "id": "e-2026-12-28-aeroporto-protestano-i-movimenti-a-favore-dello-s",
-   "t": "Aeroporto, protestano i movimenti a favore dello scalo"
-  },
-  {
-   "id": "e-2026-12-28-sciopero-generale-a-roma-studenti-contro-guerra-r",
-   "t": "Sciopero generale, a Roma studenti contro guerra, riarmo e carovita - Il Tempo"
-  },
-  {
    "id": "e-2026-12-28-manifestazione-per-la-pace",
    "t": "Manifestazione Per La Pace"
   },
@@ -22224,8 +22216,20 @@
    "t": "Le manifestazioni per Cuba oggi in Italia: la mappa città per città"
   },
   {
+   "id": "e-2026-12-28-manifestazione-in-israele-la-presenza-di-minori-e",
+   "t": "Manifestazione in Israele: la presenza di minori e il ruolo di Netanyahu. Collegamento con Sharon Nizza"
+  },
+  {
    "id": "e-2026-12-28-tram-verso-lo-sciopero",
    "t": "Tram verso lo sciopero"
+  },
+  {
+   "id": "e-2026-12-28-aeroporto-protestano-i-movimenti-a-favore-dello-s",
+   "t": "Aeroporto, protestano i movimenti a favore dello scalo"
+  },
+  {
+   "id": "e-2026-12-28-sciopero-generale-a-roma-studenti-contro-guerra-r",
+   "t": "Sciopero generale, a Roma studenti contro guerra, riarmo e carovita - Il Tempo"
   },
   {
    "id": "e-2026-12-28-manifestanti-anti-usa-in-corteo-a-roma-gi-le-mani",
@@ -22308,8 +22312,8 @@
    "t": "Manifestazioni spontanee ad Ancona e a Senigallia"
   },
   {
-   "id": "e-2026-12-29-sciopero-treni-gennaio-2027-orari-e-treni-garanti",
-   "t": "Sciopero treni gennaio 2027, orari e treni garantiti il 19 e 20"
+   "id": "e-2026-12-29-gennaio-2027-c-gi-il-calendario-degli-scioperi",
+   "t": "Gennaio 2027: c'è già il calendario degli scioperi"
   },
   {
    "id": "e-2026-12-29-in-trecento-scendono-in-piazza-ma-scoppia-la-lite",
@@ -22328,8 +22332,8 @@
    "t": "Elezioni FIGC, protesta degli ultras prima della sfida Malagò-Galliani: «Per un calcio giusto e popolare»"
   },
   {
-   "id": "e-2026-12-29-allevatori-bufalini-in-corteo-a-napoli-funerale-d",
-   "t": "Allevatori bufalini in corteo a Napoli, \"funerale del settore\""
+   "id": "e-2026-12-29-napoli-corteo-allevatori-bufalini-funerale-del-se",
+   "t": "Napoli, corteo allevatori bufalini: funerale del settore (Video NeaPhoto Renato Esposito)"
   },
   {
    "id": "e-2026-12-29-aqp-scontro-sindacati-management-proclamato-lo-st",
@@ -22352,20 +22356,8 @@
    "t": "Cagliari, discarica abusiva tra via Torricelli e via Edera: protestano i residenti"
   },
   {
-   "id": "e-2026-12-29-alcaraz-infortunio-al-ginocchio-al-six-kings-slam",
-   "t": "Alcaraz, infortunio al ginocchio al Six Kings Slam? \"Sono preoccupato\""
-  },
-  {
-   "id": "e-2026-12-29-cuba-dopo-il-raid-usa-il-racconto-di-due-reporter",
-   "t": "Cuba, dopo il raid Usa il racconto di due reporter all'Avana: \"Per ora tutto tranquillo, ma c'è preoccupazione\""
-  },
-  {
    "id": "e-2026-12-29-preoccupazione-per-i-lavori-della-sirti-presidio-",
    "t": "Preoccupazione per i lavori della Sirti, presidio e sciopero a Basiliano"
-  },
-  {
-   "id": "e-2026-12-29-video-santiago-scontri-tra-manifestanti-e-polizia",
-   "t": "Video. Santiago, scontri tra manifestanti e polizia contro Anglo American, accusata di inquinare il Mapocho"
   },
   {
    "id": "e-2026-12-29-video-proteste-a-new-york-e-washington-contro-gli",
@@ -22392,8 +22384,8 @@
    "t": "Scioperi trasporti, Filt: “Da Salvini solo slogan populisti”"
   },
   {
-   "id": "e-2026-12-29-prof-e-studenti-per-una-scuola-migliore-corteo-a-",
-   "t": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara"
+   "id": "e-2026-12-29-centinaia-di-studenti-in-corteo-lungo-le-strade-d",
+   "t": "Centinaia di studenti in corteo lungo le strade di Avellino: «Non siamo in vacanza, chiediamo più diritti"
   },
   {
    "id": "e-2026-12-29-ascoli-beko-il-2027-sar-l-anno-della-verit-comuna",
@@ -22406,6 +22398,18 @@
   {
    "id": "e-2026-12-29-in-spagna-si-prepara-uno-sciopero-a-oltranza-dei-",
    "t": "In Spagna si prepara uno sciopero a oltranza dei camionisti"
+  },
+  {
+   "id": "e-2026-12-29-alcaraz-infortunio-al-ginocchio-al-six-kings-slam",
+   "t": "Alcaraz, infortunio al ginocchio al Six Kings Slam? \"Sono preoccupato\""
+  },
+  {
+   "id": "e-2026-12-29-cuba-dopo-il-raid-usa-il-racconto-di-due-reporter",
+   "t": "Cuba, dopo il raid Usa il racconto di due reporter all'Avana: \"Per ora tutto tranquillo, ma c'è preoccupazione\""
+  },
+  {
+   "id": "e-2026-12-29-video-santiago-scontri-tra-manifestanti-e-polizia",
+   "t": "Video. Santiago, scontri tra manifestanti e polizia contro Anglo American, accusata di inquinare il Mapocho"
   },
   {
    "id": "e-2026-12-29-guerra-ucraina-russia-le-news-di-oggi-kiev-colpit",
@@ -22464,20 +22468,20 @@
    "t": "Direttore d’orchestra russo al Capodanno di Vienna: Kiev protesta, i filarmonici lo difendono"
   },
   {
-   "id": "e-2026-12-30-la-protesta-dei-lavoratori-della-marr-a-marzano-d",
-   "t": "La protesta dei lavoratori della Marr a Marzano dopo i licenziamenti, interviene la polizia"
+   "id": "e-2026-12-30-pavia-cariche-della-polizia-al-presidio-si-cobas-",
+   "t": "Pavia, cariche della polizia al presidio Si Cobas degli operai"
   },
   {
    "id": "e-2026-12-30-market-etnico-in-via-cavallotti-la-protesta-del-t",
    "t": "Market etnico in via Cavallotti, la protesta del titolare per l'ordinanza sulla chiusura anticipata"
   },
   {
-   "id": "e-2026-12-30-cortina-piste-da-sci-chiuse-e-skipass-a-prezzo-pi",
-   "t": "Cortina, piste da sci chiuse e skipass a prezzo pieno: proteste dei turisti e code di 10 km"
-  },
-  {
    "id": "e-2026-12-30-scioperi-trasporti-gennaio-2027-il-calendario-dei",
    "t": "Scioperi trasporti gennaio 2027, il calendario dei disagi: treni, aerei e bus sotto pressione. Tutte le date"
+  },
+  {
+   "id": "e-2026-12-30-cortina-piste-da-sci-chiuse-e-skipass-a-prezzo-pi",
+   "t": "Cortina, piste da sci chiuse e skipass a prezzo pieno: proteste dei turisti e code di 10 km"
   },
   {
    "id": "e-2026-12-30-mercoled-pomeriggio-a-chiavari-il-presidio-a-sost",
@@ -22488,8 +22492,8 @@
    "t": "La Valpolcevera si blinda con 3 stazioni dei carabinieri. All’ex Diga di Begato arriva un nuovo presidio"
   },
   {
-   "id": "e-2026-12-30-omicidio-lethicia-presidio-di-non-una-di-meno-",
-   "t": "Omicidio Lethicia, presidio di \"Non una di meno\""
+   "id": "e-2026-12-30-non-una-di-meno-in-presidio-al-portico-dei-servi-",
+   "t": "'Non una di meno' in presidio, al portico dei Servi suonano le chiavi per ricordare Lethicia"
   },
   {
    "id": "e-2026-12-30-la-protesta-dei-ricercatori-sanitari-il-73-per-ce",
@@ -22544,10 +22548,6 @@
    "t": "Lavoro nel Lazio, disoccupazione in aumento e contratti sempre più precari"
   },
   {
-   "id": "e-2026-12-30-ucraina-raid-a-kiev-a-poche-ore-dalla-tregua-e-bl",
-   "t": "Ucraina, raid a Kiev a poche ore dalla tregua e blackout a Kryvyi Rih: centinaia di minatori bloccati sottoterra"
-  },
-  {
    "id": "e-2026-12-30-video-cubani-della-diaspora-protestano-contro-il-",
    "t": "Video. Cubani della diaspora protestano contro il regime a Madrid"
   },
@@ -22560,6 +22560,10 @@
    "t": "Lezioni solo online: l’Iran ha paura degli studenti, a un anno dalle proteste"
   },
   {
+   "id": "e-2026-12-30-cortei",
+   "t": "Cortei"
+  },
+  {
    "id": "e-2026-12-30-le-proteste-in-albania-e-l-esempio-serbo",
    "t": "Le proteste in Albania e l’esempio serbo"
   },
@@ -22570,6 +22574,14 @@
   {
    "id": "e-2026-12-30-torino-mirafiori-capodanno-in-presidio-per-330-in",
    "t": "Torino Mirafiori: capodanno in presidio per 330 interinali non ancora confermati da Stellantis"
+  },
+  {
+   "id": "e-2026-12-30-la-protesta-dei-lavoratori-della-marr-a-marzano-d",
+   "t": "La protesta dei lavoratori della Marr a Marzano dopo i licenziamenti, interviene la polizia"
+  },
+  {
+   "id": "e-2026-12-30-ucraina-raid-a-kiev-a-poche-ore-dalla-tregua-e-bl",
+   "t": "Ucraina, raid a Kiev a poche ore dalla tregua e blackout a Kryvyi Rih: centinaia di minatori bloccati sottoterra"
   },
   {
    "id": "e-2026-12-30-sciopero-tramvia-stop-di-24-ore-ecco-le-fasce-gar",
@@ -22596,8 +22608,8 @@
    "t": "CCOO chiama 45.000 fattorini alla seconda giornata di sciopero del delivery il 1 gennaio"
   },
   {
-   "id": "e-2027-01-03-portogallo-sciopero-del-personale-di-cabina-easyj",
-   "t": "Portogallo, sciopero del personale di cabina EasyJet fino al 3 gennaio: cancellati 280 voli"
+   "id": "e-2027-01-03-portogallo-sciopero-del-personale-easyjet-fino-al",
+   "t": "Portogallo, sciopero del personale Easyjet fino al 3 gennaio: cancellati 280 voli"
   },
   {
    "id": "e-2027-01-04-sciopero-della-linea-l-e-della-rer-a-quale-serviz",
@@ -22612,12 +22624,12 @@
    "t": "Sciopero bus extraurbani l'8 gennaio, fasce orarie garantite"
   },
   {
-   "id": "e-2027-01-09-porto-marghera-hub-dei-materiali-ferrosi-rubati-a",
-   "t": "Porto Marghera hub dei materiali ferrosi rubati a Gaza? Da Venezia esposto in Procura e presidio sabato 9 gennaio."
-  },
-  {
    "id": "e-2027-01-09-cori-bandiere-e-fumogeni-a-roma-la-manifestazione",
    "t": "Cori, bandiere e fumogeni: a Roma la manifestazione per Cuba. L'annuncio: \"Di nuovo in piazza il 9 gennaio\""
+  },
+  {
+   "id": "e-2027-01-09-porto-marghera-hub-dei-materiali-ferrosi-rubati-a",
+   "t": "Porto Marghera hub dei materiali ferrosi rubati a Gaza? Da Venezia esposto in Procura e presidio sabato 9 gennaio."
   },
   {
    "id": "e-2027-01-15-sciopero-aerei-il-15-gennaio-2027-stop-di-24-ore-",
@@ -110186,10 +110198,6 @@
    ],
    "terms": [
     [
-     "autorizzati",
-     "temi"
-    ],
-    [
      "carta",
      "temi"
     ]
@@ -134894,10 +134902,6 @@
     ],
     [
      "scuola",
-     "temi"
-    ],
-    [
-     "verificati",
      "temi"
     ]
    ],
@@ -218493,10 +218497,6 @@
     [
      "l'europa",
      "temi"
-    ],
-    [
-     "proprio",
-     "temi"
     ]
    ],
    "v": "e-2026-11-24-pilvi-torsti-formazione-e-occupazione-cos-l-europ"
@@ -225975,10 +225975,6 @@
    "terms": [
     [
      "bordo",
-     "temi"
-    ],
-    [
-     "cabina",
      "temi"
     ],
     [
@@ -258590,10 +258586,6 @@
    ],
    "terms": [
     [
-     "agenti'",
-     "temi"
-    ],
-    [
      "arrestato",
      "temi"
     ],
@@ -276582,6 +276574,10 @@
     [
      "sindacati preoccupazione",
      "temi"
+    ],
+    [
+     "uscita",
+     "temi"
     ]
    ],
    "v": "e-2026-12-12-genova-131-lavoratori-ericsson-in-uscita-incentiv"
@@ -283302,7 +283298,7 @@
      "temi"
     ],
     [
-     "collegamento",
+     "collegamento sharon",
      "temi"
     ],
     [
@@ -283311,6 +283307,10 @@
     ],
     [
      "israele",
+     "temi"
+    ],
+    [
+     "sharon nizza",
      "temi"
     ]
    ],
@@ -301867,7 +301867,7 @@
      "temi"
     ],
     [
-     "eisenkot",
+     "eisenkot scontri",
      "temi"
     ],
     [
@@ -304826,6 +304826,10 @@
      "temi"
     ],
     [
+     "servi",
+     "temi"
+    ],
+    [
      "striscioni",
      "temi"
     ]
@@ -307032,23 +307036,23 @@
    ],
    "terms": [
     [
-     "chiediamo",
+     "avellino siamo",
      "temi"
     ],
     [
-     "diritti",
+     "chiediamo diritti",
      "temi"
     ],
     [
-     "lungo",
+     "lungo strade",
      "temi"
     ],
     [
-     "siamo",
+     "siamo vacanza",
      "temi"
     ],
     [
-     "strade",
+     "strade avellino",
      "temi"
     ],
     [
@@ -307058,6 +307062,10 @@
     [
      "studenti",
      "attori"
+    ],
+    [
+     "vacanza chiediamo",
+     "temi"
     ]
    ],
    "v": "e-2026-12-22-centinaia-di-studenti-in-corteo-lungo-le-strade-d"
@@ -308730,7 +308738,11 @@
    ],
    "terms": [
     [
-     "2026 revocato",
+     "2026",
+     "temi"
+    ],
+    [
+     "revocato",
      "temi"
     ],
     [
@@ -311682,17 +311694,19 @@
    "d": "2026-12-24",
    "t": "Sciopero",
    "h": "Lavoro",
-   "r": "Nazionale",
-   "l": "Santo Stefano",
+   "r": "Toscana",
+   "l": "Firenze",
    "a": "lavoratori",
-   "x": "Gigli aperti a Santo Stefano, lo \"sciopero\" che (quasi) non c'è",
+   "x": "I Gigli di Firenze aperto il 26 dicembre: indetto lo sciopero",
    "m": [
     "lavorator"
    ],
-   "o": "Gigli aperti a Santo Stefano, lo \"sciopero\" che (quasi) non c'è    RaiNews",
+   "o": "I Gigli di Firenze aperto il 26 dicembre: indetto lo sciopero    Collettiva",
    "s": [
     38,
-    53
+    53,
+    201,
+    245
    ],
    "auto": true,
    "news": [
@@ -311713,31 +311727,39 @@
      "o": "Rai News",
      "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNblhfVm1FdnctZFRfZzRoWXhvXzZVYUdsTWJ4T3dmYVg0NmwwbTFNM3NyNVJFVlM1NFRFZUJ0cC1lNm5CMmNvQW5GOGQwdlJrcXRxNDdtWWpZMVlTaXZybllvNzRxdHFsdFpvV1lQbVVSXzJUYk5yYmJKWDVSNUR0YS1fdC0yR1d5Zkx1VXRVaVE5aWM0Rjg0YU80TlNPUnBXOTFHUnJhbXFEWTlZWFI5SUNUNVR0ZHBxcDFkbEZuOXF3LTh1VnFEUlpnd3poMm0tNnNTV0Z3Q3BrN254Zy1kMWNyY2ZSUXdTTUdQUEVLY9IB9AFBVV95cUxOZW5LQWxWQzIxR0JhbWhRcklDSUZRRTRkU1diczFEVFZ2ckpRdlJSWVp1M3JtUnJxRURaVk1OOUZqLXhoSXgzXy1rWGNZZDc2bkhoSy1KdlVQTXMzYmtIN290QzVpdGRvY094azVkS0RSRFFhV2E0dUREOW5vRXpKdlZKLXd6YXNPc1BvNU9WTDZJUlBpVmU4QnJYT0R0T2JsR21VN3E5TGh4bF9SenVYZVV2MVU0bTM0bDhzamdqX0RoRERhM3cyaHUwa25abVVyRVd1MDJZNkxSc2ZnVDk2V3BWRGZPTkk0cVJubWFHeDMtRno1?oc=5",
      "d": "2026-12-26"
+    },
+    {
+     "t": "I Gigli di Firenze aperto il 26 dicembre: indetto lo sciopero",
+     "o": "Collettiva",
+     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMUtqMDRHVHp2Ym81YzNlOFEzLW0wMEszMXJGbktMd21lVnhxNE9TcmphdnFKTFZ1ZEtNQ0V5VU9Nbnd4dlNfcE9XVEFQV1JpbzdoZFdJREl6UU1hcGN5RzFCN1h2TFVtOTRZVDN3eUhoc1NkR2trcll6bWtEbnZRNVNJeE4xN2hMTmc?oc=5",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "Sciopero in Spagna il 23 e 24 dicembre 2026: revocato",
+     "o": "Pixidia",
+     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3TndNVWVra1lDU1BiUjNFS3JDaXhWX2ZCWERvRS0wS0FMQ0lmc29XaURWZldTektjZGxTX0VtM0xmVTk1ZFdnOFdlakxrTzRXTlplVFV4SEZRVUY2OUlKSlo4XzJ5YXNmTTJQQ2FVcC1iNXFLamoxeQ?oc=5",
+     "d": "2026-12-24"
     }
    ],
    "terms": [
     [
-     "aperti santo",
+     "aperto",
      "temi"
     ],
     [
-     "gigli aperti",
+     "gigli",
+     "temi"
+    ],
+    [
+     "indetto",
      "temi"
     ],
     [
      "lavorator",
      "temi"
-    ],
-    [
-     "quasi",
-     "temi"
-    ],
-    [
-     "santo stefano",
-     "temi"
     ]
    ],
-   "v": "e-2026-12-24-gigli-aperti-a-santo-stefano-lo-sciopero-che-quas"
+   "v": "e-2026-12-24-i-gigli-di-firenze-aperto-il-26-dicembre-indetto-"
   },
   {
    "d": "2026-12-24",
@@ -311790,6 +311812,50 @@
     ]
    ],
    "v": "e-2026-12-24-capodanno-con-i-droni-vicino-alla-stazione-la-pro"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "Blocco",
+   "h": "Diritti e libertà",
+   "r": "Sicilia",
+   "l": "Palermo",
+   "a": "da verificare",
+   "x": "Proteste e blocchi al mercato ortofrutticolo di Palermo dopo i sequestri",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Proteste e blocchi al mercato ortofrutticolo di Palermo dopo i sequestri    Giornale di Sicilia",
+   "s": [
+    48
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Proteste e blocchi al mercato ortofrutticolo di Palermo dopo i sequestri",
+     "o": "Giornale di Sicilia",
+     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRF9vb1QwYlJQcmFpQVB6NDVEVTduR2FOeGM3M3VZVm9zVlhXcHhkdEFJenp6TUZydDdUNW5vLUh0a2EzajM3UFpJVDFGZ3E3T2RIeEhmdGtYUWtiVHgzN3ExYlBRWWsyOHYxbTlpa09fdG1lQjBUYjhrZmc5TmZPbDZ0Y01nRHgyQi1DclJocFBYVm50WEJZZlpfRjg1cmJsNFMxQjIzMjB0b1hyU2l1NVVncnJLVFlYSTNlN0tpT2RhUTRsTUQwUXdpUkFRNV8xcE1La2VSeG1kRW1nTEFKYXFRYU41YkthbUh4N21sakJ2T2s?oc=5",
+     "d": "2026-12-24"
+    }
+   ],
+   "terms": [
+    [
+     "blocchi",
+     "temi"
+    ],
+    [
+     "mercato",
+     "temi"
+    ],
+    [
+     "proteste",
+     "temi"
+    ],
+    [
+     "sequestri",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-24-proteste-e-blocchi-al-mercato-ortofrutticolo-di-p"
   },
   {
    "d": "2026-12-24",
@@ -312087,84 +312153,6 @@
   },
   {
    "d": "2026-12-24",
-   "t": "Blocco",
-   "h": "Diritti e libertà",
-   "r": "Trentino-Alto Adige",
-   "l": "Alto Adige",
-   "a": "da verificare",
-   "x": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'    L'Adige",
-   "s": [
-    33,
-    45,
-    10,
-    54,
-    32
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Gerusalemme, scontri tra manifestanti di destra e polizia: bloccate diverse strade",
-     "o": "Tgcom24",
-     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeGs0dThrNHV2VkhvbHJSU1RkTXZEdGtibmVxdmZXZTZ3YkVGSlY1ZzB1N3plWW9HUmF4VTNTbm9kS0xacDdJc1ZtMmcwVFptOGt6MWlJV3pqeGVGN0JnNFI3Y2xCR0JFeldOS01NNTJ0MXdWZjMxN2IxZUdPTTBlUWFSNWdQejlHQjNaRTNoS1A3R1VOVkIyYS1obmVIdG1tQ2ZVbHF3NG1uaUQ0aGVPaWRfeVXSAWhBVV95cUxQWDAyR05QOElkSEZwTnRCNVJYbkRsdFhpMEh1SlBwOFJEWVdLdjBZbTlvZzIyYWs5WjI5bDlrdWVFcUZaeTJTUEV0VlpWYU03ZnlSeEM1dWZWOWZTaWd2MjVwWkU0WURldw?oc=5",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "Israele, destra in piazza contro Eisenkot: scontri a Gerusalemme. L'allarme dello Shin Bet: «L'Iran soffia sul fuoco delle proteste» - Il video",
-     "o": "Open",
-     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOekV1blQ0V0hKdkFwYTRCZ3V1OUJXZUdNUko3NmRWelQzQnRkcWpZbnM1ZWtDUy1xamVzSlJzSXpPV3FoR1ZBTTB4ckw3R1ZKdVZLWmgtODhVb1N2Zzl0ZGxpc3pGaFNPY09QdXF2OXRzbjlrTVhVdGJsWjZDalpxQ0lIeEktckJqbnZrR0hOQVJ3eWFzYXRUbTZGNTY?oc=5",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
-     "o": "l'Adige",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdDhlRlNGSUkwTG0zTkI3S19EQ3liSkdycGo1NlZRVEJtY3dSNXFGQXRZdjlQOEZvbjZkN0FZY19nQTVhMV9tcnBLVlpDLTRnV2dCZkdWc29XTUoySVlQLVgyX0ZyUlNKcmZvclAyVGVsejJRZlJ2RU85d2VXSk4wYnpYVk9nZExDaW1wQnN3OHE5aU4yOHN6Z0lSazAzOWpZ?oc=5",
-     "d": "2026-12-26"
-    },
-    {
-     "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
-     "o": "Alto Adige",
-     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUTBQNjRiSDVHUWhVSFpaQ3dONkN4ZTBUY2piazJPWFpPb1hsaW81WHdlclluNnM2Sk5HZkptTTYtR0hFYkNJUHplaG9LNFVnb3RBeWFKQ2hYTXh4cnBUcUVaRUFTZVhHa0hYTVVrX3Q1M0ZRWXV3QVV2Wk5RbktVb3dHSUlRbnJkWFpybDFrVDNxZUxpeXpVdnlRdHlod2tHdGlySHRGUFM?oc=5",
-     "d": "2026-12-26"
-    },
-    {
-     "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
-     "o": "La Gazzetta del Mezzogiorno",
-     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMDdaT3FuMHgtOGtCZXQ4WDhOVFYxVTRUYXE4dnF1ZHpSU29SYjNUTUFGWDVJRXo4SVh2SjU5RUowdTZOaHZlenVJbk9rWXlRakwtQWhTY1dLN3RFYXZaUzdSMVBnMnA0VmdnbEhiV2k2M1hxeE5oam4tUTNuUDB6WmhUbzJYY2lTbUxFanBodGowZUZ2cHlYRk13ckxkaDdfc0h2OG44bGJacXJYNkhUeEtRRGFBc1pvRmhDOHp2VDZWTU1pQUHSAcQBQVVfeXFMUGpmOThEdy1rTmR3WHlpX3htbHJmTHg1UjZNWG4tb09MQVh0bXR6ekI3Q3B2bngxSV9uZVltSm15OHVZXzBPS1dXX2JIRmIwSDZDV2hlU1BTaUFfUV9BQmstUEZBYWoybVhHZlNjYWtYS242QU5yV3F0Sk1TSXotZXN0WkIxdTloRE1hU2NpSE9kekNwaE82Tlc5aVkwQUQ3R2RrRl9kNXV0aGRfVThEQk1vcjBCQUFHNGthUWZmR3JCb1N5VQ?oc=5",
-     "d": "2026-12-26"
-    },
-    {
-     "t": "Proteste pro Hezbollah in Libano, bloccate le strade per l'aeroporto",
-     "o": "Tgcom24",
-     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMlVoaEQ1alFUNjVMVVE0NzRzVGxDSnVXSzdRVEdMamhLY256UkE5OEwxcUNnX3R0VUFSZGl1bmJmRVcwaWhxY1Q4c0FZdGUwWWp0XzVsZHo2LTB5cnlHYlRRUHVWOVhmZ241VWstLUZ4Y0hRYk9QSWJPZXg4OHhDaE9BQ0RFRDRPYzdSRS1XdjBYZ0xnVVRCcV9aT0tJaXBGRnU4LWlDNzdVblRJRGdHSkRWR1BhekJZWTdURG8xc2RWd093SjByV0dB0gFmQVVfeXFMTmNFTzN5bU1USmh1akUzS3RnN3pxbU1wQ0ZWOGNPM1lWZ1pDVjI0RW9CYmwtdUhfRHlWaEtNdi1ZSDNjYnlkeklUWGpleTJBVTFKRTJRZmh6TnJVbnhYSkV5MmJ5U2Rn?oc=5",
-     "d": "2026-12-26"
-    }
-   ],
-   "terms": [
-    [
-     "agenti",
-     "temi"
-    ],
-    [
-     "israele manifestanti",
-     "temi"
-    ],
-    [
-     "manifestanti arrestati",
-     "temi"
-    ],
-    [
-     "polizia israele",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-24-polizia-israele-29-manifestanti-arrestati-31-agen"
-  },
-  {
-   "d": "2026-12-24",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Nazionale",
@@ -312274,6 +312262,70 @@
     ]
    ],
    "v": "e-2026-12-24-babby-bike-ciclisti-in-corteo-per-beneficenza-nel"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Gerusalemme",
+   "a": "da verificare",
+   "x": "Israele, destra in piazza contro Eisenkot: scontri a Gerusalemme. L'allarme dello Shin Bet: «L'Iran soffia sul fuoco delle proteste» - Il video",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Israele, destra in piazza contro Eisenkot: scontri a Gerusalemme. L'allarme dello Shin Bet: «L'Iran soffia sul fuoco delle proteste» - Il video    Open",
+   "s": [
+    10
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Israele, destra in piazza contro Eisenkot: scontri a Gerusalemme. L'allarme dello Shin Bet: «L'Iran soffia sul fuoco delle proteste» - Il video",
+     "o": "Open",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOekV1blQ0V0hKdkFwYTRCZ3V1OUJXZUdNUko3NmRWelQzQnRkcWpZbnM1ZWtDUy1xamVzSlJzSXpPV3FoR1ZBTTB4ckw3R1ZKdVZLWmgtODhVb1N2Zzl0ZGxpc3pGaFNPY09QdXF2OXRzbjlrTVhVdGJsWjZDalpxQ0lIeEktckJqbnZrR0hOQVJ3eWFzYXRUbTZGNTY?oc=5",
+     "d": "2026-12-24"
+    }
+   ],
+   "terms": [
+    [
+     "destra",
+     "temi"
+    ],
+    [
+     "eisenkot scontri",
+     "temi"
+    ],
+    [
+     "fuoco",
+     "temi"
+    ],
+    [
+     "israele",
+     "temi"
+    ],
+    [
+     "l'allarme",
+     "temi"
+    ],
+    [
+     "l'iran",
+     "temi"
+    ],
+    [
+     "piazza",
+     "temi"
+    ],
+    [
+     "proteste",
+     "temi"
+    ],
+    [
+     "video",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-24-israele-destra-in-piazza-contro-eisenkot-scontri-"
   },
   {
    "d": "2026-12-24",
@@ -312395,49 +312447,6 @@
    "r": "Nazionale",
    "l": "Italia",
    "a": "da verificare",
-   "x": "Sciopero in Spagna il 23 e 24 dicembre 2026: revocato",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Sciopero in Spagna il 23 e 24 dicembre 2026: revocato    Pixidia",
-   "s": [
-    948,
-    245
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Gli orari dei supermercati e negozi oggi 24 Dicembre 2026, occorre fare attenzione allo sciopero",
-     "o": "Businessonline.it",
-     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYXFkbTUzQVFXNlpiUlBxdE84VkRUR2gwOHpONFpBSzhob1JPY19rX1ZCQ2MtdTlxT0R0YzR5akk2Z0Y0Nm05QVZPMWtTZHNzNGZUTzJGQzlfNVloSXdvR2NrTlNuQkw2UTZfZkYzVm9wY2xIMW1CVGdFOHdOTWN3NnozZF9ZTHlsVlkzZEZmeEh5OVhOMUhnQWVyb3hVWGhQTzAzU1FiQ2ZTeEZaQ21WU1RaVmRuV0RXMHpMdVhHeUxBZ2YwSjA1MXZqZzRmak1iVzNtWUJCREJZUQ?oc=5",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "Sciopero in Spagna il 23 e 24 dicembre 2026: revocato",
-     "o": "Pixidia",
-     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3TndNVWVra1lDU1BiUjNFS3JDaXhWX2ZCWERvRS0wS0FMQ0lmc29XaURWZldTektjZGxTX0VtM0xmVTk1ZFdnOFdlakxrTzRXTlplVFV4SEZRVUY2OUlKSlo4XzJ5YXNmTTJQQ2FVcC1iNXFLamoxeQ?oc=5",
-     "d": "2026-12-24"
-    }
-   ],
-   "terms": [
-    [
-     "2026 revocato",
-     "temi"
-    ],
-    [
-     "spagna",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-24-sciopero-in-spagna-il-23-e-24-dicembre-2026-revoc"
-  },
-  {
-   "d": "2026-12-24",
-   "t": "Sciopero",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
    "x": "Sono stati annunciati scioperi della metropolitana per la notte di Capodanno",
    "m": [
     "da verificare"
@@ -312479,45 +312488,87 @@
    "d": "2026-12-24",
    "t": "Blocco",
    "h": "Diritti e libertà",
-   "r": "Sicilia",
-   "l": "Palermo",
+   "r": "Trentino-Alto Adige",
+   "l": "Alto Adige",
    "a": "da verificare",
-   "x": "Proteste e blocchi al mercato ortofrutticolo di Palermo dopo i sequestri",
+   "x": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
    "m": [
     "da verificare"
    ],
-   "o": "Proteste e blocchi al mercato ortofrutticolo di Palermo dopo i sequestri    Giornale di Sicilia",
+   "o": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'    L'Adige",
    "s": [
-    48
+    10,
+    32,
+    33,
+    45,
+    54
    ],
    "auto": true,
    "news": [
     {
-     "t": "Proteste e blocchi al mercato ortofrutticolo di Palermo dopo i sequestri",
-     "o": "Giornale di Sicilia",
-     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRF9vb1QwYlJQcmFpQVB6NDVEVTduR2FOeGM3M3VZVm9zVlhXcHhkdEFJenp6TUZydDdUNW5vLUh0a2EzajM3UFpJVDFGZ3E3T2RIeEhmdGtYUWtiVHgzN3ExYlBRWWsyOHYxbTlpa09fdG1lQjBUYjhrZmc5TmZPbDZ0Y01nRHgyQi1DclJocFBYVm50WEJZZlpfRjg1cmJsNFMxQjIzMjB0b1hyU2l1NVVncnJLVFlYSTNlN0tpT2RhUTRsTUQwUXdpUkFRNV8xcE1La2VSeG1kRW1nTEFKYXFRYU41YkthbUh4N21sakJ2T2s?oc=5",
+     "t": "Gerusalemme, scontri tra manifestanti di destra e polizia: bloccate diverse strade",
+     "o": "Tgcom24",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeGs0dThrNHV2VkhvbHJSU1RkTXZEdGtibmVxdmZXZTZ3YkVGSlY1ZzB1N3plWW9HUmF4VTNTbm9kS0xacDdJc1ZtMmcwVFptOGt6MWlJV3pqeGVGN0JnNFI3Y2xCR0JFeldOS01NNTJ0MXdWZjMxN2IxZUdPTTBlUWFSNWdQejlHQjNaRTNoS1A3R1VOVkIyYS1obmVIdG1tQ2ZVbHF3NG1uaUQ0aGVPaWRfeVXSAWhBVV95cUxQWDAyR05QOElkSEZwTnRCNVJYbkRsdFhpMEh1SlBwOFJEWVdLdjBZbTlvZzIyYWs5WjI5bDlrdWVFcUZaeTJTUEV0VlpWYU03ZnlSeEM1dWZWOWZTaWd2MjVwWkU0WURldw?oc=5",
      "d": "2026-12-24"
+    },
+    {
+     "t": "Israele, destra in piazza contro Eisenkot: scontri a Gerusalemme. L'allarme dello Shin Bet: «L'Iran soffia sul fuoco delle proteste» - Il video",
+     "o": "Open",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOekV1blQ0V0hKdkFwYTRCZ3V1OUJXZUdNUko3NmRWelQzQnRkcWpZbnM1ZWtDUy1xamVzSlJzSXpPV3FoR1ZBTTB4ckw3R1ZKdVZLWmgtODhVb1N2Zzl0ZGxpc3pGaFNPY09QdXF2OXRzbjlrTVhVdGJsWjZDalpxQ0lIeEktckJqbnZrR0hOQVJ3eWFzYXRUbTZGNTY?oc=5",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+     "o": "l'Adige",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdDhlRlNGSUkwTG0zTkI3S19EQ3liSkdycGo1NlZRVEJtY3dSNXFGQXRZdjlQOEZvbjZkN0FZY19nQTVhMV9tcnBLVlpDLTRnV2dCZkdWc29XTUoySVlQLVgyX0ZyUlNKcmZvclAyVGVsejJRZlJ2RU85d2VXSk4wYnpYVk9nZExDaW1wQnN3OHE5aU4yOHN6Z0lSazAzOWpZ?oc=5",
+     "d": "2026-12-26"
+    },
+    {
+     "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+     "o": "Alto Adige",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUTBQNjRiSDVHUWhVSFpaQ3dONkN4ZTBUY2piazJPWFpPb1hsaW81WHdlclluNnM2Sk5HZkptTTYtR0hFYkNJUHplaG9LNFVnb3RBeWFKQ2hYTXh4cnBUcUVaRUFTZVhHa0hYTVVrX3Q1M0ZRWXV3QVV2Wk5RbktVb3dHSUlRbnJkWFpybDFrVDNxZUxpeXpVdnlRdHlod2tHdGlySHRGUFM?oc=5",
+     "d": "2026-12-26"
+    },
+    {
+     "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+     "o": "La Gazzetta del Mezzogiorno",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMDdaT3FuMHgtOGtCZXQ4WDhOVFYxVTRUYXE4dnF1ZHpSU29SYjNUTUFGWDVJRXo4SVh2SjU5RUowdTZOaHZlenVJbk9rWXlRakwtQWhTY1dLN3RFYXZaUzdSMVBnMnA0VmdnbEhiV2k2M1hxeE5oam4tUTNuUDB6WmhUbzJYY2lTbUxFanBodGowZUZ2cHlYRk13ckxkaDdfc0h2OG44bGJacXJYNkhUeEtRRGFBc1pvRmhDOHp2VDZWTU1pQUHSAcQBQVVfeXFMUGpmOThEdy1rTmR3WHlpX3htbHJmTHg1UjZNWG4tb09MQVh0bXR6ekI3Q3B2bngxSV9uZVltSm15OHVZXzBPS1dXX2JIRmIwSDZDV2hlU1BTaUFfUV9BQmstUEZBYWoybVhHZlNjYWtYS242QU5yV3F0Sk1TSXotZXN0WkIxdTloRE1hU2NpSE9kekNwaE82Tlc5aVkwQUQ3R2RrRl9kNXV0aGRfVThEQk1vcjBCQUFHNGthUWZmR3JCb1N5VQ?oc=5",
+     "d": "2026-12-26"
+    },
+    {
+     "t": "Proteste pro Hezbollah in Libano, bloccate le strade per l'aeroporto",
+     "o": "Tgcom24",
+     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMlVoaEQ1alFUNjVMVVE0NzRzVGxDSnVXSzdRVEdMamhLY256UkE5OEwxcUNnX3R0VUFSZGl1bmJmRVcwaWhxY1Q4c0FZdGUwWWp0XzVsZHo2LTB5cnlHYlRRUHVWOVhmZ241VWstLUZ4Y0hRYk9QSWJPZXg4OHhDaE9BQ0RFRDRPYzdSRS1XdjBYZ0xnVVRCcV9aT0tJaXBGRnU4LWlDNzdVblRJRGdHSkRWR1BhekJZWTdURG8xc2RWd093SjByV0dB0gFmQVVfeXFMTmNFTzN5bU1USmh1akUzS3RnN3pxbU1wQ0ZWOGNPM1lWZ1pDVjI0RW9CYmwtdUhfRHlWaEtNdi1ZSDNjYnlkeklUWGpleTJBVTFKRTJRZmh6TnJVbnhYSkV5MmJ5U2Rn?oc=5",
+     "d": "2026-12-26"
     }
    ],
    "terms": [
     [
-     "blocchi",
+     "agenti feriti'",
      "temi"
     ],
     [
-     "mercato",
+     "arrestati agenti",
      "temi"
     ],
     [
-     "proteste",
+     "feriti'",
      "temi"
     ],
     [
-     "sequestri",
+     "israele manifestanti",
+     "temi"
+    ],
+    [
+     "manifestanti arrestati",
+     "temi"
+    ],
+    [
+     "polizia israele",
      "temi"
     ]
    ],
-   "v": "e-2026-12-24-proteste-e-blocchi-al-mercato-ortofrutticolo-di-p"
+   "v": "e-2026-12-24-polizia-israele-29-manifestanti-arrestati-31-agen"
   },
   {
    "d": "2026-12-24",
@@ -313091,42 +313142,6 @@
    "d": "2026-12-25",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
-   "r": "Trentino-Alto Adige",
-   "l": "Bolzano",
-   "a": "da verificare",
-   "x": "Un 2026 ricco di manifestazioni di piazza a Bolzano",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Un 2026 ricco di manifestazioni di piazza a Bolzano    RaiNews",
-   "s": [
-    53
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Un 2026 ricco di manifestazioni di piazza a Bolzano",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ2VDYy1rYlhNUk1XbFBQWEltcUl2TTZTcl8zZmJxOWhyWDhlUmJMTWRUaWtyei1ZQU1vdERWRHhweDFMODdYV3F0VWVQNkloQ0tsM043V19aZUhtY1poUjRpcFd6R0xZNzhLR2pDaE1aNFdvc2dtLXhCNzN2bURRNXJQR2F2RUJ4eWFrMW40amV6emVBUW5jZkVhdExtNnBUa09JQW9IOVUxZEVSSGVOM0tuNWZYNjJoRW9ZWVluWFdfSUV2ZkZlNXhlcV9zdEZ2TThRd1dBRXhKN0w3Znk00gHkAUFVX3lxTFAtTE1hWHd0RXpOZ2pXbUp1VXBxWnlkQ2QyZ0VGa0RYU21Hem12bGxtNHpqNUs5SkFmRFhGazdRVm81UFFwZEd0Y2stUVJTZHNmX2RKcFZyZnozUGlfRGlRN2dtaU02bmNoT2FGb01YNktHeXlOdExGYm5ueXFvNE1rem9fLTdkdVFvNUNIeHhNSlAtT3RHdTFWZXlKQWIxdlFNZnZSbjBNR0FoMW9fdEE1Y0dPZ3BRN2tjYjRXR19ONEVySTNkcnBSNVRrc0dZUHNRN1l3dDNJRFE4Uk5BbWcxSEZNLQ?oc=5",
-     "d": "2026-12-25"
-    }
-   ],
-   "terms": [
-    [
-     "2026",
-     "temi"
-    ],
-    [
-     "piazza",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-25-un-2026-ricco-di-manifestazioni-di-piazza-a-bolza"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
    "r": "Nazionale",
    "l": "Italia",
    "a": "da verificare",
@@ -313434,6 +313449,42 @@
     ]
    ],
    "v": "e-2026-12-25-chiusura-henkel-anche-quadrini-al-presidio-dei-la"
+  },
+  {
+   "d": "2026-12-25",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Trentino-Alto Adige",
+   "l": "Bolzano",
+   "a": "da verificare",
+   "x": "Un 2026 ricco di manifestazioni di piazza a Bolzano",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Un 2026 ricco di manifestazioni di piazza a Bolzano    RaiNews",
+   "s": [
+    53
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Un 2026 ricco di manifestazioni di piazza a Bolzano",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ2VDYy1rYlhNUk1XbFBQWEltcUl2TTZTcl8zZmJxOWhyWDhlUmJMTWRUaWtyei1ZQU1vdERWRHhweDFMODdYV3F0VWVQNkloQ0tsM043V19aZUhtY1poUjRpcFd6R0xZNzhLR2pDaE1aNFdvc2dtLXhCNzN2bURRNXJQR2F2RUJ4eWFrMW40amV6emVBUW5jZkVhdExtNnBUa09JQW9IOVUxZEVSSGVOM0tuNWZYNjJoRW9ZWVluWFdfSUV2ZkZlNXhlcV9zdEZ2TThRd1dBRXhKN0w3Znk00gHkAUFVX3lxTFAtTE1hWHd0RXpOZ2pXbUp1VXBxWnlkQ2QyZ0VGa0RYU21Hem12bGxtNHpqNUs5SkFmRFhGazdRVm81UFFwZEd0Y2stUVJTZHNmX2RKcFZyZnozUGlfRGlRN2dtaU02bmNoT2FGb01YNktHeXlOdExGYm5ueXFvNE1rem9fLTdkdVFvNUNIeHhNSlAtT3RHdTFWZXlKQWIxdlFNZnZSbjBNR0FoMW9fdEE1Y0dPZ3BRN2tjYjRXR19ONEVySTNkcnBSNVRrc0dZUHNRN1l3dDNJRFE4Uk5BbWcxSEZNLQ?oc=5",
+     "d": "2026-12-25"
+    }
+   ],
+   "terms": [
+    [
+     "2026",
+     "temi"
+    ],
+    [
+     "piazza",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-25-un-2026-ricco-di-manifestazioni-di-piazza-a-bolza"
   },
   {
    "d": "2026-12-25",
@@ -313885,21 +313936,46 @@
    "d": "2026-12-26",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Tel Aviv",
+   "r": "Trentino-Alto Adige",
+   "l": "Alto Adige",
    "a": "da verificare",
-   "x": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'",
+   "x": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
    "m": [
     "da verificare"
    ],
-   "o": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'    L'Adige",
+   "o": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'    L'Adige",
    "s": [
-    45,
     11,
-    32
+    32,
+    33,
+    45
    ],
    "auto": true,
    "news": [
+    {
+     "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+     "o": "l'Adige",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdDhlRlNGSUkwTG0zTkI3S19EQ3liSkdycGo1NlZRVEJtY3dSNXFGQXRZdjlQOEZvbjZkN0FZY19nQTVhMV9tcnBLVlpDLTRnV2dCZkdWc29XTUoySVlQLVgyX0ZyUlNKcmZvclAyVGVsejJRZlJ2RU85d2VXSk4wYnpYVk9nZExDaW1wQnN3OHE5aU4yOHN6Z0lSazAzOWpZ?oc=5",
+     "d": "2026-12-26"
+    },
+    {
+     "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+     "o": "Alto Adige",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUTBQNjRiSDVHUWhVSFpaQ3dONkN4ZTBUY2piazJPWFpPb1hsaW81WHdlclluNnM2Sk5HZkptTTYtR0hFYkNJUHplaG9LNFVnb3RBeWFKQ2hYTXh4cnBUcUVaRUFTZVhHa0hYTVVrX3Q1M0ZRWXV3QVV2Wk5RbktVb3dHSUlRbnJkWFpybDFrVDNxZUxpeXpVdnlRdHlod2tHdGlySHRGUFM?oc=5",
+     "d": "2026-12-26"
+    },
+    {
+     "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+     "o": "La Gazzetta del Mezzogiorno",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMDdaT3FuMHgtOGtCZXQ4WDhOVFYxVTRUYXE4dnF1ZHpSU29SYjNUTUFGWDVJRXo4SVh2SjU5RUowdTZOaHZlenVJbk9rWXlRakwtQWhTY1dLN3RFYXZaUzdSMVBnMnA0VmdnbEhiV2k2M1hxeE5oam4tUTNuUDB6WmhUbzJYY2lTbUxFanBodGowZUZ2cHlYRk13ckxkaDdfc0h2OG44bGJacXJYNkhUeEtRRGFBc1pvRmhDOHp2VDZWTU1pQUHSAcQBQVVfeXFMUGpmOThEdy1rTmR3WHlpX3htbHJmTHg1UjZNWG4tb09MQVh0bXR6ekI3Q3B2bngxSV9uZVltSm15OHVZXzBPS1dXX2JIRmIwSDZDV2hlU1BTaUFfUV9BQmstUEZBYWoybVhHZlNjYWtYS242QU5yV3F0Sk1TSXotZXN0WkIxdTloRE1hU2NpSE9kekNwaE82Tlc5aVkwQUQ3R2RrRl9kNXV0aGRfVThEQk1vcjBCQUFHNGthUWZmR3JCb1N5VQ?oc=5",
+     "d": "2026-12-26"
+    },
+    {
+     "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaFJDSUdCeUJQMm8yUVcybU02eDd4RTU5Tlk0QnZMaC1tb0ZLNU4wRURWbTNGRUNOZk1SS016aEp1TW55alBpOG1UemhlTmpvLXZEVGdHNmg5S2ZUeWlzWFA4NEdickpNeWxrSkFPQU9Vc1BsOFBFQnV1WmRUbG1zOXQyc25EaXoxVTJCRk9DWUs?oc=5",
+     "d": "2026-12-27"
+    },
     {
      "t": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'",
      "o": "l'Adige",
@@ -313917,23 +313993,41 @@
      "o": "La Gazzetta del Mezzogiorno",
      "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd3hHTWpCNjJmQ1lVbGVxSTVDSUJ1Y1I1R3hvV0NReG01eThOb3BPUW51NGUxa3prejJXb2ZWckF5WlhjRUIzTHU3UDY2SzlTU0ozMEUwN3NJQlR0REJscHRCWkhQTFhGb21kYjJ1bUN0Q0NDdDE0YWxMb09wNGpXTkV5Mng0R3dqUWpPVUxEb2E5QW10clpEdmJaNmI3VnVnZ3hheUl2bGFwRkZmUUxQcVpRMVdhUWplVmc4ZnhjM01sdEdMWlZ5Q00yS19NZ9IBzAFBVV95cUxQQWxFcFd3MktZMjlONG1JMG41cjlLZnlMVUlIc3JFX0x3dFZ2VEhqY0N4MVNydGE4RFpTWTdoMUd5M1ZxemtOZER0X3RBYks4R2NlNThEMjdENmZPY29CaGJLZTFtYkIwaXNFNWtTMjUwemk5RDd2TnRJMktpVi04eWFJX0VqcEtCYi1pdzR0MUlCZDBMeEozYUpvTzBrMjhwSTBnb0IteWlPenEydm1UNk9ZODlGLVU3TXZfS2RqU3VFMXZ2X3Y5bU5CaU0?oc=5",
      "d": "2026-12-28"
+    },
+    {
+     "t": "A Parigi si sono verificati cortei spontanei e non autorizzati di giovani manifestanti, sgomberati dalla polizia",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQmsySENYckRLeTV0NDlPa3N6R0VOWVR1bmRYR3JYVWdZeWJkblF6VENRUG9PVTR6dEU3ZjkxdWdtTnNPZjkxRUVxcjBsejBwV3RKWnhiclR6REZoNlRBYVZNbnR6Q20tbTBjOXIycmIzQmJ6aWRGNC03MzFkTm5jXzBUSWRZZG9TSWZ2bl9ZbDlQVE9sV015RGNVQUkyX0lpUFIxVWw2cUhNZmtueEpMTnBHTmd4Y1dWcWpzNTVQVFRKSC05cXhIYlFDQmVuZTZNZTAtWk1YSjVfdUIxejZ3WnkzQ0ducnNENVRxQXFaaw?oc=5",
+     "d": "2026-12-26"
     }
    ],
    "terms": [
     [
-     "agenti'",
+     "agenti feriti'",
      "temi"
     ],
     [
-     "feriti",
+     "arrestati agenti",
      "temi"
     ],
     [
-     "media",
+     "feriti'",
+     "temi"
+    ],
+    [
+     "israele manifestanti",
+     "temi"
+    ],
+    [
+     "manifestanti arrestati",
+     "temi"
+    ],
+    [
+     "polizia israele",
      "temi"
     ]
    ],
-   "v": "e-2026-12-26-media-67-feriti-alla-manifestazione-a-tel-aviv-fr"
+   "v": "e-2026-12-26-polizia-israele-29-manifestanti-arrestati-31-agen"
   },
   {
    "d": "2026-12-26",
@@ -314005,7 +314099,7 @@
    "h": "Pace e riarmo",
    "r": "Piemonte",
    "l": "Torino",
-   "a": "CGIL",
+   "a": "CGIL, lavoratori",
    "x": "Attacco a Cuba, proteste sotto l'ambasciata Usa a Roma - Video",
    "m": [
     "guerra"
@@ -314021,8 +314115,8 @@
     1152,
     606,
     132,
-    52,
     12,
+    278,
     944,
     48,
     44,
@@ -314045,7 +314139,6 @@
     53,
     666,
     302,
-    54,
     109,
     99,
     62,
@@ -314156,15 +314249,15 @@
      "d": "2026-12-28"
     },
     {
-     "t": "A Sassari manifestazione di solidarietà: «Giù le mani da Cuba»",
-     "o": "L'Unione Sarda",
-     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYlBMYUQ3UFI3UThERDVfb0dFSGdRbTByeHgyb0ptNkVMNS1VWmdGZUtqa0lqZVBwVWM3SGN6N3N4TjViQ1I0cEVFUFhlcU9wMVJUTVh6OXRUQXkzejRuQ19STDlIUXcyMTdfVzYyaTFDb1RUN2lOTFRVcU9wQ1NKb0hpSWx4amR6ZVRxd0hkOXFQRF8waHFLZVNfeXJEbGJiT1JXcXFxZ19seUszVEY5QWNGRlNPRkFOeE05MVpVZElDbFFEdEHSAc4BQVVfeXFMT2I4Z3FQRjBsUWR5aTdvcjZVV24wWGFZa1FSUnFyYkJZX3c5eDY5dVhXMy10V2xXRkNzWU50VjVwaWhzTzVNYU9pNjEyd1RKVlZ6a2M2a1BnWlRRUkM5YXQzQ1JsXzNQUTVkaFREcFNKOS1pYTJIMTFmVmpjenF3Vk5tMGJTaGE2OF83MHVhREpVVTJDT29oUlQyY2xoNEVHaTlHaG1GcVJlVVh3Nms4SWZmcWVqdVVlRE5YQ2lJLWZ5UHZzMXhPYzNZTE1qZUE?oc=5",
-     "d": "2026-12-28"
-    },
-    {
      "t": "A Genova manifestazione contro l'attacco Usa a Cuba",
      "o": "L'Unione Sarda",
      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZwN2JSVXA2b0NGMnNvVFRubGF5Zmc1MGw5UURucGg4UGtUbHM2MnRPMGF1QWFzcEtNZmNXQS1fd0h5NzhEdDBhbEdldFpXc3U1dWRBcEJnX1pGOUpQa0hYOWxjR0JGSk5NZ2hjZ1VwbjVRWndVa1JvaUhZVXVsaC1JT0ZCd2s3UFpYVG5aNUVOVENsU3FLYkR5S1JHUEXSAacBQVVfeXFMTV8tTDJqS1d4Q191MTdESHdEd2JRQVVBWk14ZEFTM2xfOEF3RWtqbk1qVXlfcVFkNVlLbHVjSFdxSFlyY3h6Ylprb1JWaWsxQWdzRlVQbVZCTl80UWNxQS16bHVpME5rQTZ2RE54a2Q1OW05R29NTUNwamdoNHNvdk12U2xTU1BRSkFVdnpqQWhnV1hZcU02VjRaS0NudF9mZXA4LS01YVU?oc=5",
+     "d": "2026-12-28"
+    },
+    {
+     "t": "A Sassari manifestazione di solidarietà: «Giù le mani da Cuba»",
+     "o": "L'Unione Sarda",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYlBMYUQ3UFI3UThERDVfb0dFSGdRbTByeHgyb0ptNkVMNS1VWmdGZUtqa0lqZVBwVWM3SGN6N3N4TjViQ1I0cEVFUFhlcU9wMVJUTVh6OXRUQXkzejRuQ19STDlIUXcyMTdfVzYyaTFDb1RUN2lOTFRVcU9wQ1NKb0hpSWx4amR6ZVRxd0hkOXFQRF8waHFLZVNfeXJEbGJiT1JXcXFxZ19seUszVEY5QWNGRlNPRkFOeE05MVpVZElDbFFEdEHSAc4BQVVfeXFMT2I4Z3FQRjBsUWR5aTdvcjZVV24wWGFZa1FSUnFyYkJZX3c5eDY5dVhXMy10V2xXRkNzWU50VjVwaWhzTzVNYU9pNjEyd1RKVlZ6a2M2a1BnWlRRUkM5YXQzQ1JsXzNQUTVkaFREcFNKOS1pYTJIMTFmVmpjenF3Vk5tMGJTaGE2OF83MHVhREpVVTJDT29oUlQyY2xoNEVHaTlHaG1GcVJlVVh3Nms4SWZmcWVqdVVlRE5YQ2lJLWZ5UHZzMXhPYzNZTE1qZUE?oc=5",
      "d": "2026-12-28"
     },
     {
@@ -314183,18 +314276,6 @@
      "t": "\"Giù le mani da Cuba\", in corteo a Milano contro attacco Usa - Video",
      "o": "Adnkronos",
      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaWxpNEtBeUtxRUZESG9uQ1NoUXVXcDl6TGNaYUtHREd2Q3ZVNDdEM3h2NFNMaEVpMkU4OElFZ05vSFhvSFdZaENZRXR2Q042TjhkVV93MEFlU29iWHoyMVpIeHB1dTYtRERxaFdJUnZkRkZiZUhnM0tyODRLVlRHQnhHMlM3Yl9LNHZvSWtJWWU3WkVBRGJaQngweE15b1dkTUtVa0pMYw?oc=5",
-     "d": "2026-12-28"
-    },
-    {
-     "t": "A Napoli centinaia in corteo per protestare contro il raid americano a Cuba",
-     "o": "Dire",
-     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdnVmbzY1Z21lYXNWN1laMTdfNHZBWGRqV3hhbTVCNldHc2NDYl9ZOG9BbHltNkN3d1JFalZpVGtIMndKZWhsYnA5TVZfbmdhVnpzaG1mQWpOc1RJYVYyTFZncFptYWZEaElqYXRTZ3ZIY01xOTIza183TGkxTGdNOE5tUUF5RGpiQ0xWcjhyWjRiSmZhY1hiZFF6aE42aGJNZ1Q1bHYyS1QwRGg4Qm5GQlJPTVNnb0M3RzZkRGVkVElzZ1htbUdlNWQ4TkZ6bGtBOVhGemc2RGlCVms5aUktRUZPN3g?oc=5",
-     "d": "2026-12-28"
-    },
-    {
-     "t": "VIDEO | Dopo i raid su Cuba a Miami si festeggia: esuli in corteo a Little Havana tra cori e bandiere",
-     "o": "Dire",
-     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUmN2VTZQWklFbGVheFNnZVllTGtmR3FHbVNWUTVEUmRhNTV3VlhrMTl1NEhZZ2hOQ3pRdlp3Qml2UnI0RTdhaDh1QmxUVTBhVVRkTlNZcXdrcmlnR1ZOWWpZNURkeF9DZFdVNVJZaFJSd1F0S3p6TGNvM0hWakVDYzJEaFpZMjhoRWNqTWpjSnBnTXdFcUpjS19LWkcxUDhhR3RQX2ZYam5nXzBCNGdtSEMtRGNTNks3OTB0U2xCX1I2N2gycWVYXzZ2eEZBTDljMWktSQ?oc=5",
      "d": "2026-12-28"
     },
     {
@@ -314243,18 +314324,6 @@
      "t": "Le manifestazioni per Cuba in Italia: da Roma a Milano a Palermo in piazza contro la guerra di Trump",
      "o": "Rai News",
      "u": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPWlFnTWF0OWl4Ty1iUGRWT2M2RDgzT2lZejFzaHZHbkY2a0hwbUo1c1YwNm1TaXg2NVRBY0oxMU9uWFkydGdWQVBSdHRkX0VvY0JlRlZHZzl4UUlob2dFMUhWUi1oU2t5TUl6OWJVVldPRGpvOFdPMnkxTWhfdE5PNjE2N2R1bEM2bmJ1WWJHUURVb0JiQlRxNmFnWGRwYXpZV05Ja0lSZUhQcFhOYzJrc1QwQ0tRWHAydjNZSnI1aUp2QlB2dVBCb1N0UFIwWXV0bGY0ZGRBRmFzdFhtN3VNNjQ0ZElBbWhKNElzVURCSWVUOHR5MkhWeG5xUmx0VmI3SXhjNWN4dS02RkQ3U1VOS2dn0gGXAkFVX3lxTE1tc2F6TkZnNE1yVm1HWmdldy0wMmVxU2V2SW83ZjBBYUNuME9mLXR1bjNfekRlXzlHdzNmX21vX3g1Yl9iX0VjMm5NQXJTY3l5TkdPekc3SW9vQ1k0bVF0dHBOeU0tRUkxS09QZTVNUE80aFNjM042RVlKbmZoVGlxZVhjekszeDh2VlI1VmJKTTc3MFg0ejBOdzlkeVF2Qzd4Y09QbTVqNXNoZGpQTHJuWXNvTUhMcWlxakRDeWhSdXZEZkNxX1hVVjhxOE1wemJ4eHpGTnRuLWFkS0h3c3FHNFVoTEhsUUZoSk96QW1lZzBwWXdMekxod2VRVUpTbVhmSVJGT19WUU5GYUlJV2prUjlNSG16QQ?oc=5",
-     "d": "2026-12-28"
-    },
-    {
-     "t": "Milano, in mille al corteo per Cuba: \"Giù le mani dall'isola\"",
-     "o": "Tgcom24",
-     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSHo2WG50TC0wdV9EaTBQa2F3Q0hmOXpweEZ5cjAtbFJZY2s2RXBkX3YwZVpocGQyZVZsODhQXzM2bmpqU2J2TzFQazU2N2lzZlBRMy1NakVVeW1oMnlVdmZLRU5FMUMwajNRNjU5am5DYW9BZzk1SGs4dHNtVC1EdkNMZEZiM2pfRXJuSFN1ejlDTjI1bmwyU0dSYTdHOUpib1kzNzhNd0pHVVhTU1NHcVFFa1V5NkNKSndyM2lR0gFmQVVfeXFMTm5UamVQSmI5Zk1aRVBwRGMxaGwyb0lvRVUzMDBkS3JxN0lkbEZ4dnFVMElQaFF1bTZoUlpxbE5ySGNUcWlMdDFkZlhsN2JIY3V1MHctaXphZ3BoVjJQQ2IzMlljenZ3?oc=5",
-     "d": "2026-12-28"
-    },
-    {
-     "t": "Cuba, condanne da Russia, Iran e Cina: negli Usa cresce la protesta contro la guerra",
-     "o": "Tgcom24",
-     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMGRneFRHTExreEhvcnR6TzQ2ZnhCN201NU44XzZtNXQ0akpmX3ZsS3E2WXlRQUU0U0wyRDZsdUo4Q0RtWEUxZnNhN3VOWUd3empMd3pmeGRFaTF4WkVlU0J3Vl9pUHh1VUtONWktcUYzQmtpWU5WS1YyZ2dva0R4N3E3X1NVNGRMd3ZraFRjZ3dDLTR0R2ZCeDRkaUJaMmNWWmRYS3p4SWw5RFViNmc2SDVtODlBUmlmR1ZscklKd3R2UlhZNUltNHlkWDNLd2JZZjBVd2Y4ZDBtekVK0gFmQVVfeXFMT0JuUDdtdW1rRVFQdWtQaFBDazMxU0pNZ0gzM2VpWEs0NmtpQi1iNFdDYXpEc2tWRGdWMEwtZC1NaE5MUlN3cDBscGFmamg5Wm5MNjQ1cV9Cd2xwelpFZUplWkI3YXZB?oc=5",
      "d": "2026-12-28"
     },
     {
@@ -314402,15 +314471,21 @@
      "d": "2026-12-28"
     },
     {
-     "t": "Trump attacca Cuba, a Udine una manifestazione per protestare: “Guerra imperialista”",
-     "o": "UdineToday",
-     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1B6NnFnWkl3cG5STXBjRVJJTE1CaFl1M3k2WF80LWhNSEh2UjBNVTJLVWUwc2pmLW1ESEFLUDhFNEFXQzFMUXItV1FhYzRXMFRFRGplaE1TUFhTc3ZXcWhqc3A4V1IyeUFiOTRtZ1BZNWJrNU52ZmpycEFlbWNRN19oZTVscFl4SzMwelJB?oc=5",
+     "t": "A Firenze sciopero e corteo dei lavoratori dei bagni comunali",
+     "o": "Firenze e dintorni",
+     "u": "https://news.google.com/rss/articles/CBMirANBVV95cUxOWjRvYlBjUWdOWDBzVDNtbWtCcnF4UmtaVHd3N3hVM3R3eFhCX1hJV0pWcDR0cUVYZkRGTkwycXJlZXBkZkFjakdBSVdaMW5EbXJMZmxLaE02d282anV4aG8xYU5XZm1NTmtrLVlkVHVYYVV2MURVOE0tcVpONjBiXzB1dlZISU40QmF1MXJWVG55UVJteC1vWnN1STFNb1JLTVFnNkhLLUQ1aDljcXdlM1NNSVJfVThuWUg0MnFiZGEzdWp0Y1B4MWZEM1d3Y1Z0dHBvNmNhWEdMNDZHY1hhZUM2MEJxaDl0cDc0azZZOC1qWUFJc2F5RHk4UFJPUnN1cWxUWGhvbjRjb2trNjNTWkpxc2hFa1ZzamNYdFU4bHRhME1scFo0U2NxTzNlcXY3SURMRmZQckdBb1lkeFZQZWF3ODVmMzdVNHY2d1ZlRjAxa3pmVlJyTFpPYVdIQzBTOVJJT0xWNDhWVFlmdTNZU3ZiOS1IWFUtNlktZ0dHdTRuRnMxV2ppZ1c1NXBKaGl1YWhmdlNmdDZHQWx0ek80YnJ2cC1sbjRmanFuNw?oc=5",
      "d": "2026-12-28"
     },
     {
      "t": "Attacco a Cuba, mobilitazioni in tutta Italia a difesa dell’isola",
      "o": "Il Sole 24 ORE",
      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMUVGTUFHOWl4dk8xX3RteEdyZk9ISDFJaVhseEJydXNjcEFITHNhLWM3bEJ6a3Yzc1JYa0JBd215QXY3M0dldTZaWmVUYzFaanE3WndvS1NKQV9ZYmFoQ21FUWxUODRicU9sWFg1Y1ZIQkNjRVZELU9nS3E1TFlha3gyTi1HblZEeUQzY25LcHZEMGE5WUE5YjNObHVJVmM?oc=5",
+     "d": "2026-12-28"
+    },
+    {
+     "t": "Trump attacca Cuba, a Udine una manifestazione per protestare: “Guerra imperialista”",
+     "o": "UdineToday",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1B6NnFnWkl3cG5STXBjRVJJTE1CaFl1M3k2WF80LWhNSEh2UjBNVTJLVWUwc2pmLW1ESEFLUDhFNEFXQzFMUXItV1FhYzRXMFRFRGplaE1TUFhTc3ZXcWhqc3A4V1IyeUFiOTRtZ1BZNWJrNU52ZmpycEFlbWNRN19oZTVscFl4SzMwelJB?oc=5",
      "d": "2026-12-28"
     },
     {
@@ -314483,87 +314558,6 @@
     ]
    ],
    "v": "e-2026-12-26-attacco-a-cuba-proteste-sotto-l-ambasciata-usa-a-"
-  },
-  {
-   "d": "2026-12-26",
-   "t": "Corteo",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Tel Aviv",
-   "a": "da verificare",
-   "x": "Israele: scontri a Tel Aviv, 100 arresti dopo corteo Netanyahu",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Israele: scontri a Tel Aviv, 100 arresti dopo corteo Netanyahu    AGI",
-   "s": [
-    50,
-    52,
-    12,
-    11,
-    68,
-    9
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Israele, Netanyahu indice una nuova manifestazione a Tel Aviv contro il governo Eisenkot: è allerta per il rischio disordini",
-     "o": "Dire",
-     "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaE9lRzZpZFJyeHNyYUg4VEtVUXBiZktwS0RXUXVjY0JWcHNubG1GbllIMktMNUFxdmlaTFFwSktQUlRidW5UVHBvNFhEQVZ2bmk0VTEtY3VJQlM0U0pEbUVUSVJYMG1laEc3UTgyMHI5RHJ6ei1ocVV3TU1sR1doRFZOXy1HWjRkRVQ0aUtpTmZ0UXF0ckdLeW91TjI3LWx2WllMaGRmSTc3RlFmRm5rdXV4c0NzLXQ2dHUxMTRiMDdYWFFxUnVkcGtaWnc0SERpNnJSdVN5MjBxVFI3UkZJenItQ29kdHBfYzh5Y0d6RTBJX2dK?oc=5",
-     "d": "2026-12-26"
-    },
-    {
-     "t": "Israele: scontri a Tel Aviv, 100 arresti dopo corteo Netanyahu",
-     "o": "AGI",
-     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVkpHUUVlX2Ria3lQTGlDOS1xYlo5RWs4Wm05MnJTOHhPVm5taWtaUDdDOWc3TFJXamcyS1pfbmxGbTlEaUE1eHVIa3NtMVpoRkNfc1pxVndiaDg2U2tUUEgta3NTRUVvaUVxSnMtb0NlYnVtMUxaSU1oUXUxTkRVZE91Q2JfMlNzREN5dExn?oc=5",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "Tel Aviv, proteste pro-Netanyahu: scontri con la polizia",
-     "o": "Sky TG24",
-     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjF3SV9DYkF0YXNmRkgwNl9qbE9XTmdTdG1fSm40eTB0dE4xQl82dV82MmJHdFhkVGp1ejE4Q3FEWFY3TkFLX1FxUU13UXJNcHlZdHladGlEbVpmaDlVVW1SRzdkRmFHV2pzMjVsaE83QVJKcnFPRnd0S1VsaGlXZXQ4ck5zbnlMU1R1Nm5tc2lFWHN5S2FuWW54dHMxWVFXVGdrYTBRdVU?oc=5",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "Israele, proteste anti-governo a Tel Aviv: decine di feriti",
-     "o": "Euronews",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeUNkcGQ0ZFRKQjdRS2d1RVBvWVBrVDZvUjNTbndaRHdwdDliYUQwcHFmc3NPdHZLZnFQaDk4NXhhMHBUaFdWeDFUUU5FLVNIekFIV1pubmUtX1ZvOFJJQ0hnVHRsaG0xMnphQldwNnNMNGQ5MnJHVFhYZTlTZGVFVkFteVVtbzRTOEFPRmVsTS04d213WnVQb0RLN0ZEejhsU25zQVNRRXVmV3V3eU5qWThFQUdUazhfQUJrTjdwaUY0ZUU?oc=5",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "Israele, esplode la protesta antigovernativa: 100 arresti, oltre 70 feriti",
-     "o": "Quotidiano.net",
-     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDdzR1pTYkQ0dWZGSHdOd256a19XNTlVaUNyal9PQkdfeGVWR1R1T1NSX2hpTW5RVkRoeVVQUTc5YUZuQkFwTXR3WWZLSXlCRUFZZC1uWWV2NU1aTndqMkRTU1RYeVRvc2JWLXZvMUlvNlZpVGo1dWNGRkh2MGl3UHBR?oc=5",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
-     "o": "Quotidiano.net",
-     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaFJDSUdCeUJQMm8yUVcybU02eDd4RTU5Tlk0QnZMaC1tb0ZLNU4wRURWbTNGRUNOZk1SS016aEp1TW55alBpOG1UemhlTmpvLXZEVGdHNmg5S2ZUeWlzWFA4NEdickpNeWxrSkFPQU9Vc1BsOFBFQnV1WmRUbG1zOXQyc25EaXoxVTJCRk9DWUs?oc=5",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "Manifestazione in Israele: la presenza di minori e il ruolo di Netanyahu. Collegamento con Sharon Nizza",
-     "o": "Radio Radicale",
-     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTG9qVDBGaFNTMmVWRHdJc2dReWt2SVZZdHQtZlc5clVVZ3labUI4dFo4NUZfV0dDRVJpZ3l6RDNwTklfU1Y1WnhaTERUZVhOQmR6c1dpMF9SNXVCVks3c0JEZFl3RDdjczltcElydnNJc2p0cnlmOVkyeTF1djZoWEZUampaOHNCb2RlMGdLU2VCX1hreUxDU0ZZeUl5azAyckVERE1XTzJENW00SWZZbzhsV0RRZjUtNjJlZWFGYnJodFFrVkpmZWJvOVpIVlNKVXpPcXJCOThFZzhKQ0VaWldYRW0?oc=5",
-     "d": "2026-12-28"
-    }
-   ],
-   "terms": [
-    [
-     "arresti",
-     "temi"
-    ],
-    [
-     "israele scontri",
-     "temi"
-    ],
-    [
-     "netanyahu",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-26-israele-scontri-a-tel-aviv-100-arresti-dopo-corte"
   },
   {
    "d": "2026-12-26",
@@ -314874,56 +314868,81 @@
    "t": "Corteo",
    "h": "Diritti e libertà",
    "r": "Nazionale",
-   "l": "Italia",
+   "l": "Tel Aviv",
    "a": "da verificare",
-   "x": "A Parigi si sono verificati cortei spontanei e non autorizzati di giovani manifestanti, sgomberati dalla polizia",
+   "x": "Israele: scontri a Tel Aviv, 100 arresti dopo corteo Netanyahu",
    "m": [
     "da verificare"
    ],
-   "o": "A Parigi si sono verificati cortei spontanei e non autorizzati di giovani manifestanti, sgomberati dalla polizia    Quotidiano Nazionale",
+   "o": "Israele: scontri a Tel Aviv, 100 arresti dopo corteo Netanyahu    AGI",
    "s": [
-    11
+    9,
+    11,
+    12,
+    50,
+    52,
+    68
    ],
    "auto": true,
    "news": [
     {
-     "t": "A Parigi si sono verificati cortei spontanei e non autorizzati di giovani manifestanti, sgomberati dalla polizia",
-     "o": "Quotidiano.net",
-     "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQmsySENYckRLeTV0NDlPa3N6R0VOWVR1bmRYR3JYVWdZeWJkblF6VENRUG9PVTR6dEU3ZjkxdWdtTnNPZjkxRUVxcjBsejBwV3RKWnhiclR6REZoNlRBYVZNbnR6Q20tbTBjOXIycmIzQmJ6aWRGNC03MzFkTm5jXzBUSWRZZG9TSWZ2bl9ZbDlQVE9sV015RGNVQUkyX0lpUFIxVWw2cUhNZmtueEpMTnBHTmd4Y1dWcWpzNTVQVFRKSC05cXhIYlFDQmVuZTZNZTAtWk1YSjVfdUIxejZ3WnkzQ0ducnNENVRxQXFaaw?oc=5",
+     "t": "Israele, Netanyahu indice una nuova manifestazione a Tel Aviv contro il governo Eisenkot: è allerta per il rischio disordini",
+     "o": "Dire",
+     "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaE9lRzZpZFJyeHNyYUg4VEtVUXBiZktwS0RXUXVjY0JWcHNubG1GbllIMktMNUFxdmlaTFFwSktQUlRidW5UVHBvNFhEQVZ2bmk0VTEtY3VJQlM0U0pEbUVUSVJYMG1laEc3UTgyMHI5RHJ6ei1ocVV3TU1sR1doRFZOXy1HWjRkRVQ0aUtpTmZ0UXF0ckdLeW91TjI3LWx2WllMaGRmSTc3RlFmRm5rdXV4c0NzLXQ2dHUxMTRiMDdYWFFxUnVkcGtaWnc0SERpNnJSdVN5MjBxVFI3UkZJenItQ29kdHBfYzh5Y0d6RTBJX2dK?oc=5",
      "d": "2026-12-26"
+    },
+    {
+     "t": "Israele: scontri a Tel Aviv, 100 arresti dopo corteo Netanyahu",
+     "o": "AGI",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVkpHUUVlX2Ria3lQTGlDOS1xYlo5RWs4Wm05MnJTOHhPVm5taWtaUDdDOWc3TFJXamcyS1pfbmxGbTlEaUE1eHVIa3NtMVpoRkNfc1pxVndiaDg2U2tUUEgta3NTRUVvaUVxSnMtb0NlYnVtMUxaSU1oUXUxTkRVZE91Q2JfMlNzREN5dExn?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "Tel Aviv, proteste pro-Netanyahu: scontri con la polizia",
+     "o": "Sky TG24",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjF3SV9DYkF0YXNmRkgwNl9qbE9XTmdTdG1fSm40eTB0dE4xQl82dV82MmJHdFhkVGp1ejE4Q3FEWFY3TkFLX1FxUU13UXJNcHlZdHladGlEbVpmaDlVVW1SRzdkRmFHV2pzMjVsaE83QVJKcnFPRnd0S1VsaGlXZXQ4ck5zbnlMU1R1Nm5tc2lFWHN5S2FuWW54dHMxWVFXVGdrYTBRdVU?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "Israele, proteste anti-governo a Tel Aviv: decine di feriti",
+     "o": "Euronews",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeUNkcGQ0ZFRKQjdRS2d1RVBvWVBrVDZvUjNTbndaRHdwdDliYUQwcHFmc3NPdHZLZnFQaDk4NXhhMHBUaFdWeDFUUU5FLVNIekFIV1pubmUtX1ZvOFJJQ0hnVHRsaG0xMnphQldwNnNMNGQ5MnJHVFhYZTlTZGVFVkFteVVtbzRTOEFPRmVsTS04d213WnVQb0RLN0ZEejhsU25zQVNRRXVmV3V3eU5qWThFQUdUazhfQUJrTjdwaUY0ZUU?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "Israele, esplode la protesta antigovernativa: 100 arresti, oltre 70 feriti",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDdzR1pTYkQ0dWZGSHdOd256a19XNTlVaUNyal9PQkdfeGVWR1R1T1NSX2hpTW5RVkRoeVVQUTc5YUZuQkFwTXR3WWZLSXlCRUFZZC1uWWV2NU1aTndqMkRTU1RYeVRvc2JWLXZvMUlvNlZpVGo1dWNGRkh2MGl3UHBR?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaFJDSUdCeUJQMm8yUVcybU02eDd4RTU5Tlk0QnZMaC1tb0ZLNU4wRURWbTNGRUNOZk1SS016aEp1TW55alBpOG1UemhlTmpvLXZEVGdHNmg5S2ZUeWlzWFA4NEdickpNeWxrSkFPQU9Vc1BsOFBFQnV1WmRUbG1zOXQyc25EaXoxVTJCRk9DWUs?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "Manifestazione in Israele: la presenza di minori e il ruolo di Netanyahu. Collegamento con Sharon Nizza",
+     "o": "Radio Radicale",
+     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTG9qVDBGaFNTMmVWRHdJc2dReWt2SVZZdHQtZlc5clVVZ3labUI4dFo4NUZfV0dDRVJpZ3l6RDNwTklfU1Y1WnhaTERUZVhOQmR6c1dpMF9SNXVCVks3c0JEZFl3RDdjczltcElydnNJc2p0cnlmOVkyeTF1djZoWEZUampaOHNCb2RlMGdLU2VCX1hreUxDU0ZZeUl5azAyckVERE1XTzJENW00SWZZbzhsV0RRZjUtNjJlZWFGYnJodFFrVkpmZWJvOVpIVlNKVXpPcXJCOThFZzhKQ0VaWldYRW0?oc=5",
+     "d": "2026-12-28"
     }
    ],
    "terms": [
     [
-     "autorizzati",
+     "arresti",
      "temi"
     ],
     [
-     "giovani",
+     "israele scontri",
      "temi"
     ],
     [
-     "manifestanti",
-     "temi"
-    ],
-    [
-     "parigi",
-     "temi"
-    ],
-    [
-     "polizia",
-     "temi"
-    ],
-    [
-     "sgomberati",
-     "temi"
-    ],
-    [
-     "verificati",
+     "netanyahu",
      "temi"
     ]
    ],
-   "v": "e-2026-12-26-a-parigi-si-sono-verificati-cortei-spontanei-e-no"
+   "v": "e-2026-12-26-israele-scontri-a-tel-aviv-100-arresti-dopo-corte"
   },
   {
    "d": "2026-12-26",
@@ -315022,11 +315041,11 @@
    ],
    "terms": [
     [
-     "aperti santo",
+     "aperti",
      "temi"
     ],
     [
-     "gigli aperti",
+     "gigli",
      "temi"
     ],
     [
@@ -315664,11 +315683,11 @@
    "r": "Lombardia",
    "l": "Milano",
    "a": "da verificare",
-   "x": "Milano, alla guida del corteo pro-Pal proprio lui...",
+   "x": "Milano, al corteo pro Palestina sfila anche Youssef Siher",
    "m": [
     "palestin"
    ],
-   "o": "Milano, alla guida del corteo pro-Pal proprio lui...    Libero Quotidiano",
+   "o": "Milano, al corteo pro Palestina sfila anche Youssef Siher    Il Giorno",
    "s": [
     10,
     11,
@@ -315679,7 +315698,6 @@
     44,
     45,
     49,
-    57,
     58,
     60
    ],
@@ -315722,39 +315740,9 @@
      "d": "2026-12-27"
     },
     {
-     "t": "Milano, l’indagato Siher guida il corteo per Hannoun: “Atto criminale, il governo ci reprime ma non ci fermerà”",
-     "o": "Il Giornale",
-     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdkJqOWdsT2dWTjdPTWg2SEk1N0R0MGFVMlBiSDN3X3c2cVlDMEw2Q08yNVJCc0dHUEJjVUQtZzNNZW50bnVHSTI5MUQ3OURMRWJ1U0t1WkNpNFJtZGxLM18yQnlEZ3ZGQzh2X0JGaFpUUGdZVEQ2ZWFVU3FyUk1PY1hQeFFvOEZ4TW9HRklqbHRPVmJRSmQ0UjRJVkNkN2JNbHQteUdnZkZSa3dIQnRfNEJ2M0thY3gtU0FNTlRQSnRRVjRKc2VuYnpR?oc=5",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "ESCLUSIVO - Hannoun, a Milano il corteo un anno dopo l’arresto",
-     "o": "Il Giornale",
-     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUWFjV3ZiWVVYWGNXYVBsWnB2aVFIa0dWbHkzZlo4UEdwY1B3WllyRnVINjBJbGt2XzctS2c3UVRjVmQ1TWZzcE9jT2d5ZGFVbEplR3FXOVoyU2pZUm1jSkNsS2hSMTJTUkRqQlVZaFNmOXRoYTI1TC10eTRPa0dOX1BCOXdrRTNhVGpMZmg1UXJjWEhnbkM3Y05PamE2TGQ2MVQ2S3o0a1ZsakRuSDltQWxPMDNiTWpidENxd0xJRDNhbkxLV3A0RA?oc=5",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "Milano, alla guida del corteo pro-Pal proprio lui...",
-     "o": "Libero",
-     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMzNLY3BLcmVvSmVZSUpoclFmakVpa3ZieVpsNktndVU2SUlhRWdtUzVLaVpOXzBoeVdqV0QwUWN4SmZQNV91SkJadHl5clg3V0VNUDlWUGhBalE5TkhXd3FRSU54X1FKUVc2Ry1ZSE1DLW1qTFlHekt6dFBtNm1CcXBpNWpKY0FLLVgzeHdad0dhRmlmR1p2UA?oc=5",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "Milano, corteo Pro Pal a un anno dagli arresti degli attivisti palestinesi",
-     "o": "Il Sole 24 Ore",
-     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONUdHY3NMNUFxVFJGUTdrdUdKYm5ET0NZbm92SFZKb0J6NHpSbDlvSXd3djE5dmlnUzY4Q05VTEdQUG5iaHdRY3FoTzJSUkZ2U09vdjVlWFBrbU5UV1lEWWZ2bDBKb0ZNVGgzZUNYQ3dZLXpuaWlVZ3NhWW9ia2o0WG1JT1kzdmlfaVdLRjd6WjJRNGNKcTZvWDI2RU9ZM0RTcjNTV2ZkRWZKaDFHeGZBbVdLRTk?oc=5",
-     "d": "2026-12-27"
-    },
-    {
      "t": "A Milano al corteo pro-Pal anche Siher: \"Ogni notte in prigione mostra che siamo sulla strada giusta",
      "o": "Il Sole 24 Ore",
      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNTlxaVRzdnlUdFFGYXJWaUVIUlBfd0REQU5iZDczdUQ3ZlIwVUVab1BHa0VGbG1ydENDNllNRjRaLWQtVFBLQ3JaV2pqRTZnQUJSWGdPX1JJYmZ5aWNacUpabXhSdjFBRHFGamlXWmF2RDJhdjBvQTl1UTdILURlSGxSRUkzd0RZSE0wTXZ6TGswMmlHRWRtQUVnWFRMa08zaThDYUo1MzlKMHh4Z1hxRDJnNXNPejFScjhsWHQyaXZwQ2Q1TUlaWkNfRGJXaWxSNS1fWVRIM2o?oc=5",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "Milano, corteo Pro Pal a un anno dagli arresti degli attivisti palestinesi · Video",
-     "o": "Quotidiano.net",
-     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUFFIS2dJT1FreUVwazRnMXp0Yl93dDROTjhfQmpTVUt5S1N1ZXNGWnJ6UGRsRXFYTm1qZXRBdHhVRTdiZjA1YWdwczdLVjFJcHZpQ1d2TTI3OTNVMTVObU9iRzRGckhtSGN1eWRjZi10TEFfWVJqRHFQQUljTTBrLWUxWmJfR3lMZDR2QzRlZ2hFYktGSWJvSWlyd1dFVF83dzY5REQ2WXRIT195Y3cxX3pmNzdGaldwYURrS3dDZHg?oc=5",
      "d": "2026-12-27"
     },
     {
@@ -315768,12 +315756,6 @@
      "o": "Open",
      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZUNmMmpzcnhSSnd2SjBiVW1xVEMycjZ6V3BqeW95ajNjckhaVE05SWdpTDlNUld0Zl9xWThUbDJ2c2FnZzluSjcwSFo0Tl9WVXRrTnF1anZxeDIwaHVkZlh1eEFMQkNrc0xmOEpDaXM2OWdzbzBzMW4wWk80TDUyTEoyWWx5MEIySTlvM2FB?oc=5",
      "d": "2026-12-27"
-    },
-    {
-     "t": "Oltre 150 ProPal sfilano per “Hannoun libero”. Prima uscita pubblica di Siher in testa al corteo",
-     "o": "Il Giorno",
-     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUGFTLXFiNUwzVlQ3YTZWczFwREhtNUEtSzJISWkzSnpnd1M5ZG00cmljRlllYlpjd0pZOUlFWnRqWnhzQXdDZTN6dFBsM2dySVlXajNUOURkNDRjb3RYVXk0SlJicnJDU2FJSWU1WGFkZnpRazFFZWNrZkt2M0FteXhR?oc=5",
-     "d": "2026-12-28"
     },
     {
      "t": "Siher al corteo per Hannoun: “Siamo prigionieri politici”, l’ultima vergogna",
@@ -315792,27 +315774,45 @@
      "o": "Il Mattino",
      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN2s2TmUwdUJYYkk0NklMX3BlWU15RzE1X0pmanFaRmIwME9uZGFuNGFuSzZhV0twZ1NUTjhLeWVTRzBfWmMwcGp2MlRKSk5yb3luaFdSYm16ZFpOSjlyMnlORFpfUm1aWmI0dEo0NGlBRjdNZ0hTZFlRekd2U3FuQnhNdThLTjBDb2NzUGgzemc5OXU1c0hKUjdOaW4zOXZFcEtTOXR3cjdnM29BMUY5WlQ5Wk1kbkhTZklCMHJQMVhzSkQtWnk40gG-AUFVX3lxTE8yaEtYOUxzelNYMnNmLXZNLTgxNWxRMkktdmVQV2lZaEtxM0JPNDBDc1VkLXFUdkdYUXhmWEU1cDk2c2JhTHp2c0NwNGtsSm1zMy13Wkp4R1dyYXpCaTFjWlZjdU5ab2ZJU3VLSFBSOXB4dzN2Ylp4c2tDSnEtdkpsOGktdU10QlB4MF83Qi1JSXZCdUY3NlNFYWlnN09rYXQ1enFPemUxQVllaVhmQUZzSXBrWENFVkxnLUpOM1E?oc=5",
      "d": "2026-12-27"
+    },
+    {
+     "t": "Milano, corteo Pro Pal a un anno dagli arresti degli attivisti palestinesi",
+     "o": "Il Sole 24 Ore",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONUdHY3NMNUFxVFJGUTdrdUdKYm5ET0NZbm92SFZKb0J6NHpSbDlvSXd3djE5dmlnUzY4Q05VTEdQUG5iaHdRY3FoTzJSUkZ2U09vdjVlWFBrbU5UV1lEWWZ2bDBKb0ZNVGgzZUNYQ3dZLXpuaWlVZ3NhWW9ia2o0WG1JT1kzdmlfaVdLRjd6WjJRNGNKcTZvWDI2RU9ZM0RTcjNTV2ZkRWZKaDFHeGZBbVdLRTk?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "Milano, corteo Pro Pal a un anno dagli arresti degli attivisti palestinesi · Video",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUFFIS2dJT1FreUVwazRnMXp0Yl93dDROTjhfQmpTVUt5S1N1ZXNGWnJ6UGRsRXFYTm1qZXRBdHhVRTdiZjA1YWdwczdLVjFJcHZpQ1d2TTI3OTNVMTVObU9iRzRGckhtSGN1eWRjZi10TEFfWVJqRHFQQUljTTBrLWUxWmJfR3lMZDR2QzRlZ2hFYktGSWJvSWlyd1dFVF83dzY5REQ2WXRIT195Y3cxX3pmNzdGaldwYURrS3dDZHg?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "Milano, alla guida del corteo pro-Pal proprio lui...",
+     "o": "Libero",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMzNLY3BLcmVvSmVZSUpoclFmakVpa3ZieVpsNktndVU2SUlhRWdtUzVLaVpOXzBoeVdqV0QwUWN4SmZQNV91SkJadHl5clg3V0VNUDlWUGhBalE5TkhXd3FRSU54X1FKUVc2Ry1ZSE1DLW1qTFlHekt6dFBtNm1CcXBpNWpKY0FLLVgzeHdad0dhRmlmR1p2UA?oc=5",
+     "d": "2026-12-27"
     }
    ],
    "terms": [
-    [
-     "guida",
-     "temi"
-    ],
     [
      "palestin",
      "temi"
     ],
     [
-     "pro-pal",
+     "palestina",
      "temi"
     ],
     [
-     "proprio",
+     "sfila",
+     "temi"
+    ],
+    [
+     "youssef siher",
      "temi"
     ]
    ],
-   "v": "e-2026-12-27-milano-alla-guida-del-corteo-pro-pal-proprio-lui-"
+   "v": "e-2026-12-27-milano-al-corteo-pro-palestina-sfila-anche-yousse"
   },
   {
    "d": "2026-12-27",
@@ -315982,7 +315982,6 @@
    "o": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah    L'Adige",
    "s": [
     76,
-    553,
     442,
     32
    ],
@@ -316004,12 +316003,6 @@
      "t": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah",
      "o": "Giornale di Brescia",
      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTVRpa0wtdVVHNDAzeU9acGx4UjVXUkV3eHc4Y1FVRzM4cndJcGtxZEJDdzZWQmJPSU40aVlWMUI4VVVSNWsxWmlHTEo2cUlkSE5obXN5aGJ6SE85RFJKeURtdDRtSzlfdEp1cGhrVzBkMkxRNElyd0tWLU04TURZVDZTNDVlWGhhck1SMmx3UDlVdU1za3UyeVE0cHc1c29pcVhmQkJDbUFmaGVxTlBGYWthNlN1Ymx2ZjRpOGRLOGJMQUh6YmExaHh3VzVSX2M?oc=5",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah",
-     "o": "Corriere delle Alpi",
-     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN09YSFk3WGlMR2NINUVpMGg4N3phVThYNjZsQzRnWHMzMzVGM1RkNkFjWGFCTTlScWNkOHh1ZlU1cjNTaHJySnNST1hzZUhoVkUyRmdraXBVRG14SVNGU2VjU21Vc1BfbVpiOUxkdFFPUDhiOEV4TWlSd1kwa2ppOWVfd0tYYkstd1JodXRnZWRqcXM5NXlDWEtwVV8yMzhCVV9pN1NaRGRRZE9aWUpsbW1SVHJHejFYYlp3NQ?oc=5",
      "d": "2026-12-27"
     }
    ],
@@ -316268,13 +316261,17 @@
    "r": "Nazionale",
    "l": "Tel Aviv",
    "a": "da verificare",
-   "x": "Scontri e tensione alle proteste a Tel Aviv, carica la polizia a cavallo",
+   "x": "Tel Aviv, proteste pro-Netanyahu: scontri con la polizia",
    "m": [
     "da verificare"
    ],
-   "o": "Scontri e tensione alle proteste a Tel Aviv, carica la polizia a cavallo    La Gazzetta del Mezzogiorno",
+   "o": "Tel Aviv, proteste pro-Netanyahu: scontri con la polizia    Sky TG24",
    "s": [
+    9,
+    11,
+    12,
     45,
+    50,
     53
    ],
    "auto": true,
@@ -316290,19 +316287,41 @@
      "o": "Rai News",
      "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOTA5VHRiRHZmX0NweEstZS1NRjRxTWRyOGk2cVYtLUhWc0pZcUFsQ2JtbHJPLWQ4VmN3Z0hKLWVWbGJULVNNMWxYQzFjbkNYSi1NVHFLS2JSbUl0eHk5Mnp2QXIzRzNGUk5QWGZ2bDN4alBlOGZQT1pFcVB4N1RxZmozRDNaVGcxd1FPaC0xdFFaM1FlV3F3UnpXcDdQWnprQkMybFMwWDVvenBEekozX2twWFlrMnd0MFMwNUtYZThkbDV6dE1xVUlPdTBKc3ZndEhwUlZzVTNnQlRPQkpkVUV2d2ZFZm1lN1Uw0gHwAUFVX3lxTE5vMDF6ZGJITUJVdzVuMUVvVW9hUkRnQU9IWkp3RWlIYWpEZFNyMDhiZVhnaXVvUVJyMTdwQUhrU1VidzhpMzd2b0ZMTTRjb2g3TkdyLVRUQzJtQ2c0UHJQSnhHWURSVHVjRFRLYmNqWW9LR1h6QlBvYjVVS2lxUGR1aEd4M094SFNEN3VfdC1FYXhBeVUzb2ZZY183WmtkdGJ5V3o4Mi1sMXZsdi1qcmpVZ3hibnphb2dvTFB3SzExaUFlcVVVNURUNVg4WTZkMWN5eUt0a2FXTGFUckFmbFh6SUJRbW1UcW9QZllJQnlJYg?oc=5",
      "d": "2026-12-27"
+    },
+    {
+     "t": "Tel Aviv, proteste pro-Netanyahu: scontri con la polizia",
+     "o": "Sky TG24",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjF3SV9DYkF0YXNmRkgwNl9qbE9XTmdTdG1fSm40eTB0dE4xQl82dV82MmJHdFhkVGp1ejE4Q3FEWFY3TkFLX1FxUU13UXJNcHlZdHladGlEbVpmaDlVVW1SRzdkRmFHV2pzMjVsaE83QVJKcnFPRnd0S1VsaGlXZXQ4ck5zbnlMU1R1Nm5tc2lFWHN5S2FuWW54dHMxWVFXVGdrYTBRdVU?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "Tel Aviv, proteste contro il nuovo governo: scontri e arresti · Video",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcU5ESlFORE9UMjlDNEJpN3ZLSWpHa0ctTGdMTzYwTnNLSzZJNF9Md0NHX1diZU1zYnI2VmtiMlhDMGIxVHBwNVVpUzJtNklybjVwYkl2QWxxRDFSUmE1ZHJUWUZOclQzNHRKd0tzNGtIeHJGT25sd0IteFJfb29fSlEwMF9FVnNkWWNTdWt3UDd1UUxZbk9oeEI4c0NYMTU4dlhIaU05bEFTQQ?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "Video. Santiago, scontri tra manifestanti e polizia contro Anglo American, accusata di inquinare il Mapocho",
+     "o": "Euronews",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRkp1WlRmQmJqZ1ozbzYtazNBMmc3TFZrdVd0Z0dveU1kaG9jS1NjcEVoTjV2UFktVjZQZnFKdjBOVU9CcW5GTXpiTmZWRjFPNFBqTmp5QXlTS1dyMkc4TkYwQy16YVhPRDFPTUpHSVh1QVJMMjdBZ2JLWkJXRjU3VHZUQWFVSVVFZnhLa09CQS0yN0NHT2tBVVNvQWloUnZFaXZHaG45ZC0zaTVjcmQzWWVDVEVhcWlLOFR1X1RvTEx5TVRDd3c4M1BqZw?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "Israele: scontri a Tel Aviv, 100 arresti dopo corteo Netanyahu",
+     "o": "AGI",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVkpHUUVlX2Ria3lQTGlDOS1xYlo5RWs4Wm05MnJTOHhPVm5taWtaUDdDOWc3TFJXamcyS1pfbmxGbTlEaUE1eHVIa3NtMVpoRkNfc1pxVndiaDg2U2tUUEgta3NTRUVvaUVxSnMtb0NlYnVtMUxaSU1oUXUxTkRVZE91Q2JfMlNzREN5dExn?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "Israele, proteste anti-governo a Tel Aviv: decine di feriti",
+     "o": "Euronews",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeUNkcGQ0ZFRKQjdRS2d1RVBvWVBrVDZvUjNTbndaRHdwdDliYUQwcHFmc3NPdHZLZnFQaDk4NXhhMHBUaFdWeDFUUU5FLVNIekFIV1pubmUtX1ZvOFJJQ0hnVHRsaG0xMnphQldwNnNMNGQ5MnJHVFhYZTlTZGVFVkFteVVtbzRTOEFPRmVsTS04d213WnVQb0RLN0ZEejhsU25zQVNRRXVmV3V3eU5qWThFQUdUazhfQUJrTjdwaUY0ZUU?oc=5",
+     "d": "2026-12-27"
     }
    ],
    "terms": [
     [
-     "carica",
-     "temi"
-    ],
-    [
-     "cavallo",
-     "temi"
-    ],
-    [
-     "polizia",
+     "pro-netanyahu",
      "temi"
     ],
     [
@@ -316310,15 +316329,11 @@
      "temi"
     ],
     [
-     "scontri",
-     "temi"
-    ],
-    [
-     "tensione",
+     "scontri polizia",
      "temi"
     ]
    ],
-   "v": "e-2026-12-27-scontri-e-tensione-alle-proteste-a-tel-aviv-caric"
+   "v": "e-2026-12-27-tel-aviv-proteste-pro-netanyahu-scontri-con-la-po"
   },
   {
    "d": "2026-12-27",
@@ -316495,54 +316510,6 @@
    "r": "Nazionale",
    "l": "Italia",
    "a": "da verificare",
-   "x": "Violente proteste in Israele: oltre 70 feriti, circa 100 arresti",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Violente proteste in Israele: oltre 70 feriti, circa 100 arresti    Tgcom24",
-   "s": [
-    54
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Violente proteste in Israele: oltre 70 feriti, circa 100 arresti",
-     "o": "Tgcom24",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeHMya3EwQzVKTjVXR2pUVWwzLWhkaFo0eVFNVXJSMHJzVHFwN1VxZzFzSWtmNHBYX085YzRENm9TcTFEX1RZR1JLRWlXdjRCR2pVTkxoOXhpSS1qem1KVlJNbFF5QTVhSjZDNUlLVUVYY19vRHNrSU5pY0d1TE9vdW1CbGFhYm5rdXk3V1RxVHZPT2FiUlN0Tmc5Y2VGS3k2NzlhRFdBQTcxb3pUVlBPOVRiQ2lPa0FsamhmXzctR3hUbVXSAWZBVV95cUxNXzVUSC1sLU5BeGI1TkNhejdtRkVOdWQycUpGRlNiTWhyNGZmY1VmSHFqaDhiREZnYVQ1WTRMZVRmRGRzSUZYRmY3ZWxMWHJKYjUwNWVfQzhvZXUxa2dJYm11SU9jUXc?oc=5",
-     "d": "2026-12-27"
-    }
-   ],
-   "terms": [
-    [
-     "arresti",
-     "temi"
-    ],
-    [
-     "israele",
-     "temi"
-    ],
-    [
-     "oltre feriti",
-     "temi"
-    ],
-    [
-     "proteste",
-     "temi"
-    ],
-    [
-     "violente",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-27-violente-proteste-in-israele-oltre-70-feriti-circ"
-  },
-  {
-   "d": "2026-12-27",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
    "x": "Israele, Eisenkot: \"Linea dura contro i manifestanti violenti\"",
    "m": [
     "da verificare"
@@ -316579,6 +316546,54 @@
     ]
    ],
    "v": "e-2026-12-27-israele-eisenkot-linea-dura-contro-i-manifestanti"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Israele, esplode la protesta antigovernativa: 100 arresti, oltre 70 feriti",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Israele, esplode la protesta antigovernativa: 100 arresti, oltre 70 feriti    Quotidiano Nazionale",
+   "s": [
+    11
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Israele, esplode la protesta antigovernativa: 100 arresti, oltre 70 feriti",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDdzR1pTYkQ0dWZGSHdOd256a19XNTlVaUNyal9PQkdfeGVWR1R1T1NSX2hpTW5RVkRoeVVQUTc5YUZuQkFwTXR3WWZLSXlCRUFZZC1uWWV2NU1aTndqMkRTU1RYeVRvc2JWLXZvMUlvNlZpVGo1dWNGRkh2MGl3UHBR?oc=5",
+     "d": "2026-12-27"
+    }
+   ],
+   "terms": [
+    [
+     "antigovernativa",
+     "temi"
+    ],
+    [
+     "arresti",
+     "temi"
+    ],
+    [
+     "esplode",
+     "temi"
+    ],
+    [
+     "israele",
+     "temi"
+    ],
+    [
+     "oltre feriti",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-27-israele-esplode-la-protesta-antigovernativa-100-a"
   },
   {
    "d": "2026-12-27",
@@ -316668,8 +316683,8 @@
    "d": "2026-12-27",
    "t": "Sciopero",
    "h": "Diritti e libertà",
-   "r": "Lazio",
-   "l": "Latina",
+   "r": "Piemonte",
+   "l": "Torino",
    "a": "da verificare",
    "x": "Golfo e Latina, scioperi a gennaio 2027: le date per treni, bus e voli",
    "m": [
@@ -316701,6 +316716,12 @@
      "t": "Sciopero treni gennaio 2027, stop nazionale il 19 e 20: orari e fasce garantite",
      "o": "BusinessMobility.travel",
      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUdzFWX1ZnUml3UFZpZVV0WUhOUFlqM2lGYXpnTEZCVVVncVJtdTZBU2didWxYRkxVdVRtV1RUSWFtWHdtd2lZaHNtdmNRZFJPVkhienNjY0tqMHAtQy1mdGJSNWdZVG1hNEdmMGM4eWZxZ21zSnFtN3p3?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "Scioperi gennaio 2027, treni e aerei a rischio: ecco le date da segnare e le fasce garantite",
+     "o": "Torino Cronaca",
+     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUG52bFQ2UkJGbzliTDhVazJEdVZnTzY2MnJJOVhPRHZoSGZzd3NYR2ZoaGJlZVpmUW9oSlFCUDczbldyWDNaTGVHbVZDNlZubFpKbC0tTlc2RmdHTnR3Wk9LRURsT1o3cXN2UTU5TVdrQWpQZEQwY3lMUHVnX0Q4d1NHenpTdDhJSG1pZEZvcXl0aUQ5bVh6QmZRZjFQdTdSb3IzVWJjbnB3VnBFRUFZWUtrNC1KMkxZeVQ3ZlAzaVdEUHJqUENGNVRqYnFXRnJNUVVSaThBQXFEYlUzMWc?oc=5",
      "d": "2026-12-29"
     },
     {
@@ -316749,12 +316770,6 @@
      "t": "Gennaio, nuovo anno nuovi scioperi. Ecco tutte le date nel mirino: treni, aerei e mezzi pubblici",
      "o": "Il Tempo",
      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWVFUUXRITVRCRkh5VjlyN25lUGhZX0JyV3N1cUdzMC1aRG53cEFwWktKQ1R0WmtyVDNKMEN1MGtGZ000d0pvX09hQXEybFNRMG9kVkJweDRGVHZnQUhaQWxKSzlabFlHVXBOdHU4VVE2bjFuNmgwZjZNZWxuS0V6MlM3U3pZWFNaRGJZNXdnNGVuYVJ3MGZhVFB0Mkk1QTFjYjg4N0ZzRjdEUWRGNmJfT0w4Y0hQQ0pBSFFPQnljU1FqakVqa1N4eDRjaw?oc=5",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "Scioperi gennaio 2027, treni e aerei a rischio: ecco le date da segnare e le fasce garantite",
-     "o": "Torino Cronaca",
-     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUG52bFQ2UkJGbzliTDhVazJEdVZnTzY2MnJJOVhPRHZoSGZzd3NYR2ZoaGJlZVpmUW9oSlFCUDczbldyWDNaTGVHbVZDNlZubFpKbC0tTlc2RmdHTnR3Wk9LRURsT1o3cXN2UTU5TVdrQWpQZEQwY3lMUHVnX0Q4d1NHenpTdDhJSG1pZEZvcXl0aUQ5bVh6QmZRZjFQdTdSb3IzVWJjbnB3VnBFRUFZWUtrNC1KMkxZeVQ3ZlAzaVdEUHJqUENGNVRqYnFXRnJNUVVSaThBQXFEYlUzMWc?oc=5",
      "d": "2026-12-29"
     }
    ],
@@ -317206,11 +317221,12 @@
     37,
     38,
     41,
+    44,
     47,
     53,
     58,
-    61,
     65,
+    71,
     944
    ],
    "auto": true,
@@ -317270,12 +317286,6 @@
      "d": "2026-12-29"
     },
     {
-     "t": "Manifestanti anti-USA in corteo a Roma - Il Tempo",
-     "o": "Il Tempo",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUlyT0RCelNWbzhqVDlyWlY2cGM3NmxnRC14UEhJVC1ibmd6dzl5VFJIYkpXdkd1M0NGQXhsdkFZWmM2MzlTTGtzNDhWYWxhNnNLWUdOLW40NXZPcHdxSWNJWnpOX2ZMeUlULWRxbW5wM3U3dUNmRmZscTM4WlBYR0FocHpfQTNDc1dfbnNOeGM3LUpuaDU0eVlNd2RyUQ?oc=5",
-     "d": "2026-12-29"
-    },
-    {
      "t": "Manifestanti anti-USA in corteo a Roma: Giù le mani da Cuba",
      "o": "Il Sole 24 Ore",
      "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaWd3LV8yZUZTcjd5SzhIM1pycldMSkQyZllXZ09URlBERzRxaGd5S1hlUkZZS1l6azZOS2VYZEplRGQ0aWFVS2FCa21VRFVqMmJMRDcwaURKX1lFNVk1MTdyc191RTVEY3ZSenUyVDJpVnExV3BBNEdSSGxKOUNiRU45ZVZ4aHo3TDV5ci0ybzNrVlp6anFtWUdvX19XcUVZUjVzSA?oc=5",
@@ -317324,9 +317334,27 @@
      "d": "2026-12-30"
     },
     {
+     "t": "Il corteo per Lethicia, uccisa a Bologna: 300 persone in piazza Maggiore: “Un’altra sorella è stata ammazzata, siamo stanche”",
+     "o": "Il Resto del Carlino",
+     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUl9tOUJHQlVFYjhpdW90amFyM21TNllxZ2lHVDBZbkJQd3hsdFZ4OUdJYjAzMTJXN3VvTnEzZm5ET2l0VFI2SDd5UFJhcy1DYklld0Q0b2w1bnJDUWpWRzg5UWRyZUh1RHVUNjctTnJDZ0tzdXl3dFppZ25UNkkxbkZQOA?oc=5",
+     "d": "2026-12-30"
+    },
+    {
      "t": "Presidio contro l’attacco americano. Duello in piazza con le donne cubane",
      "o": "Il Resto del Carlino",
      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc2dacjlrckFZN295dlpnRjFTRHhGWDNlak95Qkp0RUxXZExuU2ZzNXFZYmZnTW9jbnoyUTNES0ZYRE11bm41OGk3OXZiY1pVcUgtY2hlekV6M21pRmp6c1VyVFYxYXRkSHZJRkUyMEszVXREZGYyeGVxN1NXdHpfSTA1T1ZwY3VyM3NJaWJlaElEajd1Tzc4NHNhRk93a1V3WUE?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "A Bologna 300 persone al presidio di Non Una di Meno per Lethicia",
+     "o": "Il Mattino",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMU1KNmpDZ1NuVmtqaFBLV05BZVk1UWQzUkZ4V0E3aVJzcGFqVTFkMlB0d1ZKd3JHbTdHOGp1MWF0NUM0NDloUktWbnFhWnpEeU44ZmgwYzJQRDVhOTJveXNmY2ZUYUluMUpVQmxoY0djdnZMQV93OXhxSlp0aEtQMFhodUotUXFZalhHdU55RXRJcHNpd0hKc3E3aHZZbTJHU2ZtZ0R6MzlERm1xR2JxUVB3NVMwRzVIRkZpb9IBswFBVV95cUxPOWMwa1V2REo3XzR4elVfdlV3Nk5SWktXUjh4UElseHRjbGZ6Q2VrWC1OaWp5eWxJTWZaMFhOZmJPM3dJSjUybV92UDYxWjFqYjhxdS1uZ091YlZsWHJLRV9iSUxHY1o4MlNtYmpjZmYxTXg0REhzUUFHbzh4d28yS0JndXdUZXI0Q2ZraW92bGhTZFd2NTdtMUdVTElueFpTYXRTX1Z1QWNjbUVpLU0xTFlKYw?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Omicidio Lethicia, centinaia al presidio di \"Non una di meno\"",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOX3AxZUVpY1Zwck8yMXYydUw2SThkLV9udTBOR0FBVU9iaDZyelpQMmRuZmV4WWI1NlJLTlZhSUlTMTlwVmlXaVFPN0VtdDVSV2dYMHViRk45UW1IaVY4eHdzemdZQTNGN215bmVWUUw4eDVzVm5idUlJLWlTc0pfb3EtLWtESzdNXzFYR2tMczl6VGJ0Zzh6VzFSZHBDSFVBdHExYTZDSUJ2d25meUtMZVRKTUxqcllnaHlfRVh1Z1JkVzNUUkVCSV9PVnhxRUZGazAyNC16a0pDeWF0eWfSAeMBQVVfeXFMTTVoX2pDcEpOMWJRUjN0eUFhWHBVaGFIZXQzNVgzUnNnYlFRQmFuMUtxLWZvT0UxZ3pWOHQxV2gwNU5pZE41NHNhUzU5NWlSbTNtcktKQUFjQS1NT2hKdTJWaVRZRDljOEdONmphXzlvbEEybDBYVHpRS2xyMTJpSzNIajhWMUV5bURBQ3psS0pXM0J5X1ZXeC1tOUdjZEg1bnNTNHNWcl95a3Vvb3RqbEFIOW9BZF9yMm8zWGJDSDE0YmRhSktKX3BNRW53SGIzSFJ3WGJVZ1RmeGN2VEVIUTJHcXc?oc=5",
      "d": "2026-12-30"
     },
     {
@@ -317363,6 +317391,12 @@
      "t": "Vicenza, scontri durante corteo pro Cuba: fuochi d'artificio contro base USA, polizia aziona idrante",
      "o": "Quotidiano.net",
      "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTDhuTG1BLW9tRlQzMERLQzF2bktaSHVTbThyR1FXN0V5YnBrYkZjdEQzYTdrYW9JWGN4bkJTaGZDUHVNNGRGRzNHNWpUOThoamY4NkJ4RlNyUlV2bzFUV3Q2dU9QWVhUclluX2NYa1NlUUE0ckcxUi02dG1fckNkODBqaXpjV0doWFhGTnctbGlHT3FJeVR1THo3RkFLTV9JWkUwR01IbURiV0gwV2ZpWmVqNm9Bd2Y1SlZMcWNwTVZ5TmdiRkdZZVBVS3llS1ptcjFkOQ?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Bologna: dalle 18 presidio di Non Una di Meno “per Lethicia, Graziella, Fatima, Fatiha, per tuttx”",
+     "o": "Radio Onda d'Urto",
+     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQlFxcHdraFA2LUllbzE1cnMyM3ROODFTS0RqSjcwdGlSeWJnNUhXXzA3Sm8wOVlma3gwZmdtVEU0NUk5RG5WbFlfSXh5Y0VaV05ReENqZ0FQYm03LVJSZGRzbU1ON2ZwbE16dFF1cEpiT3BmXzllMDlLNDJSdXNxa2otNWtXNk9oMmV6QmtHVVRkd0hqQ3piSmFjVzU5NGUyRXY0aDFaN1ZOZFNyOVpaejYwS3pXTUF4QlZLdmIyV18ydldMYWR5c3Z2bk9aQQ?oc=5",
      "d": "2026-12-30"
     },
     {
@@ -317729,6 +317763,66 @@
   },
   {
    "d": "2026-12-28",
+   "t": "Corteo",
+   "h": "Diritti e libertà",
+   "r": "Lombardia",
+   "l": "Milano",
+   "a": "da verificare",
+   "x": "Oltre 150 ProPal sfilano per “Hannoun libero”. Prima uscita pubblica di Siher in testa al corteo",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Oltre 150 ProPal sfilano per “Hannoun libero”. Prima uscita pubblica di Siher in testa al corteo    Il Giorno",
+   "s": [
+    31
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Oltre 150 ProPal sfilano per “Hannoun libero”. Prima uscita pubblica di Siher in testa al corteo",
+     "o": "Il Giorno",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUGFTLXFiNUwzVlQ3YTZWczFwREhtNUEtSzJISWkzSnpnd1M5ZG00cmljRlllYlpjd0pZOUlFWnRqWnhzQXdDZTN6dFBsM2dySVlXajNUOURkNDRjb3RYVXk0SlJicnJDU2FJSWU1WGFkZnpRazFFZWNrZkt2M0FteXhR?oc=5",
+     "d": "2026-12-28"
+    }
+   ],
+   "terms": [
+    [
+     "libero",
+     "temi"
+    ],
+    [
+     "oltre",
+     "temi"
+    ],
+    [
+     "propal",
+     "temi"
+    ],
+    [
+     "pubblica",
+     "temi"
+    ],
+    [
+     "sfilano",
+     "temi"
+    ],
+    [
+     "siher",
+     "temi"
+    ],
+    [
+     "testa",
+     "temi"
+    ],
+    [
+     "uscita",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-28-oltre-150-propal-sfilano-per-hannoun-libero-prima"
+  },
+  {
+   "d": "2026-12-28",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Lazio",
@@ -317881,6 +317975,162 @@
   {
    "d": "2026-12-28",
    "t": "Manifestazione",
+   "h": "Pace e riarmo",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Manifestazione Per La Pace",
+   "m": [
+    "pace"
+   ],
+   "o": "Manifestazione Per La Pace    Quotidiano Nazionale",
+   "s": [
+    11
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Manifestazione Per La Pace",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiNkRFMnkwYTlzeHRBTU5idkJzWkxCTWdLX3JGYUNKUkxnZ2VVb1JlS3MyZGVjSEg1T3hueHBxamcxMlJoemtQalczcjFDOE1iZ0FXSkZ0TGVsSW9PYjFtMFg1SXplT0Mt?oc=5",
+     "d": "2026-12-28"
+    }
+   ],
+   "terms": [
+    [
+     "pace",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-28-manifestazione-per-la-pace"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Le manifestazioni per Cuba oggi in Italia: la mappa città per città",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Le manifestazioni per Cuba oggi in Italia: la mappa città per città    Quotidiano Nazionale",
+   "s": [
+    11
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Le manifestazioni per Cuba oggi in Italia: la mappa città per città",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc1g5VkZpNFZDNzhUZzNvbENNeE9ZcUQ4bEV3WW9BR0c4eGk2QnBraW01Znp4Y1ktXzFZUHViWnhsNWlTcnBXX2N4UnBXYWRudXM2cEJNRTgtTzZFYmFMNkppVzNEQXE1Tm9JWUpYSUVUeFk2SkZ6TmQ0elFIUmZocDlLYkJnX01WS1FaQUh0TlRORlBIUWV0OU9ZcmNRVVRYWXNSN2JjWEhNUQ?oc=5",
+     "d": "2026-12-28"
+    }
+   ],
+   "terms": [
+    [
+     "cuba",
+     "temi"
+    ],
+    [
+     "mappa",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-28-le-manifestazioni-per-cuba-oggi-in-italia-la-mapp"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Manifestazione in Israele: la presenza di minori e il ruolo di Netanyahu. Collegamento con Sharon Nizza",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Manifestazione in Israele: la presenza di minori e il ruolo di Netanyahu. Collegamento con Sharon Nizza    Radio Radicale",
+   "s": [
+    68
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Manifestazione in Israele: la presenza di minori e il ruolo di Netanyahu. Collegamento con Sharon Nizza",
+     "o": "Radio Radicale",
+     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTG9qVDBGaFNTMmVWRHdJc2dReWt2SVZZdHQtZlc5clVVZ3labUI4dFo4NUZfV0dDRVJpZ3l6RDNwTklfU1Y1WnhaTERUZVhOQmR6c1dpMF9SNXVCVks3c0JEZFl3RDdjczltcElydnNJc2p0cnlmOVkyeTF1djZoWEZUampaOHNCb2RlMGdLU2VCX1hreUxDU0ZZeUl5azAyckVERE1XTzJENW00SWZZbzhsV0RRZjUtNjJlZWFGYnJodFFrVkpmZWJvOVpIVlNKVXpPcXJCOThFZzhKQ0VaWldYRW0?oc=5",
+     "d": "2026-12-28"
+    }
+   ],
+   "terms": [
+    [
+     "collegamento sharon",
+     "temi"
+    ],
+    [
+     "israele",
+     "temi"
+    ],
+    [
+     "minori",
+     "temi"
+    ],
+    [
+     "netanyahu",
+     "temi"
+    ],
+    [
+     "presenza",
+     "temi"
+    ],
+    [
+     "ruolo",
+     "temi"
+    ],
+    [
+     "sharon nizza",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-28-manifestazione-in-israele-la-presenza-di-minori-e"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Sciopero",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Tram verso lo sciopero",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Tram verso lo sciopero    www.toscanamedianews.it",
+   "s": [
+    1153
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Tram verso lo sciopero",
+     "o": "www.toscanamedianews.it",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VNlJzUzNQQWpfZGh2QzlfbTNHS1Y5enJ0SXlXLWZBVXVHOHMzS2ZnZHhWQWNHY0xiRzF2aVQ1cFNIclRpODVZNnZpUWpnUU9PTVRCVFRKUHVQMkhqUHh3Nl9ZUDJteDA1MnE0MDlZWC1TQ1dM0gF6QVVfeXFMTkVteEwwdXoxZjMxM0pNckpqQWUxR0ZRbFRjd192ZFJfY3htcWFDa2w1VlFXdTlGVHF0emlkYy0tVVNaaEM4OW1ka0pja053dTNLMnFRVzRrTFFDb2NIZWVVenVmZklJSzlMYlVOd1NzZjRHa0xNYnpwQWc?oc=5",
+     "d": "2026-12-28"
+    }
+   ],
+   "terms": [
+    [
+     "tram",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-28-tram-verso-lo-sciopero"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Nazionale",
    "l": "Italia",
@@ -317985,106 +318235,6 @@
     ]
    ],
    "v": "e-2026-12-28-sciopero-generale-a-roma-studenti-contro-guerra-r"
-  },
-  {
-   "d": "2026-12-28",
-   "t": "Manifestazione",
-   "h": "Pace e riarmo",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Manifestazione Per La Pace",
-   "m": [
-    "pace"
-   ],
-   "o": "Manifestazione Per La Pace    Quotidiano Nazionale",
-   "s": [
-    11
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Manifestazione Per La Pace",
-     "o": "Quotidiano.net",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiNkRFMnkwYTlzeHRBTU5idkJzWkxCTWdLX3JGYUNKUkxnZ2VVb1JlS3MyZGVjSEg1T3hueHBxamcxMlJoemtQalczcjFDOE1iZ0FXSkZ0TGVsSW9PYjFtMFg1SXplT0Mt?oc=5",
-     "d": "2026-12-28"
-    }
-   ],
-   "terms": [
-    [
-     "pace",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-28-manifestazione-per-la-pace"
-  },
-  {
-   "d": "2026-12-28",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Le manifestazioni per Cuba oggi in Italia: la mappa città per città",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Le manifestazioni per Cuba oggi in Italia: la mappa città per città    Quotidiano Nazionale",
-   "s": [
-    11
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Le manifestazioni per Cuba oggi in Italia: la mappa città per città",
-     "o": "Quotidiano.net",
-     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc1g5VkZpNFZDNzhUZzNvbENNeE9ZcUQ4bEV3WW9BR0c4eGk2QnBraW01Znp4Y1ktXzFZUHViWnhsNWlTcnBXX2N4UnBXYWRudXM2cEJNRTgtTzZFYmFMNkppVzNEQXE1Tm9JWUpYSUVUeFk2SkZ6TmQ0elFIUmZocDlLYkJnX01WS1FaQUh0TlRORlBIUWV0OU9ZcmNRVVRYWXNSN2JjWEhNUQ?oc=5",
-     "d": "2026-12-28"
-    }
-   ],
-   "terms": [
-    [
-     "cuba",
-     "temi"
-    ],
-    [
-     "mappa",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-28-le-manifestazioni-per-cuba-oggi-in-italia-la-mapp"
-  },
-  {
-   "d": "2026-12-28",
-   "t": "Sciopero",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Tram verso lo sciopero",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Tram verso lo sciopero    www.toscanamedianews.it",
-   "s": [
-    1153
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Tram verso lo sciopero",
-     "o": "www.toscanamedianews.it",
-     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VNlJzUzNQQWpfZGh2QzlfbTNHS1Y5enJ0SXlXLWZBVXVHOHMzS2ZnZHhWQWNHY0xiRzF2aVQ1cFNIclRpODVZNnZpUWpnUU9PTVRCVFRKUHVQMkhqUHh3Nl9ZUDJteDA1MnE0MDlZWC1TQ1dM0gF6QVVfeXFMTkVteEwwdXoxZjMxM0pNckpqQWUxR0ZRbFRjd192ZFJfY3htcWFDa2w1VlFXdTlGVHF0emlkYy0tVVNaaEM4OW1ka0pja053dTNLMnFRVzRrTFFDb2NIZWVVenVmZklJSzlMYlVOd1NzZjRHa0xNYnpwQWc?oc=5",
-     "d": "2026-12-28"
-    }
-   ],
-   "terms": [
-    [
-     "tram",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-28-tram-verso-lo-sciopero"
   },
   {
    "d": "2026-12-28",
@@ -318597,8 +318747,7 @@
    ],
    "o": "Manifestazione davanti alla base Usa a Vicenza, idranti contro gli attivisti    Il Gazzettino",
    "s": [
-    34,
-    54
+    34
    ],
    "auto": true,
    "news": [
@@ -318606,12 +318755,6 @@
      "t": "Manifestazione davanti alla base Usa a Vicenza, idranti contro gli attivisti",
      "o": "Il Gazzettino",
      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUGVISFFpd2xveWVUcGtnTkRuaHZoR3BHTVNLakpqRjdrbWJRV2lPQW1lTE5qLUpKRzJuZjFFckh1RFdkY2NsdEVwanRSRVk1ODgxNWdKeHRoeV9sd2RHbFZhQmVCSkV2a2VuYzZ1TWVRM1VXLTgxUzlTZWxrMGxZOVBJa3pSbjFNd2NvbGFBY2pPcVliN2RqWVlaMUtSdm1MR3lhQjlQOGhIQdIBmgFBVV95cUxOcmhTODBvOFZfcW80R1h4Tjh3ZjBVUFhOMW91b1VEQmViTVVDTTdxenUtaUxPaVVTZ2o5OXQ1ejlncE1HRTBYVGdKVVRKOTFhR0lXTE0yX1pqSE9SSktIajhVaXhtbFVwY1JSVVJsS3BPSVp6UXViODZUU2RMaEZtQldOYlJBV2JWZXI0cmo1eWxldjhUZWlHbU5R?oc=5",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "Vicenza, tensione al corteo pro-Cuba: fuochi d'artificio sparati sulla base Usa di Ederle",
-     "o": "Tgcom24",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWE5DQ1NYYmU0dktuamZuZUgySEcxcmc5SEdWZjZwY2g2clV6NEFhbW9XZzNTM2FmODl4YkxxelVQLURqcXA1Z05WVDRGQzFnN0M2UjlTOXBQSTIwLUVvZktzUGlTZlJzWUZRaWQ4cWhSWmM5MV9NaDQ3ZkZiYjBVaDRmSE9fWkwyZlI1b2pJWjltYXhOV1h2dEtQNW5YUmh3ejVIeWJvWmxnaUhC0gFmQVVfeXFMTzBWZHlyMFRqc2dhWktXY01NQ1VSQzc5T3N6bzg1NVAwQkN3Z1NTb0x4VEl6SWVMYmxBWFNDYjgwcU1paXNHejBjSDhERFo4SGdqOXlkLXA1SHNIYzg5cllPY2NoU253?oc=5",
      "d": "2026-12-29"
     }
    ],
@@ -319054,21 +319197,22 @@
    "r": "Veneto",
    "l": "Verona",
    "a": "lavoratori",
-   "x": "Sciopero treni gennaio 2027, orari e treni garantiti il 19 e 20",
+   "x": "Gennaio 2027: c'è già il calendario degli scioperi",
    "m": [
     "lavorator"
    ],
-   "o": "Sciopero treni gennaio 2027, orari e treni garantiti il 19 e 20    AlphabetCity",
+   "o": "Gennaio 2027: c'è già il calendario degli scioperi    il Fatto Vesuviano",
    "s": [
     1083,
+    1076,
     130,
     34,
     44,
     38,
     53,
     341,
-    279,
-    1159
+    896,
+    279
    ],
    "auto": true,
    "news": [
@@ -319121,8 +319265,14 @@
      "d": "2026-12-30"
     },
     {
+     "t": "Gennaio 2027: c'è già il calendario degli scioperi",
+     "o": "il Fatto Vesuviano",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc2lBWTVWVkdCR0xNcGNoWmlYMVdiUWkzVnVZYzdLREdOa1gxLWhVYTZMQTdYSC0wTUVKUDhuQmxaQlRXQTEyYTdNalpPYmVoQnR6NEVyQ2o4MlV4RVVQSVpkRjQyNDZtUEtUN2RzcE4tNjJYVkFFRFpZSUV0azdRTEVyemlMcFhiYUs5QUY4U1Vndw?oc=5",
+     "d": "2026-12-30"
+    },
+    {
      "t": "Gennaio mese nero per i trasporti: tutti gli scioperi in programma a inizio 2027",
-     "o": "www.business.it",
+     "o": "Business.it",
      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZXQ3SkljQmIwcVdxY1ZsMWEtdExaQmlCZnNHU3FaaTdjZWFDSl95MGsxT0dMaFFEVHRsN1B0bWhQVVdDcklPMzJnWldSQ3VYd2pvTkFHSl80ZHhMQWFsQTVydEcyQTFSblRHb195WnJXUVpVbGZiSDc2NVlsUzc5Zm1OT2EzME03N0hQbEplcGw3YkJBWnFhaDlCVGd4LUZBZzhZa054OA?oc=5",
      "d": "2026-12-30"
     },
@@ -319135,23 +319285,19 @@
    ],
    "terms": [
     [
+     "2027 calendario",
+     "temi"
+    ],
+    [
      "gennaio 2027",
      "temi"
     ],
     [
      "lavorator",
      "temi"
-    ],
-    [
-     "orari treni",
-     "temi"
-    ],
-    [
-     "treni garantiti",
-     "temi"
     ]
    ],
-   "v": "e-2026-12-29-sciopero-treni-gennaio-2027-orari-e-treni-garanti"
+   "v": "e-2026-12-29-gennaio-2027-c-gi-il-calendario-degli-scioperi"
   },
   {
    "d": "2026-12-29",
@@ -319383,15 +319529,13 @@
    "r": "Campania",
    "l": "Napoli",
    "a": "da verificare",
-   "x": "Allevatori bufalini in corteo a Napoli, \"funerale del settore\"",
+   "x": "Napoli, corteo allevatori bufalini: funerale del settore (Video NeaPhoto Renato Esposito)",
    "m": [
     "da verificare"
    ],
-   "o": "Allevatori bufalini in corteo a Napoli, \"funerale del settore\"    Tgcom24",
+   "o": "Napoli, corteo allevatori bufalini: funerale del settore (Video NeaPhoto Renato Esposito)    Il Mattino",
    "s": [
-    44,
-    54,
-    467
+    44
    ],
    "auto": true,
    "news": [
@@ -319406,29 +319550,15 @@
      "o": "Il Mattino",
      "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQ18zc3ZQbHNqUDkwODNtQzVzOVE0dFRYMUFDN2JOUllwWDFIWFBKLWpnUmVySXFqOG54WWJPaWJEclVjY0w0bHRDQVozVXVDbFRtUUE2aWlkRWQ0YTltWG5vRDNoWVE3cUNfOXAzYlhpbVMyeUtvOF9kRnVVY0VwWGFDcUtBcU0tN3VFbFNBRzVFeDdrYTlnQWlrTzZjOXFYQTRyTHNmTnRFMndZdjI1eWVDSGc3NmxaaVdWYURKUnlxbmgzWFhYZDdoVDdXcEZNVWhuNGxZMFYxSWvSAdYBQVVfeXFMTlhaWnROZ083aTBxQ3R0QmpMRlVJTnVocm5HWkJFLUJGeWVUSHdEYmlPZ3ZGNXlFb3hVNGVwSTRtNVl1SEJjalZQbk96cjZ4Wk5JSzlUNEpxY283eS1LeDA2SFJ2Ym9tMEFza1RqQ1hpSE82V0NaRGRaaHUzTUtHX3lfUy0yS0ZIZVBieU9RYm9rd3VCdWNRVVRiT3JISEc5QXlNQ2xjSm1LU0xjUEdmRldRY0ZvRlRJY2x0bm5yS2RqQWFDZzZOOF9QWmhIOGlTTjhBdHVVdw?oc=5",
      "d": "2026-12-29"
-    },
-    {
-     "t": "Allevatori bufalini in corteo a Napoli, \"funerale del settore\"",
-     "o": "Tgcom24",
-     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVV82MWdSVmd2M2NiczBMallDVndoTFVLWkJBYnk4V2tqemVyQ1U2VV9oUUVCT1MwWjFrSGJKX2tGUHI0VDM5WDdfWXUyWDYxX0twTXhkcnVsRHFTUHlCNVgxLWo1SGxPMW5zV210eGtDR0ZhWWdOVVdiY1FGWVlJQ1hiWE00enpVSEN0UUF0U1B3T251ZlVyZGNGTWxRbmd3VUxkTm9naDZXZjZILTBJbXROUzlUWFFPczFkN05GeVTSAWZBVV95cUxQNW9YSW5RNmZoTzFCNkJ1SE1kZV9jcWNWSldHczkzMFpsR0g3dmtjQ1dFWEFEV3BfVGwwTHg1cGw5bEoySUVqSWY0eFVZTmktT3lidW1XekI5YXVjUnl5SlhzZy1YVWc?oc=5",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "Napoli, corteo funebre per il latte di bufala: \"Il settore sta morendo\"",
-     "o": "Tgcom24",
-     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQjMyRjJicndlMnlXMS1MSXZPNjJwNDZIQks5d0JEVGpGV1J6MnhmSjlXVkdSdUJQMVg0eW5uc3Y3cVg5Wng5aU9NdUVzZ2hIVEE4dUd4NjZHcjI2ZFJkRlFYQUlhT09uSnpPMnMweWozUmYtYWJ6S2drZ1ctdTBkSjNpUjFYVG45d3ZNTGdQclNITmRzdlJYMXJvSW16MmxCN1M4UlpqdVExVFZHOUVwXzRUdGxMZE5Cc0tsaUU1TTFTSTZGVjV0ZFF1VdIBZkFVX3lxTE1JVmZqcVc5TzVrcVNGdFBhOTBETWVVaUFNbTFlSkdEZEU2Yl9IVzRseWQ2RWZKcXdiZi1OdmR4X0R0SURoUW01aTNLS0FvSjlIeTVzTGE2U0hvZG5qTVdFdmxmUzFCdw?oc=5",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Il 29 dicembre l’evento corteo funebre a Napoli. La mozzarella non nasce nei supermercati. - Napoli Village",
-     "o": "Napoli Village",
-     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVkFTUGJKS1BVdEF5VnNUOXVPN1Z1aHdULWw4bE4xenZQUWkzY2JmVU5uUDJGRFZfT0NjM3BjMFBHSGJUdHZHU2N3Z3F0eFppWmM5U19heHNyZF85b3JDRl9pV28xNXFocDBndC1mOGxzWmoya0VJMzFCMzBDLXpuXzc5anpxUGFlUFNDV08zQ01KcGhPWEV1N3VLOFVXMFEtZEhDNWROOHZuZDB5R0VvVmxNdW1TOW4zb0hsUzNKcDI2SmZY0gHKAUFVX3lxTFBrclFrbW9TNzF5WlJBcVQ4VDhUYmljcFhuQjhPdWxWOGtheDhVOUYzTXJNYVh2akNZbGJqbWJVSTRqb1VsX3ZCdlNndDBxTVJ0Y1FGMTVQZ09BaGJ4bUZiMGhlU2w4OVhOcUpOTFNobUc2a1J4UjVZUHFtSUpUZ1FENl91ME1XNm1qU1A3ODF2cEFLNmgyWlhsbFlsT3VrVFduLTB5dzdOZVZxUVpPRVV3aEJrSWFsNzlrU1dHbHBMSVVUcDB6NTFzQlE?oc=5",
-     "d": "2026-12-23"
     }
    ],
    "terms": [
     [
      "allevatori",
+     "temi"
+    ],
+    [
+     "esposito",
      "temi"
     ],
     [
@@ -319438,9 +319568,13 @@
     [
      "settore",
      "temi"
+    ],
+    [
+     "video",
+     "temi"
     ]
    ],
-   "v": "e-2026-12-29-allevatori-bufalini-in-corteo-a-napoli-funerale-d"
+   "v": "e-2026-12-29-napoli-corteo-allevatori-bufalini-funerale-del-se"
   },
   {
    "d": "2026-12-29",
@@ -319678,102 +319812,6 @@
    "t": "Occupazione",
    "h": "Diritti e libertà",
    "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Alcaraz, infortunio al ginocchio al Six Kings Slam? \"Sono preoccupato\"",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Alcaraz, infortunio al ginocchio al Six Kings Slam? \"Sono preoccupato\"    Adnkronos",
-   "s": [
-    51
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Alcaraz, infortunio al ginocchio al Six Kings Slam? \"Sono preoccupato\"",
-     "o": "Adnkronos",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxObFJhdGxKamdvRThKUzlKazhNN3QxR3RIUHg1VmJ0YTJFS2tQWVkzR3YwSUVubHpKV2pEdjdmdnZMNXpiS1A2eENfcVlweko4TmJCaWk1Y0Q2ZjNMZng3RnNudXVacnBMRzJISkhlYTB0d0VRa2ZHRl9Pa09Yekd2SEhCQjNMdDhSQmp6elFyalZYWFNHRjVjbGlMNnlXQQ?oc=5",
-     "d": "2026-12-29"
-    }
-   ],
-   "terms": [
-    [
-     "ginocchio",
-     "temi"
-    ],
-    [
-     "infortunio",
-     "temi"
-    ],
-    [
-     "kings",
-     "temi"
-    ],
-    [
-     "preoccupato",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-29-alcaraz-infortunio-al-ginocchio-al-six-kings-slam"
-  },
-  {
-   "d": "2026-12-29",
-   "t": "Occupazione",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Cuba, dopo il raid Usa il racconto di due reporter all'Avana: \"Per ora tutto tranquillo, ma c'è preoccupazione\"",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Cuba, dopo il raid Usa il racconto di due reporter all'Avana: \"Per ora tutto tranquillo, ma c'è preoccupazione\"    Agenzia Dire",
-   "s": [
-    52
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Cuba, dopo il raid Usa il racconto di due reporter all'Avana: \"Per ora tutto tranquillo, ma c'è preoccupazione\"",
-     "o": "Dire",
-     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUV8ybVA4VGY3OFVxaW15ZU5welpNSzdHR0JFMk9naHdCWndoOTRUOTNmQW5RZmxfUkxxLU91UW9mSzU1d044ZS1lMnp4UHRDZVE2aDJWbHllU1NKTzdxdDFtdTNsLXhkNUFUQ1I5SDdadDVuN2lWMG81amkyazRLQjVuQVRaSGFtSVVQTmRzVVdiaTlvNEpkZ1kteW1WWnZNSEJhTFl4dW0tOXRqanN4NlB3TzBubXJLR2ZWZHIwZThpcFRJYzlpSlFMSWJuQXU5d3JHV0V2WEhLRW1k?oc=5",
-     "d": "2026-12-29"
-    }
-   ],
-   "terms": [
-    [
-     "all'avana",
-     "temi"
-    ],
-    [
-     "cuba",
-     "temi"
-    ],
-    [
-     "preoccupazione",
-     "temi"
-    ],
-    [
-     "racconto",
-     "temi"
-    ],
-    [
-     "raid",
-     "temi"
-    ],
-    [
-     "reporter",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-29-cuba-dopo-il-raid-usa-il-racconto-di-due-reporter"
-  },
-  {
-   "d": "2026-12-29",
-   "t": "Occupazione",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
    "l": "Basiliano",
    "a": "da verificare",
    "x": "Preoccupazione per i lavori della Sirti, presidio e sciopero a Basiliano",
@@ -319808,50 +319846,6 @@
     ]
    ],
    "v": "e-2026-12-29-preoccupazione-per-i-lavori-della-sirti-presidio-"
-  },
-  {
-   "d": "2026-12-29",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Video. Santiago, scontri tra manifestanti e polizia contro Anglo American, accusata di inquinare il Mapocho",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Video. Santiago, scontri tra manifestanti e polizia contro Anglo American, accusata di inquinare il Mapocho    Euronews",
-   "s": [
-    12
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Video. Santiago, scontri tra manifestanti e polizia contro Anglo American, accusata di inquinare il Mapocho",
-     "o": "Euronews",
-     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRkp1WlRmQmJqZ1ozbzYtazNBMmc3TFZrdVd0Z0dveU1kaG9jS1NjcEVoTjV2UFktVjZQZnFKdjBOVU9CcW5GTXpiTmZWRjFPNFBqTmp5QXlTS1dyMkc4TkYwQy16YVhPRDFPTUpHSVh1QVJMMjdBZ2JLWkJXRjU3VHZUQWFVSVVFZnhLa09CQS0yN0NHT2tBVVNvQWloUnZFaXZHaG45ZC0zaTVjcmQzWWVDVEVhcWlLOFR1X1RvTEx5TVRDd3c4M1BqZw?oc=5",
-     "d": "2026-12-29"
-    }
-   ],
-   "terms": [
-    [
-     "manifestanti polizia",
-     "temi"
-    ],
-    [
-     "santiago",
-     "temi"
-    ],
-    [
-     "scontri manifestanti",
-     "temi"
-    ],
-    [
-     "video",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-29-video-santiago-scontri-tra-manifestanti-e-polizia"
   },
   {
    "d": "2026-12-29",
@@ -320133,21 +320127,27 @@
    "d": "2026-12-29",
    "t": "Corteo",
    "h": "Scuola e università",
-   "r": "Toscana",
-   "l": "Firenze",
+   "r": "Campania",
+   "l": "Avellino",
    "a": "studenti",
-   "x": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara",
+   "x": "Centinaia di studenti in corteo lungo le strade di Avellino: «Non siamo in vacanza, chiediamo più diritti",
    "m": [
-    "student",
-    "scuola"
+    "student"
    ],
-   "o": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara    055 Firenze",
+   "o": "Centinaia di studenti in corteo lungo le strade di Avellino: «Non siamo in vacanza, chiediamo più diritti    Orticalab",
    "s": [
+    190,
     303,
     455
    ],
    "auto": true,
    "news": [
+    {
+     "t": "Centinaia di studenti in corteo lungo le strade di Avellino: «Non siamo in vacanza, chiediamo più diritti",
+     "o": "Orticalab",
+     "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZTBJc21KNVFjN1JKUTNIOVVpdlBRTWVfSUtGNVZxR3FJX2UtRVhEdldRU1JRNUtIZVlnTG1IWUtKZ0NlUTZRelFuZ1J5UURoQ19KNnNrUDZoY3pTd3lTQUo3NXdfVHVWZVo5MzJqM1JUVkZmenpyaEZVUkRVYW9OV1RYaGVwT1RlcWxoV05oUDhRbk5XblRIV1hsYzg4WkpVUDMzc2RLOTZGd2pKVTN4RzdDNnFoMEw3S2RfRktnWU16SnN4TmZfZUdGdTJObTNnYklmOGJSZ01vdkhDVWxiQTJ4VVNIRkZ0dkRnaG1TUDJkQ0xlZG9LblFjZU9BRXlzemRVcFA1bnZFdzhJSkdLQXFiWEpqcWJ1VXg0V2p3?oc=5",
+     "d": "2026-12-29"
+    },
     {
      "t": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara",
      "o": "055 Firenze",
@@ -320155,35 +320155,31 @@
      "d": "2026-12-29"
     },
     {
-     "t": "Centinaia di studenti in corteo lungo le strade di Avellino: «Non siamo in vacanza, chiediamo più diritti",
-     "o": "Orticalab",
-     "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZTBJc21KNVFjN1JKUTNIOVVpdlBRTWVfSUtGNVZxR3FJX2UtRVhEdldRU1JRNUtIZVlnTG1IWUtKZ0NlUTZRelFuZ1J5UURoQ19KNnNrUDZoY3pTd3lTQUo3NXdfVHVWZVo5MzJqM1JUVkZmenpyaEZVUkRVYW9OV1RYaGVwT1RlcWxoV05oUDhRbk5XblRIV1hsYzg4WkpVUDMzc2RLOTZGd2pKVTN4RzdDNnFoMEw3S2RfRktnWU16SnN4TmZfZUdGdTJObTNnYklmOGJSZ01vdkhDVWxiQTJ4VVNIRkZ0dkRnaG1TUDJkQ0xlZG9LblFjZU9BRXlzemRVcFA1bnZFdzhJSkdLQXFiWEpqcWJ1VXg0V2p3?oc=5",
+     "t": "\"No Meloni Day\", la protesta anche a Bari: corteo degli studenti contro guerra, carovita e Dl scuola",
+     "o": "Quinto Potere",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPREY3NVFTcWItRGVYdkZQSEp2RENaNHNGUVBhb2FtdUJCZzlUT2NVeWE2ZVlvZkVnVUI0UWhhcWFOcjJkcUtJcEl5dHFrZ2xQaWliS1VQenRfUjB5ZnQ2ZjBvcUlTdk0zSURJWEFKMUpIY3ZoSE5OMUhhX2xUTlN5QUN6OG90VlhMc3V1aXg4TXZNT3k2TmZzME9IY09fU2szTXNERFI3bVVYSFJJV2hRVTFrbEF2dWFrcl81TVlONUZBUQ?oc=5",
      "d": "2026-12-29"
     }
    ],
    "terms": [
     [
-     "'prof",
+     "avellino siamo",
      "temi"
     ],
     [
-     "'prof studenti",
+     "chiediamo diritti",
      "temi"
     ],
     [
-     "dell'arrivo ministro",
+     "lungo strade",
      "temi"
     ],
     [
-     "migliore'",
+     "siamo vacanza",
      "temi"
     ],
     [
-     "ministro valditara",
-     "temi"
-    ],
-    [
-     "scuola migliore'",
+     "strade avellino",
      "temi"
     ],
     [
@@ -320191,11 +320187,15 @@
      "temi"
     ],
     [
-     "studenti scuola",
+     "studenti",
+     "attori"
+    ],
+    [
+     "vacanza chiediamo",
      "temi"
     ]
    ],
-   "v": "e-2026-12-29-prof-e-studenti-per-una-scuola-migliore-corteo-a-"
+   "v": "e-2026-12-29-centinaia-di-studenti-in-corteo-lungo-le-strade-d"
   },
   {
    "d": "2026-12-29",
@@ -320328,6 +320328,146 @@
     ]
    ],
    "v": "e-2026-12-29-in-spagna-si-prepara-uno-sciopero-a-oltranza-dei-"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Occupazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Alcaraz, infortunio al ginocchio al Six Kings Slam? \"Sono preoccupato\"",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Alcaraz, infortunio al ginocchio al Six Kings Slam? \"Sono preoccupato\"    Adnkronos",
+   "s": [
+    51
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Alcaraz, infortunio al ginocchio al Six Kings Slam? \"Sono preoccupato\"",
+     "o": "Adnkronos",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxObFJhdGxKamdvRThKUzlKazhNN3QxR3RIUHg1VmJ0YTJFS2tQWVkzR3YwSUVubHpKV2pEdjdmdnZMNXpiS1A2eENfcVlweko4TmJCaWk1Y0Q2ZjNMZng3RnNudXVacnBMRzJISkhlYTB0d0VRa2ZHRl9Pa09Yekd2SEhCQjNMdDhSQmp6elFyalZYWFNHRjVjbGlMNnlXQQ?oc=5",
+     "d": "2026-12-29"
+    }
+   ],
+   "terms": [
+    [
+     "ginocchio",
+     "temi"
+    ],
+    [
+     "infortunio",
+     "temi"
+    ],
+    [
+     "kings",
+     "temi"
+    ],
+    [
+     "preoccupato",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-29-alcaraz-infortunio-al-ginocchio-al-six-kings-slam"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Occupazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Cuba, dopo il raid Usa il racconto di due reporter all'Avana: \"Per ora tutto tranquillo, ma c'è preoccupazione\"",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Cuba, dopo il raid Usa il racconto di due reporter all'Avana: \"Per ora tutto tranquillo, ma c'è preoccupazione\"    Agenzia Dire",
+   "s": [
+    52
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Cuba, dopo il raid Usa il racconto di due reporter all'Avana: \"Per ora tutto tranquillo, ma c'è preoccupazione\"",
+     "o": "Dire",
+     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUV8ybVA4VGY3OFVxaW15ZU5welpNSzdHR0JFMk9naHdCWndoOTRUOTNmQW5RZmxfUkxxLU91UW9mSzU1d044ZS1lMnp4UHRDZVE2aDJWbHllU1NKTzdxdDFtdTNsLXhkNUFUQ1I5SDdadDVuN2lWMG81amkyazRLQjVuQVRaSGFtSVVQTmRzVVdiaTlvNEpkZ1kteW1WWnZNSEJhTFl4dW0tOXRqanN4NlB3TzBubXJLR2ZWZHIwZThpcFRJYzlpSlFMSWJuQXU5d3JHV0V2WEhLRW1k?oc=5",
+     "d": "2026-12-29"
+    }
+   ],
+   "terms": [
+    [
+     "all'avana",
+     "temi"
+    ],
+    [
+     "cuba",
+     "temi"
+    ],
+    [
+     "preoccupazione",
+     "temi"
+    ],
+    [
+     "racconto",
+     "temi"
+    ],
+    [
+     "raid",
+     "temi"
+    ],
+    [
+     "reporter",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-29-cuba-dopo-il-raid-usa-il-racconto-di-due-reporter"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Video. Santiago, scontri tra manifestanti e polizia contro Anglo American, accusata di inquinare il Mapocho",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Video. Santiago, scontri tra manifestanti e polizia contro Anglo American, accusata di inquinare il Mapocho    Euronews",
+   "s": [
+    12
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Video. Santiago, scontri tra manifestanti e polizia contro Anglo American, accusata di inquinare il Mapocho",
+     "o": "Euronews",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRkp1WlRmQmJqZ1ozbzYtazNBMmc3TFZrdVd0Z0dveU1kaG9jS1NjcEVoTjV2UFktVjZQZnFKdjBOVU9CcW5GTXpiTmZWRjFPNFBqTmp5QXlTS1dyMkc4TkYwQy16YVhPRDFPTUpHSVh1QVJMMjdBZ2JLWkJXRjU3VHZUQWFVSVVFZnhLa09CQS0yN0NHT2tBVVNvQWloUnZFaXZHaG45ZC0zaTVjcmQzWWVDVEVhcWlLOFR1X1RvTEx5TVRDd3c4M1BqZw?oc=5",
+     "d": "2026-12-29"
+    }
+   ],
+   "terms": [
+    [
+     "manifestanti polizia",
+     "temi"
+    ],
+    [
+     "santiago",
+     "temi"
+    ],
+    [
+     "scontri manifestanti",
+     "temi"
+    ],
+    [
+     "video",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-29-video-santiago-scontri-tra-manifestanti-e-polizia"
   },
   {
    "d": "2026-12-29",
@@ -320976,17 +321116,18 @@
    "t": "Manifestazione",
    "h": "Lavoro",
    "r": "Lombardia",
-   "l": "Milano",
-   "a": "lavoratori",
-   "x": "La protesta dei lavoratori della Marr a Marzano dopo i licenziamenti, interviene la polizia",
+   "l": "Pavia",
+   "a": "Cobas, lavoratori",
+   "x": "Pavia, cariche della polizia al presidio Si Cobas degli operai",
    "m": [
     "sindacat",
     "operai",
     "lavorator",
     "licenziament"
    ],
-   "o": "La protesta dei lavoratori della Marr a Marzano dopo i licenziamenti, interviene la polizia    Il Giorno",
+   "o": "Pavia, cariche della polizia al presidio Si Cobas degli operai    Avvenire",
    "s": [
+    56,
     31
    ],
    "auto": true,
@@ -321002,12 +321143,22 @@
      "o": "Il Giorno",
      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNakphc0FDNE1SRFBleXlrRXNvVjF0UUFINjdVYzcxeGVrdFdzS0k4TUN0TjRIQWFsWWZpX2o3THVVR1Z5M1VqTHpDV19kT2c0M0pzb25XNENQdktqckIybzd1SW5vWXdwN2k4RlJrOC1JYWtJSUs3N2NYY1dvQkYyZFRUeXdub0NCU0hDbVVnVUVqaEFWWk9PQWZJS2JNQXVxNHZQRE1MVkhmX21XWG9RamZSMFkxMTRoeTdZdW1TOXU3ZV9Tc0VOOQ?oc=5",
      "d": "2026-12-30"
+    },
+    {
+     "t": "Pavia, cariche della polizia al presidio Si Cobas degli operai",
+     "o": "Avvenire",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTGM4SnJFX3ZFZXVOOXJpS1pZcmViclBpQmV0VTJzNlZrbEs4Zk5OczJpZTJzVjVmemNucGEwdVcxZGdld1BieEJhWXBDNGtKUnpPdElWWVRvQ0YyNG84RmNwTU5MWHJweTZHT1FSY0FOSjJjU2xuSzh2b0tORk9vQ0duTFhyQVdkTklFa0Z3MnhLRHh3VjFR?oc=5",
+     "d": "2026-12-30"
     }
    ],
    "terms": [
     [
-     "interviene polizia",
+     "cariche",
      "temi"
+    ],
+    [
+     "cobas",
+     "attori"
     ],
     [
      "lavorator",
@@ -321018,15 +321169,11 @@
      "temi"
     ],
     [
-     "licenziamenti",
-     "temi"
-    ],
-    [
-     "marzano",
-     "temi"
-    ],
-    [
      "operai",
+     "temi"
+    ],
+    [
+     "polizia",
      "temi"
     ],
     [
@@ -321034,7 +321181,7 @@
      "temi"
     ]
    ],
-   "v": "e-2026-12-30-la-protesta-dei-lavoratori-della-marr-a-marzano-d"
+   "v": "e-2026-12-30-pavia-cariche-della-polizia-al-presidio-si-cobas-"
   },
   {
    "d": "2026-12-30",
@@ -321079,73 +321226,6 @@
     ]
    ],
    "v": "e-2026-12-30-market-etnico-in-via-cavallotti-la-protesta-del-t"
-  },
-  {
-   "d": "2026-12-30",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Veneto",
-   "l": "Venezia",
-   "a": "da verificare",
-   "x": "Cortina, piste da sci chiuse e skipass a prezzo pieno: proteste dei turisti e code di 10 km",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Cortina, piste da sci chiuse e skipass a prezzo pieno: proteste dei turisti e code di 10 km    Il Gazzettino",
-   "s": [
-    34,
-    162
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Cortina, piste da sci chiuse e skipass a prezzo pieno: proteste dei turisti e code di 10 km",
-     "o": "Il Gazzettino",
-     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkVWUndQT0czcEFUVktlYXR1Z0lBMzJzalJlODNCNkFHWnFiM0Rac0M1VTgwT1RNbUdobnNaUzVyZnNsMmJiaTFGaWFIVnU4aWo0Z1lJMGN5SEFqSm5YN2N0YVdtVTNmbGxiLWMxNGtNbi1md0QyT0JMUWkwUVZGczJjaVRPbDF2X2Znb1ZiZk1icUs1OWVqdHlmajFoNm4yVUZ3bXlNQVprTUFVWEQ0QlRCOGJ3ZEZ3QnfSAbQBQVVfeXFMTXRpV0M5N0g3QUFQT0Y2R3lJZnMzNlNnTEZiWXJ1QkZib2FuQ19McGE4V25NNEdKRFh2a0NtTUZId3Fnb0FzeXhoYVpNQlZscUJ0eG52Z3lmMENNbDVndlNXWkNJTkpuZGZ5VUFYNW5XVzI2ZENHT0FvcWFCWUI4ejJLbHRTaW12dzZhZkUzTjdkdWI4OVNSLUJtWGxRUHBXTmJOUDh0RWlMajIyS3JrcUZXYloz?oc=5",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Il prezzo del dissenso: Bologna tra proteste e sanzioni | PODCAST",
-     "o": "BolognaToday",
-     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb1VHVlY4NzdUeUpxQWhlM2ExRmswUXFuSzlqMjZnbXY1SVNvek9aSC1xVEdVbEd1aFJnN0Z3dXlpQmpVMjM1SFUxeU9iMkl4STBCaC14b1gwN2ZQWHdNS1pGRGhmTUxwV3c4c1VlQVZqdGV4bmd5X2dET0tFc1FpbHJob2ZvTEVqRE1EZThhNA?oc=5",
-     "d": "2026-12-30"
-    }
-   ],
-   "terms": [
-    [
-     "chiuse",
-     "temi"
-    ],
-    [
-     "code",
-     "temi"
-    ],
-    [
-     "cortina",
-     "temi"
-    ],
-    [
-     "pieno",
-     "temi"
-    ],
-    [
-     "prezzo",
-     "temi"
-    ],
-    [
-     "proteste",
-     "temi"
-    ],
-    [
-     "skipass",
-     "temi"
-    ],
-    [
-     "turisti",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-30-cortina-piste-da-sci-chiuse-e-skipass-a-prezzo-pi"
   },
   {
    "d": "2026-12-30",
@@ -321219,6 +321299,73 @@
     ]
    ],
    "v": "e-2026-12-30-scioperi-trasporti-gennaio-2027-il-calendario-dei"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Veneto",
+   "l": "Venezia",
+   "a": "da verificare",
+   "x": "Cortina, piste da sci chiuse e skipass a prezzo pieno: proteste dei turisti e code di 10 km",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Cortina, piste da sci chiuse e skipass a prezzo pieno: proteste dei turisti e code di 10 km    Il Gazzettino",
+   "s": [
+    34,
+    162
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Cortina, piste da sci chiuse e skipass a prezzo pieno: proteste dei turisti e code di 10 km",
+     "o": "Il Gazzettino",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkVWUndQT0czcEFUVktlYXR1Z0lBMzJzalJlODNCNkFHWnFiM0Rac0M1VTgwT1RNbUdobnNaUzVyZnNsMmJiaTFGaWFIVnU4aWo0Z1lJMGN5SEFqSm5YN2N0YVdtVTNmbGxiLWMxNGtNbi1md0QyT0JMUWkwUVZGczJjaVRPbDF2X2Znb1ZiZk1icUs1OWVqdHlmajFoNm4yVUZ3bXlNQVprTUFVWEQ0QlRCOGJ3ZEZ3QnfSAbQBQVVfeXFMTXRpV0M5N0g3QUFQT0Y2R3lJZnMzNlNnTEZiWXJ1QkZib2FuQ19McGE4V25NNEdKRFh2a0NtTUZId3Fnb0FzeXhoYVpNQlZscUJ0eG52Z3lmMENNbDVndlNXWkNJTkpuZGZ5VUFYNW5XVzI2ZENHT0FvcWFCWUI4ejJLbHRTaW12dzZhZkUzTjdkdWI4OVNSLUJtWGxRUHBXTmJOUDh0RWlMajIyS3JrcUZXYloz?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Il prezzo del dissenso: Bologna tra proteste e sanzioni | PODCAST",
+     "o": "BolognaToday",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb1VHVlY4NzdUeUpxQWhlM2ExRmswUXFuSzlqMjZnbXY1SVNvek9aSC1xVEdVbEd1aFJnN0Z3dXlpQmpVMjM1SFUxeU9iMkl4STBCaC14b1gwN2ZQWHdNS1pGRGhmTUxwV3c4c1VlQVZqdGV4bmd5X2dET0tFc1FpbHJob2ZvTEVqRE1EZThhNA?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "terms": [
+    [
+     "chiuse",
+     "temi"
+    ],
+    [
+     "code",
+     "temi"
+    ],
+    [
+     "cortina",
+     "temi"
+    ],
+    [
+     "pieno",
+     "temi"
+    ],
+    [
+     "prezzo",
+     "temi"
+    ],
+    [
+     "proteste",
+     "temi"
+    ],
+    [
+     "skipass",
+     "temi"
+    ],
+    [
+     "turisti",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-30-cortina-piste-da-sci-chiuse-e-skipass-a-prezzo-pi"
   },
   {
    "d": "2026-12-30",
@@ -321319,15 +321466,13 @@
    "r": "Emilia-Romagna",
    "l": "Bologna",
    "a": "da verificare",
-   "x": "Omicidio Lethicia, presidio di \"Non una di meno\"",
+   "x": "'Non una di meno' in presidio, al portico dei Servi suonano le chiavi per ricordare Lethicia",
    "m": [
     "da verificare"
    ],
-   "o": "Omicidio Lethicia, presidio di \"Non una di meno\"    RaiNews",
+   "o": "'Non una di meno' in presidio, al portico dei Servi suonano le chiavi per ricordare Lethicia    Il Resto del Carlino",
    "s": [
-    37,
-    71,
-    53
+    37
    ],
    "auto": true,
    "news": [
@@ -321336,31 +321481,35 @@
      "o": "Il Resto del Carlino",
      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeGQtUTRCZGQ3VV92T3ptanpZdG9VZlZSSy10M29ENmYydUJxaVhqV25oWGE0elFsNnRXZkRZRkJYeThQZ011bGJmMkVYbXBQaFphZjByajdvR2dvc3NoYVdOaHpZM3l0bE9RWU1Ia0lYN0UzYi03Si1kS2ExUVVsQlQzT1lTemNYZHY5U1M2dTM4elNrN2dqYjl4bk5HYUxmMU5oRGd3UHIxWlZnRVhNOHFSaERsSjVUdzExa2RMS1M3LVdBT1Z2WmRMZEcwdVpoTlVn?oc=5",
      "d": "2026-12-30"
-    },
-    {
-     "t": "Omicidio Lethicia, presidio di \"Non una di meno\"",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOX3AxZUVpY1Zwck8yMXYydUw2SThkLV9udTBOR0FBVU9iaDZyelpQMmRuZmV4WWI1NlJLTlZhSUlTMTlwVmlXaVFPN0VtdDVSV2dYMHViRk45UW1IaVY4eHdzemdZQTNGN215bmVWUUw4eDVzVm5idUlJLWlTc0pfb3EtLWtESzdNXzFYR2tMczl6VGJ0Zzh6VzFSZHBDSFVBdHExYTZDSUJ2d25meUtMZVRKTUxqcllnaHlfRVh1Z1JkVzNUUkVCSV9PVnhxRUZGazAyNC16a0pDeWF0eWfSAeMBQVVfeXFMTTVoX2pDcEpOMWJRUjN0eUFhWHBVaGFIZXQzNVgzUnNnYlFRQmFuMUtxLWZvT0UxZ3pWOHQxV2gwNU5pZE41NHNhUzU5NWlSbTNtcktKQUFjQS1NT2hKdTJWaVRZRDljOEdONmphXzlvbEEybDBYVHpRS2xyMTJpSzNIajhWMUV5bURBQ3psS0pXM0J5X1ZXeC1tOUdjZEg1bnNTNHNWcl95a3Vvb3RqbEFIOW9BZF9yMm8zWGJDSDE0YmRhSktKX3BNRW53SGIzSFJ3WGJVZ1RmeGN2VEVIUTJHcXc?oc=5",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Bologna: dalle 18 presidio di Non Una di Meno “per Lethicia, Graziella, Fatima, Fatiha, per tuttx”",
-     "o": "Radio Onda d'Urto",
-     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQlFxcHdraFA2LUllbzE1cnMyM3ROODFTS0RqSjcwdGlSeWJnNUhXXzA3Sm8wOVlma3gwZmdtVEU0NUk5RG5WbFlfSXh5Y0VaV05ReENqZ0FQYm03LVJSZGRzbU1ON2ZwbE16dFF1cEpiT3BmXzllMDlLNDJSdXNxa2otNWtXNk9oMmV6QmtHVVRkd0hqQ3piSmFjVzU5NGUyRXY0aDFaN1ZOZFNyOVpaejYwS3pXTUF4QlZLdmIyV18ydldMYWR5c3Z2bk9aQQ?oc=5",
-     "d": "2026-12-30"
     }
    ],
    "terms": [
     [
-     "meno",
+     "'non",
      "temi"
     ],
     [
-     "omicidio",
+     "'non meno'",
+     "temi"
+    ],
+    [
+     "chiavi",
+     "temi"
+    ],
+    [
+     "meno'",
+     "temi"
+    ],
+    [
+     "ricordare",
+     "temi"
+    ],
+    [
+     "servi",
      "temi"
     ]
    ],
-   "v": "e-2026-12-30-omicidio-lethicia-presidio-di-non-una-di-meno-"
+   "v": "e-2026-12-30-non-una-di-meno-in-presidio-al-portico-dei-servi-"
   },
   {
    "d": "2026-12-30",
@@ -321578,7 +321727,7 @@
     {
      "t": "Emergenza dati e informatica forense: l’ecosistema di SISDE Srls, tra eccellenza storica nella Capitale e presidio tecnologico su tutto il territorio nazionale",
      "o": "Adnkronos",
-     "u": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNcjdyTk1pQ0RXcGZvc0hzMTdWZUZmSnB1My1ySU8xQjNnTUxzblN4djJrMExsRWtXVWEtMkNpRmFqWVlVQU9KQ3BnY3ZBR1h0SzN6YW1CLUM5NzFxZXExRlY1VDFfRFFtaGtVNlNmNnZIVi1BUkNsUWNKU1lzTHlkbTg1SHJ0SDF5SzdhYmhLbTVna2FrRml2X3VKVVNxRHN2NFNzQTJBeDFXOEQycXllTTduXzJaa3lsU2hVc2ZVOUNWRk8xRnFtRndLVXVzNTE3aUt3UlFpMmlMRTVVVzhGZ3JlRzFmc1F5RGlyT0FESHVtdEZHY0VqSTFjSkpCMFltQlFBaGhjOUk3LURDZ3k5R1Fqa0x3RmhKeTJPZGZlUHpzZW15Q3laXzFGZnJzUTFYZmp1WktlZ1dlUC1IYWc?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNak1WWEZVSnpDVkJDOVlKSzRadm9falNpTW15RHJjT0EwdE9fS3pKWS13N3hVMTJuMWUzOUJuZXNQMXlVNzJ3dFBLMDgxUTNHREo0UU5HMjBtOFZuTDFqNHZiVVdtcmRiamsyVEQwcFB0ajJHQ3hBU1lZMkUwakV6RjJPdEllWmhOUURXY2JnQjdLWkRKeHZMOHpFRWZYRm1tN3pzY3FaS2F4MmlpZDNscUhNN21MNzF1eGtnQWN2VjV2N2djSDM1X2pxRll2ODlRNkRiX2xpcmtqcjhtWnJoMURGR3BRaWhXd0ZPUzhvc0dtUXFsYUpkeGI2REFqUEpxU0MwTDNSbnpGNkJpU2xRS0dhMG15TDhvVXB6YW5sRkgtbnJPdEM5akRqWkFtMThUdDRvb0RZZ2IxZGNuWDFn?oc=5",
      "d": "2026-12-30"
     },
     {
@@ -321682,7 +321831,7 @@
     {
      "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
      "o": "La Gazzetta del Mezzogiorno",
-     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSzdGZ3FIaTdtaW5XT2Y2RV94bzhSeFQ1VTVHYVJHY1Q0YlVZUzNadmQzcXMzbnc5dDhxYTZrUTFKazNZT3ZhSzFDRkxreVdBVFpZRFNjV2hiUzcxc1V2OFhaVUVwZE5sWGF4ZGxibS14c1hOMW1vS3RrSUFUaVZVcG05cWNHMnh5cUVNaS1NMzUzLVdqTEZmc05WeTBRek5qTFIwbVdodzM4c3VqaDhjclR4RVVtYTU4Z2lGWWdqMjFqUHdPaDVJLWZydnhsa2x1eXZyaHNLREZIM2gxcEV5ajd0OA?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNVFkQUR1MGNrOEhDR3J4M1I2cnRESlpqNlBYRDJXN3dlaFdmamdlR01nQTlZN3RoYkV3M0ZISjlNVW9MZHcxZlEwdWRiYk0zMWx0M252dnJnR24wT1VXaXlMengtNjJHcjFlWWdVa0h5ZmJRZkhaWGRUNFZfSHdkcU1LZHFCdk1XT0NzUFNCZVQyVE1vaGtKWUo0NTJuTmdJdHN1Y1NQeWp3ZXpLVUZxd3lTWU9oZmtEMTNoM2VmLUZCd2daU2NEMjRIdGg0clFLSFlJYW5Hdnh0WlY5aFI3d0dKOA?oc=5",
      "d": "2026-12-30"
     }
    ],
@@ -322028,58 +322177,6 @@
   },
   {
    "d": "2026-12-30",
-   "t": "Blocco",
-   "h": "Pace e riarmo",
-   "r": "Nazionale",
-   "l": "Kiev",
-   "a": "da verificare",
-   "x": "Ucraina, raid a Kiev a poche ore dalla tregua e blackout a Kryvyi Rih: centinaia di minatori bloccati sottoterra",
-   "m": [
-    "ucraina"
-   ],
-   "o": "Ucraina, raid a Kiev a poche ore dalla tregua e blackout a Kryvyi Rih: centinaia di minatori bloccati sottoterra    TGLA7",
-   "s": [
-    55
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Ucraina, raid a Kiev a poche ore dalla tregua e blackout a Kryvyi Rih: centinaia di minatori bloccati sottoterra",
-     "o": "La7",
-     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSFc1cWY3Y2F6QUU0N3p2UjV6QnNxT2dJUkNHSDh0R2RmNE5vUng5dkMyRG1mTHZfbER5QU42Rzh5QWRGeWk3OTVKLTdWTEVIOXJIX0pReldjN1lmYlVTZXdMZks2YUpYSE8zYkgwT0luYXhfalVIcEtYSDgtQ2xXRThqbDdrSnZKXy1aWjgtSXA1QlNCTjl6VjRqZ3ZDS2xPUWfSAacBQVVfeXFMT3FRNzkzTkVEWkdIY24tVHRKdlpsUmFZdXFnVjFTVnpMa2dCSnBZMFJON1NPcXlwR3dndzZaelJpUGxQcHVhTzYwSC10YWdlOU96VExKVzBEeWFQY1VUSzlSOXlHQ3NsX28yNTY0ZGJhVEN0S2FESEhMdURMTmdUcGpnWTN2ZHdNX1V5YTRCYmlNSWZjVmxIaFFZQ0hHbWpUYURGc3ZRdmc?oc=5",
-     "d": "2026-12-30"
-    }
-   ],
-   "terms": [
-    [
-     "bloccati",
-     "temi"
-    ],
-    [
-     "minatori",
-     "temi"
-    ],
-    [
-     "poche",
-     "temi"
-    ],
-    [
-     "raid",
-     "temi"
-    ],
-    [
-     "tregua",
-     "temi"
-    ],
-    [
-     "ucraina",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-30-ucraina-raid-a-kiev-a-poche-ore-dalla-tregua-e-bl"
-  },
-  {
-   "d": "2026-12-30",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Nazionale",
@@ -322220,6 +322317,33 @@
   },
   {
    "d": "2026-12-30",
+   "t": "Corteo",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Cortei",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Cortei    Quotidiano Nazionale",
+   "s": [
+    11
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Cortei",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmRU9yUXd1dHZ0OHRjeFR0dWh1b0FiTVVER2YtckhPcTZoazVTcEMxUmhFaEdPYXVZZGN6b2ZpejZ4aFJjNUVmX2oyT2tLdw?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "terms": [],
+   "v": "e-2026-12-30-cortei"
+  },
+  {
+   "d": "2026-12-30",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Nazionale",
@@ -322337,6 +322461,123 @@
     ]
    ],
    "v": "e-2026-12-30-torino-mirafiori-capodanno-in-presidio-per-330-in"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Manifestazione",
+   "h": "Lavoro",
+   "r": "Lombardia",
+   "l": "Milano",
+   "a": "lavoratori",
+   "x": "La protesta dei lavoratori della Marr a Marzano dopo i licenziamenti, interviene la polizia",
+   "m": [
+    "sindacat",
+    "operai",
+    "lavorator",
+    "licenziament"
+   ],
+   "o": "La protesta dei lavoratori della Marr a Marzano dopo i licenziamenti, interviene la polizia    Il Giorno",
+   "s": [
+    31
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Licenziati per essersi iscritti al sindacato: alla Marr la protesta degli operai, la polizia tenta lo sgombero e partono le cariche",
+     "o": "Il Giorno",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMTFSNmNxaEE0Mi1GMDhTeDJid2lpb0dnZi1HLXRmZmZpbXk5NXRieGxuOWpuT05pNlhTaHA1bDVzV1R1a0w4Nks4VEtTTDJvSFBmUlFaYUR4cUkxZGpTSEM3OGk1aDVkbF83cmdScHNsenYzRUZkalJBM2xFTnlGUTNvOXNWaHFDQXBCLVp1Q2xCQXV2RmFzYzI4V1FXSXc3?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "La protesta dei lavoratori della Marr a Marzano dopo i licenziamenti, interviene la polizia",
+     "o": "Il Giorno",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNakphc0FDNE1SRFBleXlrRXNvVjF0UUFINjdVYzcxeGVrdFdzS0k4TUN0TjRIQWFsWWZpX2o3THVVR1Z5M1VqTHpDV19kT2c0M0pzb25XNENQdktqckIybzd1SW5vWXdwN2k4RlJrOC1JYWtJSUs3N2NYY1dvQkYyZFRUeXdub0NCU0hDbVVnVUVqaEFWWk9PQWZJS2JNQXVxNHZQRE1MVkhmX21XWG9RamZSMFkxMTRoeTdZdW1TOXU3ZV9Tc0VOOQ?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "terms": [
+    [
+     "interviene polizia",
+     "temi"
+    ],
+    [
+     "lavorator",
+     "temi"
+    ],
+    [
+     "licenziament",
+     "temi"
+    ],
+    [
+     "licenziamenti",
+     "temi"
+    ],
+    [
+     "marzano",
+     "temi"
+    ],
+    [
+     "operai",
+     "temi"
+    ],
+    [
+     "sindacat",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-30-la-protesta-dei-lavoratori-della-marr-a-marzano-d"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Blocco",
+   "h": "Pace e riarmo",
+   "r": "Nazionale",
+   "l": "Kiev",
+   "a": "da verificare",
+   "x": "Ucraina, raid a Kiev a poche ore dalla tregua e blackout a Kryvyi Rih: centinaia di minatori bloccati sottoterra",
+   "m": [
+    "ucraina"
+   ],
+   "o": "Ucraina, raid a Kiev a poche ore dalla tregua e blackout a Kryvyi Rih: centinaia di minatori bloccati sottoterra    TGLA7",
+   "s": [
+    55
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Ucraina, raid a Kiev a poche ore dalla tregua e blackout a Kryvyi Rih: centinaia di minatori bloccati sottoterra",
+     "o": "La7",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSFc1cWY3Y2F6QUU0N3p2UjV6QnNxT2dJUkNHSDh0R2RmNE5vUng5dkMyRG1mTHZfbER5QU42Rzh5QWRGeWk3OTVKLTdWTEVIOXJIX0pReldjN1lmYlVTZXdMZks2YUpYSE8zYkgwT0luYXhfalVIcEtYSDgtQ2xXRThqbDdrSnZKXy1aWjgtSXA1QlNCTjl6VjRqZ3ZDS2xPUWfSAacBQVVfeXFMT3FRNzkzTkVEWkdIY24tVHRKdlpsUmFZdXFnVjFTVnpMa2dCSnBZMFJON1NPcXlwR3dndzZaelJpUGxQcHVhTzYwSC10YWdlOU96VExKVzBEeWFQY1VUSzlSOXlHQ3NsX28yNTY0ZGJhVEN0S2FESEhMdURMTmdUcGpnWTN2ZHdNX1V5YTRCYmlNSWZjVmxIaFFZQ0hHbWpUYURGc3ZRdmc?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "terms": [
+    [
+     "bloccati",
+     "temi"
+    ],
+    [
+     "minatori",
+     "temi"
+    ],
+    [
+     "poche",
+     "temi"
+    ],
+    [
+     "raid",
+     "temi"
+    ],
+    [
+     "tregua",
+     "temi"
+    ],
+    [
+     "ucraina",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-30-ucraina-raid-a-kiev-a-poche-ore-dalla-tregua-e-bl"
   },
   {
    "d": "2026-12-30",
@@ -322613,11 +322854,11 @@
    "r": "Nazionale",
    "l": "Italia",
    "a": "da verificare",
-   "x": "Portogallo, sciopero del personale di cabina EasyJet fino al 3 gennaio: cancellati 280 voli",
+   "x": "Portogallo, sciopero del personale Easyjet fino al 3 gennaio: cancellati 280 voli",
    "m": [
     "da verificare"
    ],
-   "o": "Portogallo, sciopero del personale di cabina EasyJet fino al 3 gennaio: cancellati 280 voli    Euronews.com",
+   "o": "Portogallo, sciopero del personale Easyjet fino al 3 gennaio: cancellati 280 voli    Yahoo Finanza",
    "s": [
     12,
     194
@@ -322649,17 +322890,13 @@
      "d": "2026-12-30"
     },
     {
-     "t": "Portogallo, sciopero degli assistenti di volo Easyjet fino al 3 gennaio: cancellati 280 voli",
+     "t": "Portogallo, sciopero del personale Easyjet fino al 3 gennaio: cancellati 280 voli",
      "o": "Yahoo Finanza",
      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZDN4WE5wWDNhZ3VRSGRCMHFSNzkwTUdObXVYUll5dU14bWt0ekZFVEgxQzJRWWpnc3BrY0xuOHVuZTNQQUF5ME5ST1dpZ3dFOHNDMXlVRTFkV0oxUlo3aVhCTFdpUlNxRHc3UklOM1lCcVFCYTlUNDB1RVFkeUtYM0RTVjdadmJ3NVQtVFJHeG1NX05QVDQxYg?oc=5",
      "d": "2026-12-30"
     }
    ],
    "terms": [
-    [
-     "cabina",
-     "temi"
-    ],
     [
      "cancellati",
      "temi"
@@ -322685,7 +322922,7 @@
      "temi"
     ]
    ],
-   "v": "e-2027-01-03-portogallo-sciopero-del-personale-di-cabina-easyj"
+   "v": "e-2027-01-03-portogallo-sciopero-del-personale-easyjet-fino-al"
   },
   {
    "d": "2027-01-04",
@@ -322843,54 +323080,6 @@
   {
    "d": "2027-01-09",
    "t": "Manifestazione",
-   "h": "Pace e riarmo",
-   "r": "Veneto",
-   "l": "Venezia",
-   "a": "da verificare",
-   "x": "Porto Marghera hub dei materiali ferrosi rubati a Gaza? Da Venezia esposto in Procura e presidio sabato 9 gennaio.",
-   "m": [
-    "gaza"
-   ],
-   "o": "Porto Marghera hub dei materiali ferrosi rubati a Gaza? Da Venezia esposto in Procura e presidio sabato 9 gennaio.    Radio Onda d`Urto",
-   "s": [
-    71
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Porto Marghera hub dei materiali ferrosi rubati a Gaza? Da Venezia esposto in Procura e presidio sabato 9 gennaio.",
-     "o": "Radio Onda d'Urto",
-     "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU0swbnNfLWgwWmlCcWZYeHVEOFlablZlcUVqb2xYVDIzZFllU0xwT1Y2ek5VYkgzOEpMejEtXy0zNW5xNHRHV05NNFUyN0JGczZ0SHB1ME5KMVdWSmtjNFF2cDREWnViUFFid0NPTlNxYVNmd1F6X1M5S1hLREJmUnRYY0FTVGRueWJXMTYyQVJ4YlFiQ3pUYy1xb0pXSkxxOG93bjEzX1dPT0ZQNGlqTElWUkw1LWNPb3Znc3k2YmtQcmZWTlh2NDZyQkM5THd4NEF2dWJ2aEUxTk1JQVNBTGQtNkNxLXVvWVE?oc=5",
-     "d": "2026-12-24"
-    }
-   ],
-   "terms": [
-    [
-     "esposto procura",
-     "temi"
-    ],
-    [
-     "ferrosi",
-     "temi"
-    ],
-    [
-     "gaza",
-     "temi"
-    ],
-    [
-     "porto marghera",
-     "temi"
-    ],
-    [
-     "sabato gennaio",
-     "temi"
-    ]
-   ],
-   "v": "e-2027-01-09-porto-marghera-hub-dei-materiali-ferrosi-rubati-a"
-  },
-  {
-   "d": "2027-01-09",
-   "t": "Manifestazione",
    "h": "Scuola e università",
    "r": "Lazio",
    "l": "Roma",
@@ -322959,6 +323148,54 @@
     ]
    ],
    "v": "e-2027-01-09-cori-bandiere-e-fumogeni-a-roma-la-manifestazione"
+  },
+  {
+   "d": "2027-01-09",
+   "t": "Manifestazione",
+   "h": "Pace e riarmo",
+   "r": "Veneto",
+   "l": "Venezia",
+   "a": "da verificare",
+   "x": "Porto Marghera hub dei materiali ferrosi rubati a Gaza? Da Venezia esposto in Procura e presidio sabato 9 gennaio.",
+   "m": [
+    "gaza"
+   ],
+   "o": "Porto Marghera hub dei materiali ferrosi rubati a Gaza? Da Venezia esposto in Procura e presidio sabato 9 gennaio.    Radio Onda d`Urto",
+   "s": [
+    71
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Porto Marghera hub dei materiali ferrosi rubati a Gaza? Da Venezia esposto in Procura e presidio sabato 9 gennaio.",
+     "o": "Radio Onda d'Urto",
+     "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU0swbnNfLWgwWmlCcWZYeHVEOFlablZlcUVqb2xYVDIzZFllU0xwT1Y2ek5VYkgzOEpMejEtXy0zNW5xNHRHV05NNFUyN0JGczZ0SHB1ME5KMVdWSmtjNFF2cDREWnViUFFid0NPTlNxYVNmd1F6X1M5S1hLREJmUnRYY0FTVGRueWJXMTYyQVJ4YlFiQ3pUYy1xb0pXSkxxOG93bjEzX1dPT0ZQNGlqTElWUkw1LWNPb3Znc3k2YmtQcmZWTlh2NDZyQkM5THd4NEF2dWJ2aEUxTk1JQVNBTGQtNkNxLXVvWVE?oc=5",
+     "d": "2026-12-24"
+    }
+   ],
+   "terms": [
+    [
+     "esposto procura",
+     "temi"
+    ],
+    [
+     "ferrosi",
+     "temi"
+    ],
+    [
+     "gaza",
+     "temi"
+    ],
+    [
+     "porto marghera",
+     "temi"
+    ],
+    [
+     "sabato gennaio",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-09-porto-marghera-hub-dei-materiali-ferrosi-rubati-a"
   },
   {
    "d": "2027-01-15",
