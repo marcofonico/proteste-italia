@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:14",
+ "updated": "2027-01-01T17:36",
  "sources": [
   [
    "CGIL · calendario scioperi 12–18 ott",
@@ -5810,6 +5810,11 @@
    "bigodino.it",
    "Online",
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTDhhRWZzREx6SHotY0RPVjhWbkZhQXEzdWtrSXJwTFJ1X0R1LVB2eHhCSnBGY3ZrSGRQSHpWOVZNbWRHcnZtaGVBYmZLLXBrZmltWW9UV01rRWhmdG4xVXlYQ21HUTBvZDk0cWZXSFBvZFBESll6ZkNtdEJFWEc4b2U5VTB5T1ZaZktIUDlvTkFLVU9ySnFLZThrdW1QdjhXNE5kS0tBa3E3MzNhVTF5SGNCZ3d4RWZZMlE?oc=5"
+  ],
+  [
+   "ScuolaLink",
+   "Online",
+   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRzFmbmwzZDJBMVBMVENoUWZ5NEppTjNKQWs5RzVoS3JPQVFhdTMza0NMYkJnYUNtVkd2a09zVWFoZnU2Q05MUUNZZlRqa01mNktsMzRLUEVucGZEWnV2b1FSaGI1eGxmaE1HRUZ5OTl0bFdYSHhHRG1yQVNTNTVSZlh2c192NzRrT0ln?oc=5"
   ]
  ],
  "panel": {
@@ -22026,16 +22031,8 @@
    "t": "Pagina 147 Proteste | Euronews"
   },
   {
-   "id": "e-2026-12-26-campania-al-via-primi-100-mln-per-innovazione-com",
-   "t": "Campania: al via primi 100 mln per innovazione, competitivita' e occupazione -2-"
-  },
-  {
    "id": "e-2026-12-26-la-protesta-di-pechino-cessino-minacce-e-sanzioni",
    "t": "La protesta di Pechino: “Cessino minacce e sanzioni”"
-  },
-  {
-   "id": "e-2026-12-26-a-parigi-si-sono-verificati-cortei-spontanei-e-no",
-   "t": "A Parigi si sono verificati cortei spontanei e non autorizzati di giovani manifestanti, sgomberati dalla polizia"
   },
   {
    "id": "e-2026-12-26-sciopero-trasporti-francia-gennaio-2027-parigi-sn",
@@ -22044,6 +22041,14 @@
   {
    "id": "e-2026-12-26-spagna-autisti-verso-lo-sciopero-a-oltranza-per-c",
    "t": "Spagna, autisti verso lo sciopero a oltranza per conquistare la pensione anticipata"
+  },
+  {
+   "id": "e-2026-12-26-campania-al-via-primi-100-mln-per-innovazione-com",
+   "t": "Campania: al via primi 100 mln per innovazione, competitivita' e occupazione -2-"
+  },
+  {
+   "id": "e-2026-12-26-a-parigi-si-sono-verificati-cortei-spontanei-e-no",
+   "t": "A Parigi si sono verificati cortei spontanei e non autorizzati di giovani manifestanti, sgomberati dalla polizia"
   },
   {
    "id": "e-2026-12-26-a-napoli-centinaia-in-corteo-per-protestare-contr",
@@ -22082,8 +22087,8 @@
    "t": "“Anch’io ho dimenticato mia figlia come in ‘Mamma, ho perso l’aereo’. Momenti folli, siamo saliti sul corteo di auto e siamo partiti, l’abbiamo lasciata al Cremlino. È stato traumatico”: il racconto di Hillary Clinton"
   },
   {
-   "id": "e-2026-12-27-milano-al-corteo-pro-palestina-sfila-anche-yousse",
-   "t": "Milano, al corteo pro Palestina sfila anche Youssef Siher"
+   "id": "e-2026-12-27-milano-alla-guida-del-corteo-pro-pal-proprio-lui-",
+   "t": "Milano, alla guida del corteo pro-Pal proprio lui..."
   },
   {
    "id": "e-2026-12-27-la-protesta-dei-genitori-contro-il-caro-scuola",
@@ -22096,10 +22101,6 @@
   {
    "id": "e-2026-12-27-chiusura-o-mini-coin-il-natale-degli-extra-sconti",
    "t": "Chiusura o “mini-Coin”? Il Natale degli extra sconti e l’incertezza degli addetti. Gli scioperi non si fermano"
-  },
-  {
-   "id": "e-2026-12-27-riprende-il-traffico-aereo-a-beirut-dopo-la-fine-",
-   "t": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah"
   },
   {
    "id": "e-2026-12-27-taglio-dei-pini-in-via-cagliari-la-protesta-corre",
@@ -22134,6 +22135,10 @@
    "t": "Indagati per la manifestazione anti-eolico, l’attivista: «Violata la libertà di protestare»"
   },
   {
+   "id": "e-2026-12-27-reggio-emilia-soccorritori-raggiungono-i-cinque-r",
+   "t": "Reggio Emilia, soccorritori raggiungono i cinque ragazzi bloccati sul Monte Alto: due in lieve ipotermia"
+  },
+  {
    "id": "e-2026-12-27-via-pr-individuata-la-sede-del-presidio-di-polizi",
    "t": "Via Prè, individuata la sede del presidio di polizia"
   },
@@ -22142,12 +22147,16 @@
    "t": "Livorno, 18enne accoltellato nella movida: residenti chiedono un presidio fisso"
   },
   {
-   "id": "e-2026-12-27-sciopero-treni-gennaio-2027-stop-nazionale-il-19-",
-   "t": "Sciopero treni gennaio 2027, stop nazionale il 19 e 20: orari e fasce garantite"
+   "id": "e-2026-12-27-scioperi-dei-trasporti-a-gennaio-2027-le-date-da-",
+   "t": "Scioperi dei trasporti a gennaio 2027: le date da segnare, dai treni agli aerei"
   },
   {
    "id": "e-2026-12-27-sospeso-il-presidio-dei-lavoratori-adi",
    "t": "Sospeso il presidio dei lavoratori Adi"
+  },
+  {
+   "id": "e-2026-12-27-riprende-il-traffico-aereo-a-beirut-dopo-la-fine-",
+   "t": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah"
   },
   {
    "id": "e-2026-12-27-la-legge-anti-sciopero-colpisce-anche-la-logistic",
@@ -22190,10 +22199,6 @@
    "t": "Cuba sotto le bombe, Roma in corteo"
   },
   {
-   "id": "e-2026-12-28-la-gente-spera-in-una-svolta-ma-ha-paura-della-gu",
-   "t": "“La gente spera in una svolta, ma ha paura della guerra”. Parla un italiano bloccato all’Avana"
-  },
-  {
    "id": "e-2026-12-28-servi-degli-usa-via-da-qui-spintoni-tra-centri-so",
    "t": "“Servi degli Usa, via da qui”: spintoni tra centri sociali e Pd alla manifestazione per Cuba di Firenze"
   },
@@ -22222,12 +22227,8 @@
    "t": "Le mobilitazioni per Cuba: \"Un popolo che soffre\""
   },
   {
-   "id": "e-2026-12-28-aeroporto-protestano-i-movimenti-a-favore-dello-s",
-   "t": "Aeroporto, protestano i movimenti a favore dello scalo"
-  },
-  {
-   "id": "e-2026-12-28-omicidio-lethicia-centinaia-al-corteo-di-non-una-",
-   "t": "Omicidio Lethicia, centinaia al corteo di \"Non una di meno\""
+   "id": "e-2026-12-28-sciopero-generale-a-roma-studenti-contro-guerra-r",
+   "t": "Sciopero generale, a Roma studenti contro guerra, riarmo e carovita - Il Tempo"
   },
   {
    "id": "e-2026-12-28-manifestazione-per-la-pace",
@@ -22246,12 +22247,20 @@
    "t": "Sciopero Ryanair Portogallo 27-28 dicembre 2026: i diritti"
   },
   {
-   "id": "e-2026-12-28-caro-gasolio-trattori-in-presidio-su-aurelia-e-pa",
-   "t": "Caro gasolio, trattori in presidio su Aurelia e Palermo-Agrigento"
+   "id": "e-2026-12-28-la-gente-spera-in-una-svolta-ma-ha-paura-della-gu",
+   "t": "“La gente spera in una svolta, ma ha paura della guerra”. Parla un italiano bloccato all’Avana"
   },
   {
-   "id": "e-2026-12-28-sciopero-generale-a-roma-studenti-contro-guerra-r",
-   "t": "Sciopero generale, a Roma studenti contro guerra, riarmo e carovita - Il Tempo"
+   "id": "e-2026-12-28-aeroporto-protestano-i-movimenti-a-favore-dello-s",
+   "t": "Aeroporto, protestano i movimenti a favore dello scalo"
+  },
+  {
+   "id": "e-2026-12-28-omicidio-lethicia-centinaia-al-corteo-di-non-una-",
+   "t": "Omicidio Lethicia, centinaia al corteo di \"Non una di meno\""
+  },
+  {
+   "id": "e-2026-12-28-caro-gasolio-trattori-in-presidio-su-aurelia-e-pa",
+   "t": "Caro gasolio, trattori in presidio su Aurelia e Palermo-Agrigento"
   },
   {
    "id": "e-2026-12-28-italiano-a-cuba-totale-incertezza-da-mesi-ora-pi-",
@@ -22346,12 +22355,12 @@
    "t": "Gennaio 2027: c'è già il calendario degli scioperi"
   },
   {
-   "id": "e-2026-12-29-presidio-e-corteo-di-solidariet-ci-hanno-aiutati-",
-   "t": "Presidio e corteo di solidarietà: \"Ci hanno aiutati durante il Covid. L’imperialismo viola il diritto\""
-  },
-  {
    "id": "e-2026-12-29-in-trecento-scendono-in-piazza-ma-scoppia-la-lite",
    "t": "In trecento scendono in piazza. Ma scoppia la lite sul corteo. Manifestanti divisi a metà"
+  },
+  {
+   "id": "e-2026-12-29-presidio-e-corteo-di-solidariet-ci-hanno-aiutati-",
+   "t": "Presidio e corteo di solidarietà: \"Ci hanno aiutati durante il Covid. L’imperialismo viola il diritto\""
   },
   {
    "id": "e-2026-12-29-mancano-gli-atti-a-san-benedetto-slitta-il-bilanc",
@@ -22486,12 +22495,12 @@
    "t": "Spari alla periferia di Roma, bloccato un uomo"
   },
   {
-   "id": "e-2026-12-30-cpr-la-protesta-contro-il-nuovo-appalto-fermate-i",
-   "t": "Cpr, la protesta contro il nuovo appalto: “Fermate il bando, non le persone”"
-  },
-  {
    "id": "e-2026-12-30-direttore-d-orchestra-russo-al-capodanno-di-vienn",
    "t": "Direttore d’orchestra russo al Capodanno di Vienna: Kiev protesta, i filarmonici lo difendono"
+  },
+  {
+   "id": "e-2026-12-30-cpr-la-protesta-contro-il-nuovo-appalto-fermate-i",
+   "t": "Cpr, la protesta contro il nuovo appalto: “Fermate il bando, non le persone”"
   },
   {
    "id": "e-2026-12-30-marr-lavoratori-in-presidio-contro-i-licenziament",
@@ -22514,8 +22523,8 @@
    "t": "La Valpolcevera si blinda con 3 stazioni dei carabinieri. All’ex Diga di Begato arriva un nuovo presidio"
   },
   {
-   "id": "e-2026-12-30-bologna-in-300-al-presidio-di-non-una-di-meno-per",
-   "t": "Bologna, in 300 al presidio di Non Una di Meno per Lethicia"
+   "id": "e-2026-12-30-omicidio-lethicia-centinaia-al-corteo-di-non-una-",
+   "t": "Omicidio Lethicia, centinaia al corteo di \"Non una di meno\""
   },
   {
    "id": "e-2026-12-30-la-protesta-dei-ricercatori-sanitari-il-73-per-ce",
@@ -22542,8 +22551,8 @@
    "t": "Deruta, il Nido d'Argento compie 20 anni: un presidio di cura e socialità per gli anziani del territorio"
   },
   {
-   "id": "e-2026-12-30-lazio-il-tifo-organizzato-diserta-firenze-la-prot",
-   "t": "Lazio, il tifo organizzato diserta Firenze, la protesta continua con l'Inter. Appuntamento alla vigilia alla stazione Termini"
+   "id": "e-2026-12-30-lazio-la-curva-nord-non-si-ferma-sciopero-anche-c",
+   "t": "Lazio, la Curva Nord non si ferma: sciopero anche contro l'Inter e niente trasferta a Firenze"
   },
   {
    "id": "e-2026-12-30-carcere-di-enna-sovraffollato-detenuti-fuori-dall",
@@ -22566,10 +22575,6 @@
    "t": "Lavoro nel Lazio, disoccupazione in aumento e contratti sempre più precari"
   },
   {
-   "id": "e-2026-12-30-capodanno-maxi-mobilitazione-della-municipale-nel",
-   "t": "Capodanno, maxi mobilitazione della Municipale nella Capitale"
-  },
-  {
    "id": "e-2026-12-30-ucraina-raid-a-kiev-a-poche-ore-dalla-tregua-e-bl",
    "t": "Ucraina, raid a Kiev a poche ore dalla tregua e blackout a Kryvyi Rih: centinaia di minatori bloccati sottoterra"
   },
@@ -22580,10 +22585,6 @@
   {
    "id": "e-2026-12-30-video-cubani-della-diaspora-protestano-contro-il-",
    "t": "Video. Cubani della diaspora protestano contro il regime a Madrid"
-  },
-  {
-   "id": "e-2026-12-30-lezioni-solo-online-l-iran-ha-paura-degli-student",
-   "t": "Lezioni solo online: l’Iran ha paura degli studenti, a un anno dalle proteste"
   },
   {
    "id": "e-2026-12-30-cortei",
@@ -22598,16 +22599,20 @@
    "t": "Questi cubani non stavano protestando per il raid Usa a L’Avana"
   },
   {
-   "id": "e-2026-12-30-torino-mirafiori-capodanno-in-presidio-per-330-in",
-   "t": "Torino Mirafiori: capodanno in presidio per 330 interinali non ancora confermati da Stellantis"
+   "id": "e-2026-12-30-stellantis-presidio-degli-operai-a-mirafiori-nell",
+   "t": "Stellantis, presidio degli operai a Mirafiori nella notte di Capodanno · Video"
+  },
+  {
+   "id": "e-2026-12-30-protesta-degli-agricoltori-blocco-sulla-superstra",
+   "t": "Protesta degli agricoltori, blocco sulla superstrada Ionio-Tirreno: lunghe code fino a Polistena"
+  },
+  {
+   "id": "e-2026-12-30-lezioni-solo-online-l-iran-ha-paura-degli-student",
+   "t": "Lezioni solo online: l’Iran ha paura degli studenti, a un anno dalle proteste"
   },
   {
    "id": "e-2026-12-30-quando-tradizione-fa-rima-con-occupazione-",
    "t": "Quando \"tradizione\" fa rima con \"occupazione\""
-  },
-  {
-   "id": "e-2026-12-30-pavia-cariche-della-polizia-al-presidio-si-cobas-",
-   "t": "Pavia, cariche della polizia al presidio Si Cobas degli operai"
   },
   {
    "id": "e-2026-12-30-scioperi-trasporti-gennaio-2027-il-calendario-dei",
@@ -22650,8 +22655,8 @@
    "t": "\"No alla chiusura del punto nascita\". L’opposizione lancia la manifestazione"
   },
   {
-   "id": "e-2026-12-31-fiorentina-il-giorno-della-protesta-dei-tifosi-la",
-   "t": "Fiorentina, è il giorno della protesta dei tifosi. La rabbia viola arriva al Viola Park"
+   "id": "e-2026-12-31-la-manifestazione-di-protesta-dei-tifosi-della-fi",
+   "t": "La manifestazione di protesta dei tifosi della Fiorentina"
   },
   {
    "id": "e-2026-12-31-portovenere-isolata-la-protesta-di-consorzio-turi",
@@ -22670,10 +22675,6 @@
    "t": "Manifestazione per i marò a Viterbo"
   },
   {
-   "id": "e-2026-12-31-soldati-peruviani-si-trasformano-in-torce-umane-d",
-   "t": "Soldati peruviani si trasformano in torce umane durante una manifestazione"
-  },
-  {
    "id": "e-2026-12-31-cgil-cisl-e-uil-sciopero-dei-lavoratori-eurospin-",
    "t": "Cgil, Cisl e Uil: sciopero dei lavoratori Eurospin in Sicilia"
   },
@@ -22686,16 +22687,16 @@
    "t": "Europoligrafico, lavoratori in presidio"
   },
   {
-   "id": "e-2026-12-31-bologna-presidio-in-ricordo-della-morte-di-lethic",
-   "t": "Bologna, presidio in ricordo della morte di Lethicia Willians"
-  },
-  {
    "id": "e-2026-12-31-costo-dell-energia-occupazione-e-debito-pubblico-",
    "t": "Costo dell'energia, occupazione e debito pubblico: l'economia italiana a fine 2026 non gode di ottima salute"
   },
   {
    "id": "e-2026-12-31-tragedia-in-kashmir-dopo-i-morti-i-villaggi-sepol",
    "t": "Tragedia in Kashmir: dopo i morti, i villaggi sepolti dalla neve arrivano le proteste: accelerate i soccorsi"
+  },
+  {
+   "id": "e-2026-12-31-sciopero-trasporto-aereo",
+   "t": "Sciopero Trasporto Aereo"
   },
   {
    "id": "e-2026-12-31-manifestazione-roma",
@@ -22718,8 +22719,20 @@
    "t": "CCOO chiama 45.000 fattorini alla seconda giornata di sciopero del delivery il 1 gennaio"
   },
   {
+   "id": "e-2026-12-31-primo-maggio-di-cortei-le-iniziative-dei-sindacat",
+   "t": "Primo Maggio di cortei: le iniziative dei sindacati nel fiorentino"
+  },
+  {
    "id": "e-2026-12-31-prof-e-studenti-per-una-scuola-migliore-corteo-a-",
    "t": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara"
+  },
+  {
+   "id": "e-2026-12-31-soldati-peruviani-si-trasformano-in-torce-umane-d",
+   "t": "Soldati peruviani si trasformano in torce umane durante una manifestazione"
+  },
+  {
+   "id": "e-2026-12-31-bologna-presidio-in-ricordo-della-morte-di-lethic",
+   "t": "Bologna, presidio in ricordo della morte di Lethicia Willians"
   },
   {
    "id": "e-2026-12-31-caro-gasolio-trattori-in-presidio-su-aurelia-e-pa",
@@ -22738,10 +22751,6 @@
    "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\""
   },
   {
-   "id": "e-2026-12-31-sciopero-trasporto-aereo",
-   "t": "Sciopero Trasporto Aereo"
-  },
-  {
    "id": "e-2026-12-31-mattarella-stagione-difficile-ritrovare-la-fiduci",
    "t": "Mattarella: 'Stagione difficile, ritrovare la fiducia e ricercare la pace'"
   },
@@ -22758,8 +22767,16 @@
    "t": "Sciopero treni CP Portogallo 31 dicembre 2026: cosa circola"
   },
   {
-   "id": "e-2027-01-01-roma-parade-di-capodanno-2027-orari-percorso-del-",
-   "t": "Roma Parade di Capodanno 2027: orari, percorso del corteo e programma della 20ª edizione"
+   "id": "e-2027-01-01-il-giallo-dei-furti-a-villa-piacenza-allarme-degl",
+   "t": "Il giallo dei furti a Villa Piacenza, allarme degli eredi a Fubine: “Temiamo occupazioni abusive”"
+  },
+  {
+   "id": "e-2027-01-01-viaggio-nella-notte-di-capodanno-tra-brindisi-pro",
+   "t": "Viaggio nella notte di Capodanno tra brindisi, proteste e incendi"
+  },
+  {
+   "id": "e-2027-01-01-procura-stato-israele-uso-granate-stordenti-in-pr",
+   "t": "Procura Stato Israele, uso granate stordenti in proteste è una risposta proporzionata"
   },
   {
    "id": "e-2027-01-01-attacco-a-cuba-bologna-si-muove-oggi-il-presidio-",
@@ -22770,8 +22787,40 @@
    "t": "Sciopero, a Torino in piazza anche le maestre precarie"
   },
   {
+   "id": "e-2027-01-01-giovanni-panichelli-sparco-orgoglio-per-volpiano-",
+   "t": "Giovanni Panichelli: «Sparco orgoglio per Volpiano, realtà industriale globale e un presidio fondamentale di welfare per il territorio»"
+  },
+  {
+   "id": "e-2027-01-01-soldati-peruviani-si-trasformano-in-torce-umane-d",
+   "t": "Soldati peruviani si trasformano in torce umane durante una manifestazione"
+  },
+  {
    "id": "e-2027-01-01-ponte-sullo-stretto-ciucci-studi-confermano-grand",
    "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\""
+  },
+  {
+   "id": "e-2027-01-01-genova-corteo-per-la-pace-nel-centro-citt-con-tas",
+   "t": "Genova, corteo per la pace nel centro città con Tasca e Paglia"
+  },
+  {
+   "id": "e-2027-01-01-scioperi-di-gennaio-2027-treni-e-aerei-le-date",
+   "t": "Scioperi di gennaio 2027, treni e aerei: le date"
+  },
+  {
+   "id": "e-2027-01-01-bonifici-online-bloccati-per-tre-giorni-ecco-chi-",
+   "t": "Bonifici online bloccati per tre giorni: ecco chi non potrà farli"
+  },
+  {
+   "id": "e-2027-01-01-calcio-gattuso-sciopero-tifosi-sono-molto-arrabbi",
+   "t": "Calcio: Gattuso, 'sciopero tifosi? Sono molto arrabbiato, meglio se sto zitto..'"
+  },
+  {
+   "id": "e-2027-01-01-protesta-sociale-archives",
+   "t": "protesta sociale Archives"
+  },
+  {
+   "id": "e-2027-01-01-roma-parade-di-capodanno-2027-orari-percorso-del-",
+   "t": "Roma Parade di Capodanno 2027: orari, percorso del corteo e programma della 20ª edizione"
   },
   {
    "id": "e-2027-01-01-ccoo-chiama-45-000-fattorini-alla-seconda-giornat",
@@ -22802,8 +22851,8 @@
    "t": "Porto Marghera hub dei materiali ferrosi rubati a Gaza? Da Venezia esposto in Procura e presidio sabato 9 gennaio."
   },
   {
-   "id": "e-2027-01-15-sciopero-aerei-il-15-gennaio-2027-stop-di-24-ore-",
-   "t": "Sciopero aerei il 15 gennaio 2027: stop di 24 ore del personale ENAV"
+   "id": "e-2027-01-15-sciopero-aereo-italia-15-gennaio-2027-enav-e-tech",
+   "t": "Sciopero aereo Italia 15 gennaio 2027: ENAV e Techno Sky"
   },
   {
    "id": "e-2027-01-20-sciopero-19-e-20-gennaio-2027-possibile-stop-anch",
@@ -27313,10 +27362,6 @@
    "terms": [
     [
      "caro vita",
-     "temi"
-    ],
-    [
-     "organizzato",
      "temi"
     ],
     [
@@ -115627,6 +115672,10 @@
      "temi"
     ],
     [
+     "orgoglio",
+     "temi"
+    ],
+    [
      "vendita",
      "temi"
     ]
@@ -144474,10 +144523,6 @@
     [
      "offrire",
      "temi"
-    ],
-    [
-     "park",
-     "temi"
     ]
    ],
    "v": "e-2026-11-07-don-ciotti-sul-tossic-park-al-sempione-bisogna-of"
@@ -151169,6 +151214,10 @@
     ],
     [
      "possiamo",
+     "temi"
+    ],
+    [
+     "tasca",
      "temi"
     ]
    ],
@@ -158353,7 +158402,7 @@
      "temi"
     ],
     [
-     "risposta",
+     "risposta proporzionata",
      "temi"
     ]
    ],
@@ -199422,6 +199471,10 @@
      "temi"
     ],
     [
+     "reggio emilia",
+     "temi"
+    ],
+    [
      "sindacat",
      "temi"
     ],
@@ -206496,6 +206549,10 @@
     }
    ],
    "terms": [
+    [
+     "gattuso",
+     "temi"
+    ],
     [
      "giocatori",
      "temi"
@@ -218711,6 +218768,10 @@
     [
      "l'europa",
      "temi"
+    ],
+    [
+     "proprio",
+     "temi"
     ]
    ],
    "v": "e-2026-11-24-pilvi-torsti-formazione-e-occupazione-cos-l-europ"
@@ -226002,6 +226063,10 @@
     ],
     [
      "foggiano",
+     "temi"
+    ],
+    [
+     "furti",
      "temi"
     ],
     [
@@ -263961,10 +264026,6 @@
    ],
    "terms": [
     [
-     "appuntamento",
-     "temi"
-    ],
-    [
      "palestin",
      "temi"
     ],
@@ -266920,10 +266981,6 @@
    "terms": [
     [
      "cassa integrazione",
-     "temi"
-    ],
-    [
-     "confermati",
      "temi"
     ],
     [
@@ -270544,11 +270601,7 @@
      "temi"
     ],
     [
-     "mirafiori",
-     "temi"
-    ],
-    [
-     "operai",
+     "operai mirafiori",
      "temi"
     ]
    ],
@@ -276367,6 +276420,10 @@
    "terms": [
     [
      "casa",
+     "temi"
+    ],
+    [
+     "eredi",
      "temi"
     ],
     [
@@ -295952,6 +296009,10 @@
      "temi"
     ],
     [
+     "bonifici",
+     "temi"
+    ],
+    [
      "campagna elettorale",
      "temi"
     ],
@@ -297766,10 +297827,6 @@
     }
    ],
    "terms": [
-    [
-     "2027 stop",
-     "temi"
-    ],
     [
      "gennaio 2027",
      "temi"
@@ -311980,6 +312037,10 @@
    ],
    "terms": [
     [
+     "2027 treni",
+     "temi"
+    ],
+    [
      "gennaio 2027",
      "temi"
     ],
@@ -314151,7 +314212,6 @@
     37,
     36,
     14,
-    14,
     49,
     45,
     38,
@@ -314217,12 +314277,6 @@
      "d": "2026-12-27"
     },
     {
-     "t": "Israele, Eisenkot: \"Linea dura contro i manifestanti violenti\"",
-     "o": "Il Sole 24 Ore",
-     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdTRTbWozbWtoYlBoOEs3d0xKY2xSZk1rMk4zSkFhZF83My13MHdCNXdxUEd2Ti1LZlotWVNmNjhLRXA0akRSQ25oYlkwQ0ZqN1g5MEZCNDVKcWNPeUNkOTJCRDB2WkdMb09RV0lJQ2RhcHAxTmpkMS1FU0Vtc0lKWTc3V0VqajBBS3hJbWhCOXp6ZHk5bnFPa29ZZG82WWhLQk9mZGNVSXBkQ09lRE1v?oc=5",
-     "d": "2026-12-27"
-    },
-    {
      "t": "Israele, esplode la protesta antigovernativa: 100 arresti, oltre 70 feriti",
      "o": "Quotidiano.net",
      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDdzR1pTYkQ0dWZGSHdOd256a19XNTlVaUNyal9PQkdfeGVWR1R1T1NSX2hpTW5RVkRoeVVQUTc5YUZuQkFwTXR3WWZLSXlCRUFZZC1uWWV2NU1aTndqMkRTU1RYeVRvc2JWLXZvMUlvNlZpVGo1dWNGRkh2MGl3UHBR?oc=5",
@@ -314232,12 +314286,6 @@
      "t": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
      "o": "Quotidiano.net",
      "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaFJDSUdCeUJQMm8yUVcybU02eDd4RTU5Tlk0QnZMaC1tb0ZLNU4wRURWbTNGRUNOZk1SS016aEp1TW55alBpOG1UemhlTmpvLXZEVGdHNmg5S2ZUeWlzWFA4NEdickpNeWxrSkFPQU9Vc1BsOFBFQnV1WmRUbG1zOXQyc25EaXoxVTJCRk9DWUs?oc=5",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "Tel Aviv, proteste contro il nuovo governo: scontri e arresti · Video",
-     "o": "Quotidiano.net",
-     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcU5ESlFORE9UMjlDNEJpN3ZLSWpHa0ctTGdMTzYwTnNLSzZJNF9Md0NHX1diZU1zYnI2VmtiMlhDMGIxVHBwNVVpUzJtNklybjVwYkl2QWxxRDFSUmE1ZHJUWUZOclQzNHRKd0tzNGtIeHJGT25sd0IteFJfb29fSlEwMF9FVnNkWWNTdWt3UDd1UUxZbk9oeEI4c0NYMTU4dlhIaU05bEFTQQ?oc=5",
      "d": "2026-12-27"
     },
     {
@@ -314328,12 +314376,6 @@
      "t": "Roma, protesta davanti all’ambasciata Usa contro l’attacco a Cuba",
      "o": "Il Messaggero",
      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRVFqc1E4QWVYdUMzTDBOWXRuNVFuVElZaXNWa29ESzFVdGE4OWpvTDAwRFJxUjlQYjItdVoyNVRORlBPVGo2OU5mbDJKNmplZEk2Y0p4NFA1WlVoYm1SclkxV1VGMWJvaUFmTVp1NnlRTU1KWU16X1ROenRGYURMbHpNR2cyUTZTMmJuVTRZUGNOVlJGUVhrcUZmVkJFTWZLbkMxT0w2RFZFNjJpdUM4VGliTW1YOHJOMXJR0gG2AUFVX3lxTFAyMmk5aVBzZW1FQkxNYkF2QklRUjVsUUJYSUs3Q3Y2eW8wRGZGNVBtdlNCbzNicUxHQ1VJSm9kQWJKdk5LN3NJbDlGM3djZDdHa1VNX2RVb2NvdDgtelZOaHAzdGNLQ3Z0SE1pbEVxa2VyNjJjVUxtTWp1LVBxeXpUdVZKWUJfYTJ1NnBLeEpTZDlMaGxlM3M1WXh1YkFycHc1TVZfQmhqaXctbnVFRDB6WUItajF3?oc=5",
-     "d": "2026-12-28"
-    },
-    {
-     "t": "Cuba, l'Italia scende in piazza: manifestazioni da Torino a Roma a sostegno dell'isola caraibica",
-     "o": "Il Messaggero",
-     "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPeGlWUjFGUzV0dzBnZVhjaTFIR3doeWJXa2dJTE5feDlmaVFwZURFWnFXOGE3am5tZUoyTEZzRmc0R3FFQnpRR0VScnFFMVJMUGJuazNWbWd6VXpWbXVTQzJwTmZLaUhxbEdqbFB3eGM0dEk0ZThlV21JN3JTWFJDeHNyWjlQLWp3V1JiVDZOS2I1U3lXMjRaMWMwU3FxSE5xS3kydlpMSXItemNsRG1DV0ZkYkRWbUhnNmF5OEFDdzJTQmxWUUlXMVdNNFlqTFpWYU04V0FGMkZZaTlsN3BIdjM3bVJYWTA0V0xYZWQ2aExaRnVoR1JJdHZRTURlekJ40gGGAkFVX3lxTFAtZTRkRzBrekMtc1YtZ25ORnlnSW9SSEhaNEVrcGpzYWlGM3ZhcVhoalRLZTRNeHR4QkN0ejJKd0IwTmgtMDlzMVJKUEo0MmNYelhLaGZLUm8tT2pzWWZDcGlmbTIwNGpSQUdhaXRMU29tSFE3S1JHSUtyUDJSM2pZUm5FWWJlWWpJdmtWYnlfWlEyM09GcE1iR1JfWnVXRXNueXI0N1hEaWJ1WHJwbW8tdDBzZGRCYmJlU3hLUGVnNDFvTUxYdGJpOXZhLUNoMFJoSmM2SnE5STl1Y3pNVjBPOGJyQVQ0RGc0X18zMlVUS1ZKOWYwUXkzanQ1ZlZ5N0l5NmExd2c?oc=5",
      "d": "2026-12-28"
     },
     {
@@ -314568,30 +314610,6 @@
      "t": "Milano, al corteo pro Pal torna Siher e sfida il governo: «Non abbiamo paura»",
      "o": "La Verità",
      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZncxaERZTE0wa3BXVnRUVHRHdTJxMEsxUS1yOFFNSGdCOXY1YVZEdmttZVBGRE1nT3kwYW41anJfZGxwcVFxRXQ4eXAtSi1uclRDM0N6VFNmejI2MEpKRkdTQlN3b21fTnlrOXkyc3NHWUhUbWhpWC11aVZJa0xsSzgwM1RVZw?oc=5",
-     "d": "2026-12-28"
-    },
-    {
-     "t": "Attacco a Cuba, mobilitazioni in tutta Italia a difesa dell’isola",
-     "o": "Il Sole 24 Ore",
-     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMUVGTUFHOWl4dk8xX3RteEdyZk9ISDFJaVhseEJydXNjcEFITHNhLWM3bEJ6a3Yzc1JYa0JBd215QXY3M0dldTZaWmVUYzFaanE3WndvS1NKQV9ZYmFoQ21FUWxUODRicU9sWFg1Y1ZIQkNjRVZELU9nS3E1TFlha3gyTi1HblZEeUQzY25LcHZEMGE5WUE5YjNObHVJVmM?oc=5",
-     "d": "2026-12-28"
-    },
-    {
-     "t": "Roma, corteo in centro contro attacco Usa a Cuba",
-     "o": "Il Sole 24 Ore",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVUZCenU0OFZISDdlNFBwczA2elFrMUpzelRJTlZaZjRDaUZNZnR1WWszQ3I5bHNKUkRnaTBZQXpJaWItSjFsdzVFQXU0Yi1JaENoUWthSUhmVUZ5em92OGJ4WVF0SzFfR21JajhuQ1VsUmJUc0hWaFIzLTFxTWpKU2RfN0JaVzhHLTlqMndmUGtpS0twNm9rM2lBTVQ3Zw?oc=5",
-     "d": "2026-12-28"
-    },
-    {
-     "t": "Roma, protesta davanti all’ambasciata Usa contro l’attacco a Cuba",
-     "o": "Il Sole 24 Ore",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT3V1dTJVYk8wNFBvWGwybUFrMUc5QW5MeEg1b1ZxbXliQ0JDM05PNzBvWmJYWWFSYkh0ZUVuSzFVQ29JcTBZZEk2QUNmVXpBU1FldTJHNEdWWHVMUUJYY3pBXzJLeTdwWWVrRDlQTzBrVF9KZVJMbmtXaElHeGdaS3dOa0dieTR6empDS2E5TGVvY0dFT1RUTGRiSWdZSi1lR3lhdXBoQVZiSFktX0E?oc=5",
-     "d": "2026-12-28"
-    },
-    {
-     "t": "A Genova manifestazione contro l'attacco Usa a Cuba",
-     "o": "Il Sole 24 Ore",
-     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWVfZEN3Wkl5cjRqS2puT0xjU2N3LW9STWR2aUFYMExfRklZajRLX0NsX204Nkh4aF9iejFqNXN5aklicVJwcUZqZm96bUdJc1M4bUhWSkZFb3ZRUXp5ZFRiMW5VZGZpVWZfWHFwQ0NUMy1UNXZiOWZ4UHRyNFZjSnVvZGJQWkVQbko4V3hqRVBXOHI1SUtVYUp5Vl9zUkNYWlpuaQ?oc=5",
      "d": "2026-12-28"
     },
     {
@@ -315250,42 +315268,6 @@
   },
   {
    "d": "2026-12-26",
-   "t": "Occupazione",
-   "h": "Diritti e libertà",
-   "r": "Campania",
-   "l": "Campania",
-   "a": "da verificare",
-   "x": "Campania: al via primi 100 mln per innovazione, competitivita' e occupazione -2-",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Campania: al via primi 100 mln per innovazione, competitivita' e occupazione -2-    Il Sole 24 ORE",
-   "s": [
-    14
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Campania: al via primi 100 mln per innovazione, competitivita' e occupazione -2-",
-     "o": "Il Sole 24 Ore",
-     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRzNXSDNaRy1RdTRfWmZsS3ZfNzA1R19pVGhhekl5RU1rUGk2ZkF5R3lQMW5VM0VIS08xdEE5MEx3RnlQTmR2Wkhndm80UjNaWmFQS2NUMGU4U29UX29MdHNVUkpLakx2NFJpQUxFWndBbHZCV2J2c01WaWtOUUhXTXpzM1Y1ZFV2WS00?oc=5",
-     "d": "2026-12-26"
-    }
-   ],
-   "terms": [
-    [
-     "innovazione",
-     "temi"
-    ],
-    [
-     "primi",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-26-campania-al-via-primi-100-mln-per-innovazione-com"
-  },
-  {
-   "d": "2026-12-26",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Nazionale",
@@ -315329,62 +315311,6 @@
     ]
    ],
    "v": "e-2026-12-26-la-protesta-di-pechino-cessino-minacce-e-sanzioni"
-  },
-  {
-   "d": "2026-12-26",
-   "t": "Corteo",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "A Parigi si sono verificati cortei spontanei e non autorizzati di giovani manifestanti, sgomberati dalla polizia",
-   "m": [
-    "da verificare"
-   ],
-   "o": "A Parigi si sono verificati cortei spontanei e non autorizzati di giovani manifestanti, sgomberati dalla polizia    Quotidiano Nazionale",
-   "s": [
-    11
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "A Parigi si sono verificati cortei spontanei e non autorizzati di giovani manifestanti, sgomberati dalla polizia",
-     "o": "Quotidiano.net",
-     "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQmsySENYckRLeTV0NDlPa3N6R0VOWVR1bmRYR3JYVWdZeWJkblF6VENRUG9PVTR6dEU3ZjkxdWdtTnNPZjkxRUVxcjBsejBwV3RKWnhiclR6REZoNlRBYVZNbnR6Q20tbTBjOXIycmIzQmJ6aWRGNC03MzFkTm5jXzBUSWRZZG9TSWZ2bl9ZbDlQVE9sV015RGNVQUkyX0lpUFIxVWw2cUhNZmtueEpMTnBHTmd4Y1dWcWpzNTVQVFRKSC05cXhIYlFDQmVuZTZNZTAtWk1YSjVfdUIxejZ3WnkzQ0ducnNENVRxQXFaaw?oc=5",
-     "d": "2026-12-26"
-    }
-   ],
-   "terms": [
-    [
-     "autorizzati",
-     "temi"
-    ],
-    [
-     "giovani",
-     "temi"
-    ],
-    [
-     "manifestanti",
-     "temi"
-    ],
-    [
-     "parigi",
-     "temi"
-    ],
-    [
-     "polizia",
-     "temi"
-    ],
-    [
-     "sgomberati",
-     "temi"
-    ],
-    [
-     "verificati",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-26-a-parigi-si-sono-verificati-cortei-spontanei-e-no"
   },
   {
    "d": "2026-12-26",
@@ -315508,6 +315434,98 @@
     ]
    ],
    "v": "e-2026-12-26-spagna-autisti-verso-lo-sciopero-a-oltranza-per-c"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Occupazione",
+   "h": "Diritti e libertà",
+   "r": "Campania",
+   "l": "Campania",
+   "a": "da verificare",
+   "x": "Campania: al via primi 100 mln per innovazione, competitivita' e occupazione -2-",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Campania: al via primi 100 mln per innovazione, competitivita' e occupazione -2-    Il Sole 24 ORE",
+   "s": [
+    14
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Campania: al via primi 100 mln per innovazione, competitivita' e occupazione -2-",
+     "o": "Il Sole 24 Ore",
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRzNXSDNaRy1RdTRfWmZsS3ZfNzA1R19pVGhhekl5RU1rUGk2ZkF5R3lQMW5VM0VIS08xdEE5MEx3RnlQTmR2Wkhndm80UjNaWmFQS2NUMGU4U29UX29MdHNVUkpLakx2NFJpQUxFWndBbHZCV2J2c01WaWtOUUhXTXpzM1Y1ZFV2WS00?oc=5",
+     "d": "2026-12-26"
+    }
+   ],
+   "terms": [
+    [
+     "innovazione",
+     "temi"
+    ],
+    [
+     "primi",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-26-campania-al-via-primi-100-mln-per-innovazione-com"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "Corteo",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "A Parigi si sono verificati cortei spontanei e non autorizzati di giovani manifestanti, sgomberati dalla polizia",
+   "m": [
+    "da verificare"
+   ],
+   "o": "A Parigi si sono verificati cortei spontanei e non autorizzati di giovani manifestanti, sgomberati dalla polizia    Quotidiano Nazionale",
+   "s": [
+    11
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "A Parigi si sono verificati cortei spontanei e non autorizzati di giovani manifestanti, sgomberati dalla polizia",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQmsySENYckRLeTV0NDlPa3N6R0VOWVR1bmRYR3JYVWdZeWJkblF6VENRUG9PVTR6dEU3ZjkxdWdtTnNPZjkxRUVxcjBsejBwV3RKWnhiclR6REZoNlRBYVZNbnR6Q20tbTBjOXIycmIzQmJ6aWRGNC03MzFkTm5jXzBUSWRZZG9TSWZ2bl9ZbDlQVE9sV015RGNVQUkyX0lpUFIxVWw2cUhNZmtueEpMTnBHTmd4Y1dWcWpzNTVQVFRKSC05cXhIYlFDQmVuZTZNZTAtWk1YSjVfdUIxejZ3WnkzQ0ducnNENVRxQXFaaw?oc=5",
+     "d": "2026-12-26"
+    }
+   ],
+   "terms": [
+    [
+     "autorizzati",
+     "temi"
+    ],
+    [
+     "giovani",
+     "temi"
+    ],
+    [
+     "manifestanti",
+     "temi"
+    ],
+    [
+     "parigi",
+     "temi"
+    ],
+    [
+     "polizia",
+     "temi"
+    ],
+    [
+     "sgomberati",
+     "temi"
+    ],
+    [
+     "verificati",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-26-a-parigi-si-sono-verificati-cortei-spontanei-e-no"
   },
   {
    "d": "2026-12-26",
@@ -316073,19 +316091,18 @@
    "r": "Lombardia",
    "l": "Milano",
    "a": "da verificare",
-   "x": "Milano, al corteo pro Palestina sfila anche Youssef Siher",
+   "x": "Milano, alla guida del corteo pro-Pal proprio lui...",
    "m": [
     "palestin"
    ],
-   "o": "Milano, al corteo pro Palestina sfila anche Youssef Siher    Il Giorno",
+   "o": "Milano, alla guida del corteo pro-Pal proprio lui...    Libero Quotidiano",
    "s": [
     10,
     11,
-    14,
     31,
+    32,
     33,
     44,
-    45,
     49,
     57,
     58
@@ -316106,14 +316123,14 @@
     },
     {
      "t": "A Milano al corteo pro-Pal anche Siher: \"Ogni notte in prigione mostra che siamo sulla strada giusta”",
-     "o": "Alto Adige",
-     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdnVucDJBbm1nVFdnSXQ2NGdYQ2pUSFdncndFRXFOVEJEZk9SVHduQnFLamZwWlhzcmZBaHp0djN2Q19HcVdkbmZ1SzZGYXkyMnRaWjlqLWhCWEZyX29WbVdyRUJadTZ0dWpiVHdqU212T0lOa0V3ZlFxMmhONDhoUkVhVEo3YU9ucVItM1VQMEhnX1FocnRkOExEMzc4Rk1QSGJJeXlDZlRxeXNmQk9rZFlfSUVWMTAyeklvaXpaSmwxQl9xbFNzbW9IQlFTNTA0cEE5Xw?oc=5",
+     "o": "l'Adige",
+     "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVnoyOVl2TnJPNEFEa1NVVWJRWXhKQ0tiMlhpd1lpdFNFLWNKajRuREI1VndQdnkzdTdyNW1UNm54cFVERy1KT3Y1UldLMGhmeFJRSXYtVXNEdzZKUENQTU9Bb2prd0lTQ3lwTWNkRGZHYjJ1SmlBaDBPYjZaam5LeXlvbUw4Q2ZtS09HTjRFRVlRS0N3ZGdWanJkZXJkcERIWFBPMC1RRDV6TlNwWXpwaGllQXE4MHBTMGFzVWdwMkRDRlZiUG82M2w3cnBuZjVa?oc=5",
      "d": "2026-12-27"
     },
     {
      "t": "A Milano al corteo pro-Pal anche Siher: \"Ogni notte in prigione mostra che siamo sulla strada giusta”",
-     "o": "La Gazzetta del Mezzogiorno",
-     "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOc3ZmU05ubnIwanNjTUlQZ090LWF2ajZnSjNNMDZsMVJnbDhZVUhsYkFTRFo3UlNwa250VkhtZ1F4dFR5dFk5T0ozVm5oQmZUTnBJN2szSWtTc1NiQXZDbUgwM3Z2b1paenZVVVRFM0ZnUDE4OEQ3TU9oUGdQZEZPN041enh1RENrYzFCcHBYVEEzTnhrbjJpWEFHZkNNeXdOUXkwOElGQXQwX0xKWmlabFpEYzRJcEN4dVptYVRtZExhNlZfLTVxYmlDZGRvdEg5d0NmaURMd3ExZGVldXJlb3NaODFFWUVHWlQ0QU1OUXN1SXRudFhwV2stMNIB-gFBVV95cUxPQ0pSV1o2cXh4Ymp2ZUlRcHVXNW5rRTQyN2ZxQXdJdVZjM1JnMDdFT2tQOEFlV2V3VGRITDVYQWVwaGhvdkIzQWV0S1lBc3J2VVZ4ekhqVzZiSFFiUmlpM2Z0bTIyWWhFeXRMT18yWTVYQkZYWFFHMHktTWxZcllpamk3Mk1ncjdzQk5qN1oxcm1pQ25Hd2FTQ09KTUw2NmZ0UlhqOFo0MTdRNGNnSDhFY2YxUVpJT3hCM0duaWhYV0FNLW1VQlN1bkdPR2VNZzV5MHBBblBSOXJsYy1TWjVuYi1WLW1iMDI1WURfdlByeHZPNVBmQkZCSmRR?oc=5",
+     "o": "Alto Adige",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdnVucDJBbm1nVFdnSXQ2NGdYQ2pUSFdncndFRXFOVEJEZk9SVHduQnFLamZwWlhzcmZBaHp0djN2Q19HcVdkbmZ1SzZGYXkyMnRaWjlqLWhCWEZyX29WbVdyRUJadTZ0dWpiVHdqU212T0lOa0V3ZlFxMmhONDhoUkVhVEo3YU9ucVItM1VQMEhnX1FocnRkOExEMzc4Rk1QSGJJeXlDZlRxeXNmQk9rZFlfSUVWMTAyeklvaXpaSmwxQl9xbFNzbW9IQlFTNTA0cEE5Xw?oc=5",
      "d": "2026-12-27"
     },
     {
@@ -316135,15 +316152,9 @@
      "d": "2026-12-27"
     },
     {
-     "t": "Milano, corteo Pro Pal a un anno dagli arresti degli attivisti palestinesi",
-     "o": "Il Sole 24 Ore",
-     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONUdHY3NMNUFxVFJGUTdrdUdKYm5ET0NZbm92SFZKb0J6NHpSbDlvSXd3djE5dmlnUzY4Q05VTEdQUG5iaHdRY3FoTzJSUkZ2U09vdjVlWFBrbU5UV1lEWWZ2bDBKb0ZNVGgzZUNYQ3dZLXpuaWlVZ3NhWW9ia2o0WG1JT1kzdmlfaVdLRjd6WjJRNGNKcTZvWDI2RU9ZM0RTcjNTV2ZkRWZKaDFHeGZBbVdLRTk?oc=5",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "A Milano al corteo pro-Pal anche Siher: \"Ogni notte in prigione mostra che siamo sulla strada giusta",
-     "o": "Il Sole 24 Ore",
-     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNTlxaVRzdnlUdFFGYXJWaUVIUlBfd0REQU5iZDczdUQ3ZlIwVUVab1BHa0VGbG1ydENDNllNRjRaLWQtVFBLQ3JaV2pqRTZnQUJSWGdPX1JJYmZ5aWNacUpabXhSdjFBRHFGamlXWmF2RDJhdjBvQTl1UTdILURlSGxSRUkzd0RZSE0wTXZ6TGswMmlHRWRtQUVnWFRMa08zaThDYUo1MzlKMHh4Z1hxRDJnNXNPejFScjhsWHQyaXZwQ2Q1TUlaWkNfRGJXaWxSNS1fWVRIM2o?oc=5",
+     "t": "Milano, alla guida del corteo pro-Pal proprio lui...",
+     "o": "Libero",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMzNLY3BLcmVvSmVZSUpoclFmakVpa3ZieVpsNktndVU2SUlhRWdtUzVLaVpOXzBoeVdqV0QwUWN4SmZQNV91SkJadHl5clg3V0VNUDlWUGhBalE5TkhXd3FRSU54X1FKUVc2Ry1ZSE1DLW1qTFlHekt6dFBtNm1CcXBpNWpKY0FLLVgzeHdad0dhRmlmR1p2UA?oc=5",
      "d": "2026-12-27"
     },
     {
@@ -316185,23 +316196,23 @@
    ],
    "terms": [
     [
+     "guida",
+     "temi"
+    ],
+    [
      "palestin",
      "temi"
     ],
     [
-     "palestina",
+     "pro-pal",
      "temi"
     ],
     [
-     "sfila",
-     "temi"
-    ],
-    [
-     "youssef siher",
+     "proprio",
      "temi"
     ]
    ],
-   "v": "e-2026-12-27-milano-al-corteo-pro-palestina-sfila-anche-yousse"
+   "v": "e-2026-12-27-milano-alla-guida-del-corteo-pro-pal-proprio-lui-"
   },
   {
    "d": "2026-12-27",
@@ -316349,68 +316360,6 @@
     ]
    ],
    "v": "e-2026-12-27-chiusura-o-mini-coin-il-natale-degli-extra-sconti"
-  },
-  {
-   "d": "2026-12-27",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Lombardia",
-   "l": "Brescia",
-   "a": "da verificare",
-   "x": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah    L'Adige",
-   "s": [
-    76,
-    442,
-    32
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah",
-     "o": "l'Adige",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3V3amJSRk9iR045RXBQSVkwX1k4bm9NWDhNSXFHSk13VVM1MDZZTUo3ZnBjT05tcGl6UUNsc1daZEpLQUppYjZ6Q29zMjlkRTVvb3Z6bUpqRjQ3V1JoT2VBaE83RV94SXhucWI5ZUFZWGluX2ZPOGpCcmE2UTJhSWJsNjg3VEd3WGxBVktjc0VpVU1UYVlxZ2VPN1BBQS1fbk53RWRkWjNHYnJCVmJpX1B3?oc=5",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah",
-     "o": "ANSA",
-     "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeUhQbmE4bFJrRTZ6OUNZNUhQb2xnZXBGNUZqeWQzWlhjNVZvUmt5cUx1Vm84N2tENy14RFFlRFFPdkR2eE9Wem5uV21ObjhxMjNNcE1TTldaRmF6NjhhR1Y3WUdrSXowLTVqMk9KOTNXTFRjc3NDTHE3OHljUVprblBvRWR0NElHdXdtVm9DYnVpR2tWZWo2QUlBX3pSUFdvT1Z1UTZNTEhxX25vem8tbVhhT19tdlo5bzdpY0IxbU1xbzEyZHBLZDRISmZPSjhKOEkyRnhjZjJzVkZWc3dhZ1N4TmtrYmpSVVJMZzFZMEtyWTFrTjlwNkZNMEpQZ1o1d2lzREtaQXpoalE4RGfSAZMCQVVfeXFMUERRclJ6RURqWktGT2tyeWJDYzB3R0ZQejQ4NGVyRWg2c0VXSFB0OUtkb0NMY2tUam4ycURTNzdPRXpjSEFzVnEzcmYxYmJZZ2RieUZ0c3dUOFZ6dy1PYTMyWVAwWEVpYnJVaTlwdEthWmRyYkZiNldmNDVQNjRSX2l3V1BtUnl5MEpPcUduN2U5aXVWRkZSOTlvV05aX0xsRGh4RWRWaFFOWXg2R0hNNmxnem1SSHJSY1FreDFIMWRmbVJsZUpiOFI5dzhYUVFJdkJIdjItbGJxOVRsbU94a2VGV0NZUW5IZm9yd2tfV0ctN1h2aEwtdC1Bc2xlNGlRTGdRQlRaZXdiRUROV1Judm1mYWM?oc=5",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah",
-     "o": "Giornale di Brescia",
-     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTVRpa0wtdVVHNDAzeU9acGx4UjVXUkV3eHc4Y1FVRzM4cndJcGtxZEJDdzZWQmJPSU40aVlWMUI4VVVSNWsxWmlHTEo2cUlkSE5obXN5aGJ6SE85RFJKeURtdDRtSzlfdEp1cGhrVzBkMkxRNElyd0tWLU04TURZVDZTNDVlWGhhck1SMmx3UDlVdU1za3UyeVE0cHc1c29pcVhmQkJDbUFmaGVxTlBGYWthNlN1Ymx2ZjRpOGRLOGJMQUh6YmExaHh3VzVSX2M?oc=5",
-     "d": "2026-12-27"
-    }
-   ],
-   "terms": [
-    [
-     "beirut",
-     "temi"
-    ],
-    [
-     "fine",
-     "temi"
-    ],
-    [
-     "hezbollah",
-     "temi"
-    ],
-    [
-     "riprende",
-     "temi"
-    ],
-    [
-     "traffico aereo",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-27-riprende-il-traffico-aereo-a-beirut-dopo-la-fine-"
   },
   {
    "d": "2026-12-27",
@@ -316782,6 +316731,58 @@
   },
   {
    "d": "2026-12-27",
+   "t": "Blocco",
+   "h": "Diritti e libertà",
+   "r": "Emilia-Romagna",
+   "l": "Reggio Emilia",
+   "a": "da verificare",
+   "x": "Reggio Emilia, soccorritori raggiungono i cinque ragazzi bloccati sul Monte Alto: due in lieve ipotermia",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Reggio Emilia, soccorritori raggiungono i cinque ragazzi bloccati sul Monte Alto: due in lieve ipotermia    Adnkronos",
+   "s": [
+    51
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Reggio Emilia, soccorritori raggiungono i cinque ragazzi bloccati sul Monte Alto: due in lieve ipotermia",
+     "o": "Adnkronos",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObkpDRWtNYnZ1a25UdE1tbjF3eHRmeU96UVV0VnAxRC1ISGhCZmNQMU0xWm5FN1VhbWVNdmRTQS1weXJlUkcwMGlJUC1TSlVvUlQ5Q1B5MWNueVUyMjYwcmVZNVJRSWdLc3NOTDA5SXZKRkY4Nmt5Nktjb3VpSEd4ZEIxN0hGaGNMVEFnanBlelNiay1WSlRKZlZvWDFMVHByaUJRU0FqWTVTQQ?oc=5",
+     "d": "2026-12-27"
+    }
+   ],
+   "terms": [
+    [
+     "alto",
+     "temi"
+    ],
+    [
+     "bloccati",
+     "temi"
+    ],
+    [
+     "cinque",
+     "temi"
+    ],
+    [
+     "monte",
+     "temi"
+    ],
+    [
+     "ragazzi",
+     "temi"
+    ],
+    [
+     "reggio emilia",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-27-reggio-emilia-soccorritori-raggiungono-i-cinque-r"
+  },
+  {
+   "d": "2026-12-27",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Nazionale",
@@ -316867,18 +316868,17 @@
    "r": "Piemonte",
    "l": "Torino",
    "a": "CGIL",
-   "x": "Sciopero treni gennaio 2027, stop nazionale il 19 e 20: orari e fasce garantite",
+   "x": "Scioperi dei trasporti a gennaio 2027: le date da segnare, dai treni agli aerei",
    "m": [
     "da verificare"
    ],
-   "o": "Sciopero treni gennaio 2027, stop nazionale il 19 e 20: orari e fasce garantite    BusinessMobility.travel",
+   "o": "Scioperi dei trasporti a gennaio 2027: le date da segnare, dai treni agli aerei    Benessere Economico",
    "s": [
     91,
     132,
     217,
+    245,
     260,
-    493,
-    606,
     1089,
     1154
    ],
@@ -316903,12 +316903,6 @@
      "d": "2026-12-29"
     },
     {
-     "t": "Sciopero treni gennaio 2027, stop nazionale il 19 e 20: orari e fasce garantite",
-     "o": "BusinessMobility.travel",
-     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUdzFWX1ZnUml3UFZpZVV0WUhOUFlqM2lGYXpnTEZCVVVncVJtdTZBU2didWxYRkxVdVRtV1RUSWFtWHdtd2lZaHNtdmNRZFJPVkhienNjY0tqMHAtQy1mdGJSNWdZVG1hNEdmMGM4eWZxZ21zSnFtN3p3?oc=5",
-     "d": "2026-12-29"
-    },
-    {
      "t": "Gennaio 2027, calendario fitto di scioperi per treni, aerei e trasporto pubblico",
      "o": "IlFaroOnline",
      "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZUdvNmw2MXhWTWNHVS1GY2lQWEhzbHY4ZTdhOGRmVDBOdkRGZGtaYjZuSlFKSGtkcngzdnRmS0ZCcGd0cGRsdEdjaWUybXk1YkFTbmVxUXNqckk5dHNBajluem9oZDF2b0pzSUM4V0NpNzE0M3NpbC1uS3lKUnFFcmpHZHYwbXVfVWhnbkdpb24yX05WdTBYQi1jczM1NE9VNWdseXFhdDdzM09lSEx3bHJkd1VYdXVsSDk5dlduRGJKTXM?oc=5",
@@ -316921,21 +316915,21 @@
      "d": "2026-12-29"
     },
     {
-     "t": "Scioperi gennaio 2027, treni e aerei a rischio: ecco le date da segnare e le fasce garantite",
-     "o": "Eventi e News",
-     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ2FFamZBQ3paMVhBMjBZZlFWVW9XVnZUaDliVEp5MjVVZl9vS1FUSU5YWWF3SllNVXJJeThTamV3LVZwWHp2TmN0TkVwcV9JN19GVVpaRXI0c3hYYVNGZFZrckJ1T3RSeWgyakstQXVmSXpwcTZRX2NHajZ0dmZYel9sOU9FV1ZyWHo2eUZzUVdueXU0dXRxeHpWM3VwaDc5SG1fcnRUYzZXVGlmSmRZbnBraDM?oc=5",
-     "d": "2026-12-29"
-    },
-    {
      "t": "Nuovo sciopero dei treni in arrivo a gennaio: stop di 24 ore dopo le feste",
      "o": "NovaraToday",
      "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56b3Z5Tm1waHRiYVJfSk81WDZwOHNtcThzZlVwXzl6NkVCVHRuSmJEcHBPZGVTSTVzbm1TNkdNMUhRX1MtRVJtSS1iR3V3MjhVMUFfeV9qT2xFVFVBWE1qLWtFQVhjS19US05hSWt2cHRnUUZqeVZPRFVhS24?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "Sciopero metro Londra : gennaio sospeso, date di febbraio",
+     "o": "Pixidia",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83dlROaV9WWGxXS1F4aUY3dE1iQ29hU2pQaFV6UUd3azY5Z1pmMXhWYTdna21NQnc3YjZTcTVCOFlCRnh6UUMwVEdFRmZNRWVlTkhBM3diZm1hMlRtOVllU0NGTFUzRFlkQ2tqeFVibHA?oc=5",
      "d": "2026-12-27"
     }
    ],
    "terms": [
     [
-     "2027 stop",
+     "aerei",
      "temi"
     ],
     [
@@ -316943,7 +316937,7 @@
      "attori"
     ],
     [
-     "fasce garantite",
+     "date segnare",
      "temi"
     ],
     [
@@ -316951,7 +316945,7 @@
      "temi"
     ],
     [
-     "orari fasce",
+     "trasporti gennaio",
      "temi"
     ],
     [
@@ -316959,7 +316953,7 @@
      "temi"
     ]
    ],
-   "v": "e-2026-12-27-sciopero-treni-gennaio-2027-stop-nazionale-il-19-"
+   "v": "e-2026-12-27-scioperi-dei-trasporti-a-gennaio-2027-le-date-da-"
   },
   {
    "d": "2026-12-27",
@@ -316996,6 +316990,61 @@
     ]
    ],
    "v": "e-2026-12-27-sospeso-il-presidio-dei-lavoratori-adi"
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Lombardia",
+   "l": "Brescia",
+   "a": "da verificare",
+   "x": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah    ANSA",
+   "s": [
+    76,
+    442
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah",
+     "o": "ANSA",
+     "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeUhQbmE4bFJrRTZ6OUNZNUhQb2xnZXBGNUZqeWQzWlhjNVZvUmt5cUx1Vm84N2tENy14RFFlRFFPdkR2eE9Wem5uV21ObjhxMjNNcE1TTldaRmF6NjhhR1Y3WUdrSXowLTVqMk9KOTNXTFRjc3NDTHE3OHljUVprblBvRWR0NElHdXdtVm9DYnVpR2tWZWo2QUlBX3pSUFdvT1Z1UTZNTEhxX25vem8tbVhhT19tdlo5bzdpY0IxbU1xbzEyZHBLZDRISmZPSjhKOEkyRnhjZjJzVkZWc3dhZ1N4TmtrYmpSVVJMZzFZMEtyWTFrTjlwNkZNMEpQZ1o1d2lzREtaQXpoalE4RGfSAZMCQVVfeXFMUERRclJ6RURqWktGT2tyeWJDYzB3R0ZQejQ4NGVyRWg2c0VXSFB0OUtkb0NMY2tUam4ycURTNzdPRXpjSEFzVnEzcmYxYmJZZ2RieUZ0c3dUOFZ6dy1PYTMyWVAwWEVpYnJVaTlwdEthWmRyYkZiNldmNDVQNjRSX2l3V1BtUnl5MEpPcUduN2U5aXVWRkZSOTlvV05aX0xsRGh4RWRWaFFOWXg2R0hNNmxnem1SSHJSY1FreDFIMWRmbVJsZUpiOFI5dzhYUVFJdkJIdjItbGJxOVRsbU94a2VGV0NZUW5IZm9yd2tfV0ctN1h2aEwtdC1Bc2xlNGlRTGdRQlRaZXdiRUROV1Judm1mYWM?oc=5",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah",
+     "o": "Giornale di Brescia",
+     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTVRpa0wtdVVHNDAzeU9acGx4UjVXUkV3eHc4Y1FVRzM4cndJcGtxZEJDdzZWQmJPSU40aVlWMUI4VVVSNWsxWmlHTEo2cUlkSE5obXN5aGJ6SE85RFJKeURtdDRtSzlfdEp1cGhrVzBkMkxRNElyd0tWLU04TURZVDZTNDVlWGhhck1SMmx3UDlVdU1za3UyeVE0cHc1c29pcVhmQkJDbUFmaGVxTlBGYWthNlN1Ymx2ZjRpOGRLOGJMQUh6YmExaHh3VzVSX2M?oc=5",
+     "d": "2026-12-27"
+    }
+   ],
+   "terms": [
+    [
+     "beirut",
+     "temi"
+    ],
+    [
+     "fine",
+     "temi"
+    ],
+    [
+     "hezbollah",
+     "temi"
+    ],
+    [
+     "riprende",
+     "temi"
+    ],
+    [
+     "traffico aereo",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-27-riprende-il-traffico-aereo-a-beirut-dopo-la-fine-"
   },
   {
    "d": "2026-12-27",
@@ -317434,7 +317483,6 @@
    ],
    "o": "Al sit-in sigle della sinistra e del movimento studentesco",
    "s": [
-    14,
     22,
     29,
     32,
@@ -317513,18 +317561,6 @@
      "d": "2026-12-30"
     },
     {
-     "t": "Attacco Usa a Cuba, idranti alla manifestazione davanti alla caserma Ederle - RaiNews",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSXo2SlJnZGM2WWhuZ0daQm1HdGFGTDA3UnB4cDMzZ3dlN2dpemlSZnAxek9OM1FfM0c1aEVoRDRDM29DSEUtZ0NyVEVDYjJoSFNiSUk0ekR2Z2xNVDk3QXBjV2dkVEhKTURNZnpaUUJhYmc4VUd6UzFMZm1yTS1HVThmNzgzRjltRWpCajhXcS1jZHplcV9BMDZTbG1JbVZnUWl5RDdkRWVHV0kzMGVMX0M3VE9GeXA3LTc3ZWIwcVNUUElocUdJT0RkWFpjQldNMjVvRmtXVGJUMndQTi1ORWJLQ1F1dG1nQWk3NUpNZkFmOVVCZHlzcGN4bXFkUHRhM3RnU1YtdHhidw?oc=5",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Cuba, in Sud Africa proteste davanti all'ambasciata Usa: \"Giù le mani dall'isola\"",
-     "o": "Il Sole 24 Ore",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOclVCTDltNjhDdlBOWVlpTjVjN0ZEaFdMSVQ0VzhvZTRRb21RZ2RHOUx0NHFfWG5qYVJXdlJMc3dtVFh4bFNTa09QemZ2VUV0SWg5OXhORTBjYUgtb05oOWZteXRIZlg0NHFWaXgyTk9pTTlzblhsN2NzUkZvUk1uR3NpWmM3Skp6QlZwZHoteW1QNmJnQ1d1anJGd3VGZ0NTQ0tLbm1LZGNpLXZ2V0ZRTFJR?oc=5",
-     "d": "2026-12-30"
-    },
-    {
      "t": "Torino si mobilita per Cuba, presidio in piazza Castello",
      "o": "La Stampa",
      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ1B0RkJYeDEtYzlLaUJLaWg4U1hXbEw3dHN2UmlaOFRWMm1paXgzcjlUZGhZSUhaWVpCaVM5b05QNzlJYXBLWVFucjVlaXVHcjVCM1R5ZWxsLUJZOFYtTmlFZjVLZHItVWVqSEdUNDluNFJXWDg5YTZac0xFQVpVckcyQ2VtVGphZFU0TVVDbWptcW85T3hhMA?oc=5",
@@ -317561,22 +317597,20 @@
   },
   {
    "d": "2026-12-28",
-   "t": "Sciopero",
-   "h": "Costo della vita",
-   "r": "Toscana",
-   "l": "Firenze",
+   "t": "Corteo",
+   "h": "Diritti e libertà",
+   "r": "Lazio",
+   "l": "Roma",
    "a": "da verificare",
    "x": "Cuba sotto le bombe, Roma in corteo",
    "m": [
-    "carovita"
+    "da verificare"
    ],
    "o": "Cuba sotto le bombe, Roma in corteo    Pressenza - International Press Agency",
    "s": [
-    303,
     47,
     16,
     37,
-    14,
     61,
     17,
     49,
@@ -317585,7 +317619,6 @@
     58,
     65,
     53,
-    425,
     252
    ],
    "auto": true,
@@ -317645,12 +317678,6 @@
      "d": "2026-12-29"
     },
     {
-     "t": "Manifestanti anti-USA in corteo a Roma: Giù le mani da Cuba",
-     "o": "Il Sole 24 Ore",
-     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaWd3LV8yZUZTcjd5SzhIM1pycldMSkQyZllXZ09URlBERzRxaGd5S1hlUkZZS1l6azZOS2VYZEplRGQ0aWFVS2FCa21VRFVqMmJMRDcwaURKX1lFNVk1MTdyc191RTVEY3ZSenUyVDJpVnExV3BBNEdSSGxKOUNiRU45ZVZ4aHo3TDV5ci0ybzNrVlp6anFtWUdvX19XcUVZUjVzSA?oc=5",
-     "d": "2026-12-29"
-    },
-    {
      "t": "\"Giù le mani da Cuba\", l'Italia scende in piazza contro l'attacco degli Stati Uniti: manifestazioni da Nord a Sud",
      "o": "L'Espresso",
      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWFctVTh4Z1MzM3I3NXRvZjc2WWxZLTJwTWZsdjFXZXV3RHNZMWVnQTNiME5RTlVNdFpjU3FmaVc5MFcxbERsVEZZd3lfenhlV0JMQVV0RTR2V1dSTGU5aG1XaHVzV1VsTlBiazdFcnRleXljdnlYNWpZOVJFQjYwWk1CN0pTWFBzang0WXFqbVV5dTFzUmNrWUZSdUxQMlRJTWNUWHJPQQ?oc=5",
@@ -317679,18 +317706,6 @@
      "o": "alanews",
      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaVEzNEsyb29LLWo2cEstVllPWUxaYzRXaUJQOThacEFYdkRrbXA2V3hPSVN5d0FqTkNJMV81QkFFLUdPamlqRjBvSkduN2hlUF9HYjdUUlFNdjc1NHFfalNkSThMazgyci0tLVRDM0xQaDY1cm1leVp0V2JVTE16ZlRlRUxtZw?oc=5",
      "d": "2026-12-29"
-    },
-    {
-     "t": "Sciopero generale, in migliaia in corteo a Firenze: 'Contro guerra e carovita blocchiamo tutto'",
-     "o": "055 Firenze",
-     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYWlfazJQSi1BWEpOTFlxb1lqSnFaUXdwM0dpWGFWenpVU2Y3QmdUMlV3QWNuenlHYmwzOVp4MGwwNExQQ3I1SkFMNWlGMTJlbnRyRGI2SkdtaXBFbHBscXpxSmg5djhtRXV6Wk5lX1pSbThPRzg0ZFQxNVNwRWMxU2c4UzdMSzZKTWhQVmpxWU9tdE80ODlwTVJFWU5ZZm1UUzJiTTd1eExWTzJFYXdWLVZ2MlpMVTZWemhFTi1ELUtWZw?oc=5",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Protesta contro carovita e manovra, grande adesione allo sciopero a Reggio Calabria",
-     "o": "Telemia",
-     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ1p0UTBYWWJENE5RMmVjemxoSkg0VjRtVC1NY0JOU0hteFNvYXFSaTRhckpibWl1aEt4bVgtdGpiMjdZaURDX0ZnamdoaEtpcFBvWHNnc21RNW5pcHpLYWtIODU4dlEzTzMyS2h0bEZSalVCbnh2V1VqcFJOejR2clhMbkxYdXhOQlJaMWVuMGVBTDBPSVRaRDUzdWZFRmVTRDIweVQ2NndoQQ?oc=5",
-     "d": "2026-12-30"
     }
    ],
    "terms": [
@@ -317699,75 +317714,11 @@
      "temi"
     ],
     [
-     "carovita",
-     "temi"
-    ],
-    [
      "cuba",
      "temi"
     ]
    ],
    "v": "e-2026-12-28-cuba-sotto-le-bombe-roma-in-corteo"
-  },
-  {
-   "d": "2026-12-28",
-   "t": "Blocco",
-   "h": "Pace e riarmo",
-   "r": "Piemonte",
-   "l": "Torino",
-   "a": "da verificare",
-   "x": "“La gente spera in una svolta, ma ha paura della guerra”. Parla un italiano bloccato all’Avana",
-   "m": [
-    "guerra"
-   ],
-   "o": "“La gente spera in una svolta, ma ha paura della guerra”. Parla un italiano bloccato all’Avana    La Stampa",
-   "s": [
-    29
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "“La gente spera in una svolta, ma ha paura della guerra”. Parla un italiano bloccato all’Avana",
-     "o": "La Stampa",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNmViX2c5TnB0b1VEWFZIVi0ydlQ1S1V0c1VmZzc2ektOMDFSRTN5aU9pdmVVaWduV1F3eUhQMTdJSGVmX0pIQ1NqVFlPU3dTSXNrQ19tVk1Zc0ZtM2psVHNYcEF6YkZFRWFXVnljNnFoOGFuZ20zUHI0STBMWjlzUmpTM0tKaG9OZE5oM3FzaDV2emhaUXdFTzhLakVWNEhQVFhyU29qQVNMc0lHcUVyVUVn?oc=5",
-     "d": "2026-12-28"
-    }
-   ],
-   "terms": [
-    [
-     "all'avana",
-     "temi"
-    ],
-    [
-     "bloccato",
-     "temi"
-    ],
-    [
-     "gente",
-     "temi"
-    ],
-    [
-     "guerra",
-     "temi"
-    ],
-    [
-     "parla",
-     "temi"
-    ],
-    [
-     "paura",
-     "temi"
-    ],
-    [
-     "spera",
-     "temi"
-    ],
-    [
-     "svolta",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-28-la-gente-spera-in-una-svolta-ma-ha-paura-della-gu"
   },
   {
    "d": "2026-12-28",
@@ -318072,71 +318023,21 @@
   },
   {
    "d": "2026-12-28",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Aeroporto, protestano i movimenti a favore dello scalo",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Aeroporto, protestano i movimenti a favore dello scalo    RaiNews",
-   "s": [
-    53
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Aeroporto, protestano i movimenti a favore dello scalo",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMmJuT2llZ1FrU0NYaTlmb2ZZdk1PVXQ1UzhGUThJSXh5S0VOdlhuWkx4THZWZ0dLczVKWENfZ2toNU1OOHRqRlp2VHhzdFQ1VGswOXVOM0pVeEtMOWdYbnd4MnZPVWs4Wk1aUC02QTUwY1IxN1AycDFLX014bG5Ga0FXNU05RHdidEhyaFVGa1JDZ2lvWUltQWhIaXMxbnFkalNqUXI0ZlZVM1lnU1dPeFdkMzh4eTduRnBfSm1PeU9xdVMyS1lVWU15MkVRbkVYR21URGdXUy1fLVFRcmxfbFNaZzBiZHBfU3IxTDdfTGplakxNSUhHUmpzQmtlOE8z0gGGAkFVX3lxTE16N1ZRdzNhLUgzZkVLV1M1aHFJeGV4S3V4OC1IbUxMUndYR2lPWERKVzNqcjJCc1VVZFItOVhPLWk5VXNTQVNUZzNVQmg0YmJIX0RlakJYU09ZRWpDLVE4bmh6ZGo2aGh2X1c5LWdyQS1Ba1N0WmRfVmlWU0FYSFdJeUU4azBvdHM4UzFWd0VfQS15QU5CY1pfSEhiMVNFazl4S3NqcUxvRE8wY3g0eUlBNEg2dFRmVzJtQjc5WVBvZGVkUU5JTVNWWnlzalJEODBSNXVpWWlHM3E0SlMySnBXNjdZYUZ0WnlZb3RIV0V6T25VZ3IyQ2NaQmxPSWxzTVd2X0ptUkE?oc=5",
-     "d": "2026-12-28"
-    }
-   ],
-   "terms": [
-    [
-     "aeroporto",
-     "temi"
-    ],
-    [
-     "favore",
-     "temi"
-    ],
-    [
-     "protestano",
-     "temi"
-    ],
-    [
-     "scalo",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-28-aeroporto-protestano-i-movimenti-a-favore-dello-s"
-  },
-  {
-   "d": "2026-12-28",
    "t": "Sciopero",
    "h": "Scuola e università",
-   "r": "Emilia-Romagna",
-   "l": "Bologna",
+   "r": "Lazio",
+   "l": "Roma",
    "a": "studenti",
-   "x": "Omicidio Lethicia, centinaia al corteo di \"Non una di meno\"",
+   "x": "Sciopero generale, a Roma studenti contro guerra, riarmo e carovita - Il Tempo",
    "m": [
     "student",
     "scuola"
    ],
-   "o": "Omicidio Lethicia, centinaia al corteo di \"Non una di meno\"    RaiNews",
+   "o": "Sciopero generale, a Roma studenti contro guerra, riarmo e carovita - Il Tempo    Il Tempo",
    "s": [
-    303,
-    44,
-    41,
-    37,
     61,
-    455,
     190,
-    71,
-    53
+    425
    ],
    "auto": true,
    "news": [
@@ -318147,65 +318048,33 @@
      "d": "2026-12-28"
     },
     {
-     "t": "Sciopero generale e mobilitazione contro il riarmo, due cortei a Firenze. Cgil: 'In piazza 70mila persone'",
-     "o": "055 Firenze",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmIxTm5XaTU0b2ZzOElZY0VXLWZVUzV3eDF6UWZpM0VUZ2s4V2JUUXgtbi1PQmRPS2lLSkFuTEJqaHNxcVp0cEEyOFFrWVcyLWFsVFlUZkVMRm1renhFbEY1MGY3RkZCdUR1Yi1ieHQxakZhZlZ0WU92T2tCY2YzSDRaUmxXcTY1dzNxWTBfUEF3YzFhVzVqLU5NbDNoNURqOElFc3B0X3NTblR5SUV6NkJB?oc=5",
-     "d": "2026-12-29"
-    },
-    {
      "t": "\"No Meloni Day\", la protesta anche a Bari: corteo degli studenti contro guerra, carovita e Dl scuola",
      "o": "Quinto Potere",
      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPREY3NVFTcWItRGVYdkZQSEp2RENaNHNGUVBhb2FtdUJCZzlUT2NVeWE2ZVlvZkVnVUI0UWhhcWFOcjJkcUtJcEl5dHFrZ2xQaWliS1VQenRfUjB5ZnQ2ZjBvcUlTdk0zSURJWEFKMUpIY3ZoSE5OMUhhX2xUTlN5QUN6OG90VlhMc3V1aXg4TXZNT3k2TmZzME9IY09fU2szTXNERFI3bVVYSFJJV2hRVTFrbEF2dWFrcl81TVlONUZBUQ?oc=5",
      "d": "2026-12-29"
     },
     {
-     "t": "Il corteo per Lethicia, uccisa a Bologna: 300 persone in piazza Maggiore: “Un’altra sorella è stata ammazzata, siamo stanche”",
-     "o": "Il Resto del Carlino",
-     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUl9tOUJHQlVFYjhpdW90amFyM21TNllxZ2lHVDBZbkJQd3hsdFZ4OUdJYjAzMTJXN3VvTnEzZm5ET2l0VFI2SDd5UFJhcy1DYklld0Q0b2w1bnJDUWpWRzg5UWRyZUh1RHVUNjctTnJDZ0tzdXl3dFppZ25UNkkxbkZQOA?oc=5",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Lazio, la Curva Nord non si ferma: sciopero anche contro l'Inter e niente trasferta a Firenze",
-     "o": "Il Messaggero",
-     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV0RyYzhZVUJDTmJsbXJWLXg3ZFBLTG1HOEk4Y3RwbXZORm9NMkgxQmhzOGY3MHU2dGFZMUYxUGc2MDRaRmdramZpU2pZNU5icjB4TzNlMFlFYTJQbkw4SEhMVGFGVmQ0bDF1OXpETFJsdUVCcmlaek1tSHlhNGs5M1dZd0pTZ2dZcWYzdlFUZFlEakwzMlhqWTdZcFh5Y2VWOWfSAZ8BQVVfeXFMTTZVeHNMMklMVlE2U1JnR2Itc1lVWVZpZmZHMnAyVUQ2UTJTUDhoS2JfRzhRbGxJR0J3TFNPbVUwMkJ1aUdYSGV3ZF9NZ2dOVU4xR0Q1M3RqNUVyYlpodkdkY19DYUNUdXNFNUw2RmNyZXBxbVE1SUx2aEh4ZE1zZ3hYRF9XSHdVbWE3QU1jaWNNczkzaGFVQmh3aXZtMGJF?oc=5",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "A Bologna 300 persone al presidio di Non Una di Meno per Lethicia",
-     "o": "Il Mattino",
-     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMU1KNmpDZ1NuVmtqaFBLV05BZVk1UWQzUkZ4V0E3aVJzcGFqVTFkMlB0d1ZKd3JHbTdHOGp1MWF0NUM0NDloUktWbnFhWnpEeU44ZmgwYzJQRDVhOTJveXNmY2ZUYUluMUpVQmxoY0djdnZMQV93OXhxSlp0aEtQMFhodUotUXFZalhHdU55RXRJcHNpd0hKc3E3aHZZbTJHU2ZtZ0R6MzlERm1xR2JxUVB3NVMwRzVIRkZpb9IBswFBVV95cUxPOWMwa1V2REo3XzR4elVfdlV3Nk5SWktXUjh4UElseHRjbGZ6Q2VrWC1OaWp5eWxJTWZaMFhOZmJPM3dJSjUybV92UDYxWjFqYjhxdS1uZ091YlZsWHJLRV9iSUxHY1o4MlNtYmpjZmYxTXg0REhzUUFHbzh4d28yS0JndXdUZXI0Q2ZraW92bGhTZFd2NTdtMUdVTElueFpTYXRTX1Z1QWNjbUVpLU0xTFlKYw?oc=5",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Omicidio Lethicia, centinaia al corteo di \"Non una di meno\"",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOX3AxZUVpY1Zwck8yMXYydUw2SThkLV9udTBOR0FBVU9iaDZyelpQMmRuZmV4WWI1NlJLTlZhSUlTMTlwVmlXaVFPN0VtdDVSV2dYMHViRk45UW1IaVY4eHdzemdZQTNGN215bmVWUUw4eDVzVm5idUlJLWlTc0pfb3EtLWtESzdNXzFYR2tMczl6VGJ0Zzh6VzFSZHBDSFVBdHExYTZDSUJ2d25meUtMZVRKTUxqcllnaHlfRVh1Z1JkVzNUUkVCSV9PVnhxRUZGazAyNC16a0pDeWF0eWfSAeMBQVVfeXFMTTVoX2pDcEpOMWJRUjN0eUFhWHBVaGFIZXQzNVgzUnNnYlFRQmFuMUtxLWZvT0UxZ3pWOHQxV2gwNU5pZE41NHNhUzU5NWlSbTNtcktKQUFjQS1NT2hKdTJWaVRZRDljOEdONmphXzlvbEEybDBYVHpRS2xyMTJpSzNIajhWMUV5bURBQ3psS0pXM0J5X1ZXeC1tOUdjZEg1bnNTNHNWcl95a3Vvb3RqbEFIOW9BZF9yMm8zWGJDSDE0YmRhSktKX3BNRW53SGIzSFJ3WGJVZ1RmeGN2VEVIUTJHcXc?oc=5",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Bologna: dalle 18 presidio di Non Una di Meno “per Lethicia, Graziella, Fatima, Fatiha, per tuttx”",
-     "o": "Radio Onda d'Urto",
-     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQlFxcHdraFA2LUllbzE1cnMyM3ROODFTS0RqSjcwdGlSeWJnNUhXXzA3Sm8wOVlma3gwZmdtVEU0NUk5RG5WbFlfSXh5Y0VaV05ReENqZ0FQYm03LVJSZGRzbU1ON2ZwbE16dFF1cEpiT3BmXzllMDlLNDJSdXNxa2otNWtXNk9oMmV6QmtHVVRkd0hqQ3piSmFjVzU5NGUyRXY0aDFaN1ZOZFNyOVpaejYwS3pXTUF4QlZLdmIyV18ydldMYWR5c3Z2bk9aQQ?oc=5",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Centinaia di studenti in corteo lungo le strade di Avellino: «Non siamo in vacanza, chiediamo più diritti",
-     "o": "Orticalab",
-     "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZTBJc21KNVFjN1JKUTNIOVVpdlBRTWVfSUtGNVZxR3FJX2UtRVhEdldRU1JRNUtIZVlnTG1IWUtKZ0NlUTZRelFuZ1J5UURoQ19KNnNrUDZoY3pTd3lTQUo3NXdfVHVWZVo5MzJqM1JUVkZmenpyaEZVUkRVYW9OV1RYaGVwT1RlcWxoV05oUDhRbk5XblRIV1hsYzg4WkpVUDMzc2RLOTZGd2pKVTN4RzdDNnFoMEw3S2RfRktnWU16SnN4TmZfZUdGdTJObTNnYklmOGJSZ01vdkhDVWxiQTJ4VVNIRkZ0dkRnaG1TUDJkQ0xlZG9LblFjZU9BRXlzemRVcFA1bnZFdzhJSkdLQXFiWEpqcWJ1VXg0V2p3?oc=5",
+     "t": "Protesta contro carovita e manovra, grande adesione allo sciopero a Reggio Calabria",
+     "o": "Telemia",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ1p0UTBYWWJENE5RMmVjemxoSkg0VjRtVC1NY0JOU0hteFNvYXFSaTRhckpibWl1aEt4bVgtdGpiMjdZaURDX0ZnamdoaEtpcFBvWHNnc21RNW5pcHpLYWtIODU4dlEzTzMyS2h0bEZSalVCbnh2V1VqcFJOejR2clhMbkxYdXhOQlJaMWVuMGVBTDBPSVRaRDUzdWZFRmVTRDIweVQ2NndoQQ?oc=5",
      "d": "2026-12-30"
     }
    ],
    "terms": [
     [
-     "lethicia",
+     "guerra riarmo",
      "temi"
     ],
     [
-     "meno",
+     "riarmo carovita",
      "temi"
     ],
     [
-     "omicidio",
+     "roma studenti",
+     "temi"
+    ],
+    [
+     "sciopero generale",
      "temi"
     ],
     [
@@ -318217,11 +318086,11 @@
      "temi"
     ],
     [
-     "studenti",
-     "attori"
+     "tempo",
+     "temi"
     ]
    ],
-   "v": "e-2026-12-28-omicidio-lethicia-centinaia-al-corteo-di-non-una-"
+   "v": "e-2026-12-28-sciopero-generale-a-roma-studenti-contro-guerra-r"
   },
   {
    "d": "2026-12-28",
@@ -318345,6 +318214,12 @@
      "o": "Pixidia",
      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GN0UtcVhuakdIMHBoa2xZSVlReHJNUnRvNzZ4OFRIQkhNd0N2MlJuOGxvVDFPaEZxbllkWENRcURRbHBzb2hzQ2lCVUtDcEw3MnhkdUVRQ09HOGo0M0o0UmV4eHJqUi1DVTRFZlNVT01OZTRwMkdhQkNOZw?oc=5",
      "d": "2026-12-27"
+    },
+    {
+     "t": "Sciopero easyJet Portogallo: 30 dic-3 gen, voli protetti",
+     "o": "Pixidia",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vMkQyUDk2WFBqd0gwY0JhdTJucDByR09WaENiaE4xSDcyb2h5RUFYaEprbkQ2U2QtUWYxWTk4WjhodE9NZjZkWEtPTnpKMXZULU9xdHh0VGg4ZDh3bm9HOHN5RGdGT1hxajRLQ1g5Qko0bEU?oc=5",
+     "d": "2026-12-28"
     }
    ],
    "terms": [
@@ -318366,6 +318241,215 @@
     ]
    ],
    "v": "e-2026-12-28-sciopero-ryanair-portogallo-27-28-dicembre-2026-i"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Blocco",
+   "h": "Pace e riarmo",
+   "r": "Piemonte",
+   "l": "Torino",
+   "a": "da verificare",
+   "x": "“La gente spera in una svolta, ma ha paura della guerra”. Parla un italiano bloccato all’Avana",
+   "m": [
+    "guerra"
+   ],
+   "o": "“La gente spera in una svolta, ma ha paura della guerra”. Parla un italiano bloccato all’Avana    La Stampa",
+   "s": [
+    29
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "“La gente spera in una svolta, ma ha paura della guerra”. Parla un italiano bloccato all’Avana",
+     "o": "La Stampa",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNmViX2c5TnB0b1VEWFZIVi0ydlQ1S1V0c1VmZzc2ektOMDFSRTN5aU9pdmVVaWduV1F3eUhQMTdJSGVmX0pIQ1NqVFlPU3dTSXNrQ19tVk1Zc0ZtM2psVHNYcEF6YkZFRWFXVnljNnFoOGFuZ20zUHI0STBMWjlzUmpTM0tKaG9OZE5oM3FzaDV2emhaUXdFTzhLakVWNEhQVFhyU29qQVNMc0lHcUVyVUVn?oc=5",
+     "d": "2026-12-28"
+    }
+   ],
+   "terms": [
+    [
+     "all'avana",
+     "temi"
+    ],
+    [
+     "bloccato",
+     "temi"
+    ],
+    [
+     "gente",
+     "temi"
+    ],
+    [
+     "guerra",
+     "temi"
+    ],
+    [
+     "parla",
+     "temi"
+    ],
+    [
+     "paura",
+     "temi"
+    ],
+    [
+     "spera",
+     "temi"
+    ],
+    [
+     "svolta",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-28-la-gente-spera-in-una-svolta-ma-ha-paura-della-gu"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Aeroporto, protestano i movimenti a favore dello scalo",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Aeroporto, protestano i movimenti a favore dello scalo    RaiNews",
+   "s": [
+    53
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Aeroporto, protestano i movimenti a favore dello scalo",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMmJuT2llZ1FrU0NYaTlmb2ZZdk1PVXQ1UzhGUThJSXh5S0VOdlhuWkx4THZWZ0dLczVKWENfZ2toNU1OOHRqRlp2VHhzdFQ1VGswOXVOM0pVeEtMOWdYbnd4MnZPVWs4Wk1aUC02QTUwY1IxN1AycDFLX014bG5Ga0FXNU05RHdidEhyaFVGa1JDZ2lvWUltQWhIaXMxbnFkalNqUXI0ZlZVM1lnU1dPeFdkMzh4eTduRnBfSm1PeU9xdVMyS1lVWU15MkVRbkVYR21URGdXUy1fLVFRcmxfbFNaZzBiZHBfU3IxTDdfTGplakxNSUhHUmpzQmtlOE8z0gGGAkFVX3lxTE16N1ZRdzNhLUgzZkVLV1M1aHFJeGV4S3V4OC1IbUxMUndYR2lPWERKVzNqcjJCc1VVZFItOVhPLWk5VXNTQVNUZzNVQmg0YmJIX0RlakJYU09ZRWpDLVE4bmh6ZGo2aGh2X1c5LWdyQS1Ba1N0WmRfVmlWU0FYSFdJeUU4azBvdHM4UzFWd0VfQS15QU5CY1pfSEhiMVNFazl4S3NqcUxvRE8wY3g0eUlBNEg2dFRmVzJtQjc5WVBvZGVkUU5JTVNWWnlzalJEODBSNXVpWWlHM3E0SlMySnBXNjdZYUZ0WnlZb3RIV0V6T25VZ3IyQ2NaQmxPSWxzTVd2X0ptUkE?oc=5",
+     "d": "2026-12-28"
+    }
+   ],
+   "terms": [
+    [
+     "aeroporto",
+     "temi"
+    ],
+    [
+     "favore",
+     "temi"
+    ],
+    [
+     "protestano",
+     "temi"
+    ],
+    [
+     "scalo",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-28-aeroporto-protestano-i-movimenti-a-favore-dello-s"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Sciopero",
+   "h": "Scuola e università",
+   "r": "Emilia-Romagna",
+   "l": "Bologna",
+   "a": "studenti",
+   "x": "Omicidio Lethicia, centinaia al corteo di \"Non una di meno\"",
+   "m": [
+    "student",
+    "scuola"
+   ],
+   "o": "Omicidio Lethicia, centinaia al corteo di \"Non una di meno\"    RaiNews",
+   "s": [
+    37,
+    41,
+    44,
+    53,
+    61,
+    71,
+    190,
+    303,
+    455
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Sciopero generale, a Roma studenti contro guerra, riarmo e carovita - Il Tempo",
+     "o": "Il Tempo",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFJmNUJxNG5RVGdwRDhqby1fTEVub0p1VExEVFFGel9DaTNzaE5mZDhWNk9VYzQ2LVNldTlyTDZxemg3R2FISUw0Nl90cEVHakpLN2h1UkZTSnU2UVR6UWNkQTNCbmJXYUNWNU1LSUljUzgxdXpYZ0pVamRSaEVobVd6NkpBNnNaWk1qeHdRMWhjNEI0NklKTk51NGttMFNhOE13NW03aw?oc=5",
+     "d": "2026-12-28"
+    },
+    {
+     "t": "Sciopero generale e mobilitazione contro il riarmo, due cortei a Firenze. Cgil: 'In piazza 70mila persone'",
+     "o": "055 Firenze",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmIxTm5XaTU0b2ZzOElZY0VXLWZVUzV3eDF6UWZpM0VUZ2s4V2JUUXgtbi1PQmRPS2lLSkFuTEJqaHNxcVp0cEEyOFFrWVcyLWFsVFlUZkVMRm1renhFbEY1MGY3RkZCdUR1Yi1ieHQxakZhZlZ0WU92T2tCY2YzSDRaUmxXcTY1dzNxWTBfUEF3YzFhVzVqLU5NbDNoNURqOElFc3B0X3NTblR5SUV6NkJB?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "\"No Meloni Day\", la protesta anche a Bari: corteo degli studenti contro guerra, carovita e Dl scuola",
+     "o": "Quinto Potere",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPREY3NVFTcWItRGVYdkZQSEp2RENaNHNGUVBhb2FtdUJCZzlUT2NVeWE2ZVlvZkVnVUI0UWhhcWFOcjJkcUtJcEl5dHFrZ2xQaWliS1VQenRfUjB5ZnQ2ZjBvcUlTdk0zSURJWEFKMUpIY3ZoSE5OMUhhX2xUTlN5QUN6OG90VlhMc3V1aXg4TXZNT3k2TmZzME9IY09fU2szTXNERFI3bVVYSFJJV2hRVTFrbEF2dWFrcl81TVlONUZBUQ?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "Il corteo per Lethicia, uccisa a Bologna: 300 persone in piazza Maggiore: “Un’altra sorella è stata ammazzata, siamo stanche”",
+     "o": "Il Resto del Carlino",
+     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUl9tOUJHQlVFYjhpdW90amFyM21TNllxZ2lHVDBZbkJQd3hsdFZ4OUdJYjAzMTJXN3VvTnEzZm5ET2l0VFI2SDd5UFJhcy1DYklld0Q0b2w1bnJDUWpWRzg5UWRyZUh1RHVUNjctTnJDZ0tzdXl3dFppZ25UNkkxbkZQOA?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Lazio, la Curva Nord non si ferma: sciopero anche contro l'Inter e niente trasferta a Firenze",
+     "o": "Il Messaggero",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV0RyYzhZVUJDTmJsbXJWLXg3ZFBLTG1HOEk4Y3RwbXZORm9NMkgxQmhzOGY3MHU2dGFZMUYxUGc2MDRaRmdramZpU2pZNU5icjB4TzNlMFlFYTJQbkw4SEhMVGFGVmQ0bDF1OXpETFJsdUVCcmlaek1tSHlhNGs5M1dZd0pTZ2dZcWYzdlFUZFlEakwzMlhqWTdZcFh5Y2VWOWfSAZ8BQVVfeXFMTTZVeHNMMklMVlE2U1JnR2Itc1lVWVZpZmZHMnAyVUQ2UTJTUDhoS2JfRzhRbGxJR0J3TFNPbVUwMkJ1aUdYSGV3ZF9NZ2dOVU4xR0Q1M3RqNUVyYlpodkdkY19DYUNUdXNFNUw2RmNyZXBxbVE1SUx2aEh4ZE1zZ3hYRF9XSHdVbWE3QU1jaWNNczkzaGFVQmh3aXZtMGJF?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "A Bologna 300 persone al presidio di Non Una di Meno per Lethicia",
+     "o": "Il Mattino",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMU1KNmpDZ1NuVmtqaFBLV05BZVk1UWQzUkZ4V0E3aVJzcGFqVTFkMlB0d1ZKd3JHbTdHOGp1MWF0NUM0NDloUktWbnFhWnpEeU44ZmgwYzJQRDVhOTJveXNmY2ZUYUluMUpVQmxoY0djdnZMQV93OXhxSlp0aEtQMFhodUotUXFZalhHdU55RXRJcHNpd0hKc3E3aHZZbTJHU2ZtZ0R6MzlERm1xR2JxUVB3NVMwRzVIRkZpb9IBswFBVV95cUxPOWMwa1V2REo3XzR4elVfdlV3Nk5SWktXUjh4UElseHRjbGZ6Q2VrWC1OaWp5eWxJTWZaMFhOZmJPM3dJSjUybV92UDYxWjFqYjhxdS1uZ091YlZsWHJLRV9iSUxHY1o4MlNtYmpjZmYxTXg0REhzUUFHbzh4d28yS0JndXdUZXI0Q2ZraW92bGhTZFd2NTdtMUdVTElueFpTYXRTX1Z1QWNjbUVpLU0xTFlKYw?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Omicidio Lethicia, centinaia al corteo di \"Non una di meno\"",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOX3AxZUVpY1Zwck8yMXYydUw2SThkLV9udTBOR0FBVU9iaDZyelpQMmRuZmV4WWI1NlJLTlZhSUlTMTlwVmlXaVFPN0VtdDVSV2dYMHViRk45UW1IaVY4eHdzemdZQTNGN215bmVWUUw4eDVzVm5idUlJLWlTc0pfb3EtLWtESzdNXzFYR2tMczl6VGJ0Zzh6VzFSZHBDSFVBdHExYTZDSUJ2d25meUtMZVRKTUxqcllnaHlfRVh1Z1JkVzNUUkVCSV9PVnhxRUZGazAyNC16a0pDeWF0eWfSAeMBQVVfeXFMTTVoX2pDcEpOMWJRUjN0eUFhWHBVaGFIZXQzNVgzUnNnYlFRQmFuMUtxLWZvT0UxZ3pWOHQxV2gwNU5pZE41NHNhUzU5NWlSbTNtcktKQUFjQS1NT2hKdTJWaVRZRDljOEdONmphXzlvbEEybDBYVHpRS2xyMTJpSzNIajhWMUV5bURBQ3psS0pXM0J5X1ZXeC1tOUdjZEg1bnNTNHNWcl95a3Vvb3RqbEFIOW9BZF9yMm8zWGJDSDE0YmRhSktKX3BNRW53SGIzSFJ3WGJVZ1RmeGN2VEVIUTJHcXc?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Bologna: dalle 18 presidio di Non Una di Meno “per Lethicia, Graziella, Fatima, Fatiha, per tuttx”",
+     "o": "Radio Onda d'Urto",
+     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQlFxcHdraFA2LUllbzE1cnMyM3ROODFTS0RqSjcwdGlSeWJnNUhXXzA3Sm8wOVlma3gwZmdtVEU0NUk5RG5WbFlfSXh5Y0VaV05ReENqZ0FQYm03LVJSZGRzbU1ON2ZwbE16dFF1cEpiT3BmXzllMDlLNDJSdXNxa2otNWtXNk9oMmV6QmtHVVRkd0hqQ3piSmFjVzU5NGUyRXY0aDFaN1ZOZFNyOVpaejYwS3pXTUF4QlZLdmIyV18ydldMYWR5c3Z2bk9aQQ?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Centinaia di studenti in corteo lungo le strade di Avellino: «Non siamo in vacanza, chiediamo più diritti",
+     "o": "Orticalab",
+     "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZTBJc21KNVFjN1JKUTNIOVVpdlBRTWVfSUtGNVZxR3FJX2UtRVhEdldRU1JRNUtIZVlnTG1IWUtKZ0NlUTZRelFuZ1J5UURoQ19KNnNrUDZoY3pTd3lTQUo3NXdfVHVWZVo5MzJqM1JUVkZmenpyaEZVUkRVYW9OV1RYaGVwT1RlcWxoV05oUDhRbk5XblRIV1hsYzg4WkpVUDMzc2RLOTZGd2pKVTN4RzdDNnFoMEw3S2RfRktnWU16SnN4TmZfZUdGdTJObTNnYklmOGJSZ01vdkhDVWxiQTJ4VVNIRkZ0dkRnaG1TUDJkQ0xlZG9LblFjZU9BRXlzemRVcFA1bnZFdzhJSkdLQXFiWEpqcWJ1VXg0V2p3?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "terms": [
+    [
+     "meno",
+     "temi"
+    ],
+    [
+     "omicidio lethicia",
+     "temi"
+    ],
+    [
+     "scuola",
+     "temi"
+    ],
+    [
+     "student",
+     "temi"
+    ],
+    [
+     "studenti",
+     "attori"
+    ]
+   ],
+   "v": "e-2026-12-28-omicidio-lethicia-centinaia-al-corteo-di-non-una-"
   },
   {
    "d": "2026-12-28",
@@ -318406,76 +318490,6 @@
     ]
    ],
    "v": "e-2026-12-28-caro-gasolio-trattori-in-presidio-su-aurelia-e-pa"
-  },
-  {
-   "d": "2026-12-28",
-   "t": "Sciopero",
-   "h": "Pace e riarmo",
-   "r": "Toscana",
-   "l": "Firenze",
-   "a": "studenti",
-   "x": "Sciopero generale, a Roma studenti contro guerra, riarmo e carovita - Il Tempo",
-   "m": [
-    "guerra",
-    "riarmo"
-   ],
-   "o": "Sciopero generale, a Roma studenti contro guerra, riarmo e carovita - Il Tempo    Il Tempo",
-   "s": [
-    41,
-    61,
-    190,
-    303
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Sciopero generale, a Roma studenti contro guerra, riarmo e carovita - Il Tempo",
-     "o": "Il Tempo",
-     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFJmNUJxNG5RVGdwRDhqby1fTEVub0p1VExEVFFGel9DaTNzaE5mZDhWNk9VYzQ2LVNldTlyTDZxemg3R2FISUw0Nl90cEVHakpLN2h1UkZTSnU2UVR6UWNkQTNCbmJXYUNWNU1LSUljUzgxdXpYZ0pVamRSaEVobVd6NkpBNnNaWk1qeHdRMWhjNEI0NklKTk51NGttMFNhOE13NW03aw?oc=5",
-     "d": "2026-12-28"
-    },
-    {
-     "t": "Sciopero generale e mobilitazione contro il riarmo, due cortei a Firenze. Cgil: 'In piazza 70mila persone'",
-     "o": "055 Firenze",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmIxTm5XaTU0b2ZzOElZY0VXLWZVUzV3eDF6UWZpM0VUZ2s4V2JUUXgtbi1PQmRPS2lLSkFuTEJqaHNxcVp0cEEyOFFrWVcyLWFsVFlUZkVMRm1renhFbEY1MGY3RkZCdUR1Yi1ieHQxakZhZlZ0WU92T2tCY2YzSDRaUmxXcTY1dzNxWTBfUEF3YzFhVzVqLU5NbDNoNURqOElFc3B0X3NTblR5SUV6NkJB?oc=5",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "\"No Meloni Day\", la protesta anche a Bari: corteo degli studenti contro guerra, carovita e Dl scuola",
-     "o": "Quinto Potere",
-     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPREY3NVFTcWItRGVYdkZQSEp2RENaNHNGUVBhb2FtdUJCZzlUT2NVeWE2ZVlvZkVnVUI0UWhhcWFOcjJkcUtJcEl5dHFrZ2xQaWliS1VQenRfUjB5ZnQ2ZjBvcUlTdk0zSURJWEFKMUpIY3ZoSE5OMUhhX2xUTlN5QUN6OG90VlhMc3V1aXg4TXZNT3k2TmZzME9IY09fU2szTXNERFI3bVVYSFJJV2hRVTFrbEF2dWFrcl81TVlONUZBUQ?oc=5",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "Lazio, la Curva Nord non si ferma: sciopero anche contro l'Inter e niente trasferta a Firenze",
-     "o": "Il Messaggero",
-     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV0RyYzhZVUJDTmJsbXJWLXg3ZFBLTG1HOEk4Y3RwbXZORm9NMkgxQmhzOGY3MHU2dGFZMUYxUGc2MDRaRmdramZpU2pZNU5icjB4TzNlMFlFYTJQbkw4SEhMVGFGVmQ0bDF1OXpETFJsdUVCcmlaek1tSHlhNGs5M1dZd0pTZ2dZcWYzdlFUZFlEakwzMlhqWTdZcFh5Y2VWOWfSAZ8BQVVfeXFMTTZVeHNMMklMVlE2U1JnR2Itc1lVWVZpZmZHMnAyVUQ2UTJTUDhoS2JfRzhRbGxJR0J3TFNPbVUwMkJ1aUdYSGV3ZF9NZ2dOVU4xR0Q1M3RqNUVyYlpodkdkY19DYUNUdXNFNUw2RmNyZXBxbVE1SUx2aEh4ZE1zZ3hYRF9XSHdVbWE3QU1jaWNNczkzaGFVQmh3aXZtMGJF?oc=5",
-     "d": "2026-12-30"
-    }
-   ],
-   "terms": [
-    [
-     "guerra riarmo",
-     "temi"
-    ],
-    [
-     "riarmo carovita",
-     "temi"
-    ],
-    [
-     "roma studenti",
-     "temi"
-    ],
-    [
-     "sciopero generale",
-     "temi"
-    ],
-    [
-     "tempo",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-28-sciopero-generale-a-roma-studenti-contro-guerra-r"
   },
   {
    "d": "2026-12-28",
@@ -319274,7 +319288,8 @@
    ],
    "o": "Niente medico per le feste: \"Ambulanza senza presidio la salute è a rischio\"    Il Resto del Carlino",
    "s": [
-    37
+    37,
+    57
    ],
    "auto": true,
    "news": [
@@ -319282,6 +319297,12 @@
      "t": "Niente medico per le feste: \"Ambulanza senza presidio la salute è a rischio\"",
      "o": "Il Resto del Carlino",
      "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMnQ4bFVITDZfaFo0b05pUTY5SkI1MEF1UjU1R2N1THE1Z3FzbnZidnppQTJ2ZkFsSHN1cW1ZRnIyN0xwZ2pjeERKdGRoeHJxTzFsQzhfNXVjM0tCTnFxYzRhZWZnMERRQVdsZHdsZEl0ODFqMmpmUFlWNXZiNVhvdHhvS3V5dmNsWURv?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "Droni rudimentali ma l’isola fa paura. Il rischio Taiwan: “Presidio cinese”",
+     "o": "Il Giornale",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPem9vUzVVUWVpV1RXNEM1RUNCUXNqRHBKNGhVMGRIOW9DUkt5ODAycmJ3MnBBc29wQm1TOWx6cTBqWVpDV004STNPcExXTmt4VE5TY29YZTc3QlNMZ0pMLXpKa2NBdFkwUl96TmhESGtxM2hwVFZjdFpJQkR3ZmEwRlJEd1d2ZFgtdnNzRkhlaXNOTkdGcWZfTXZtM1RlNU5raTVFRzgyaGxrZUZtT0E?oc=5",
      "d": "2026-12-29"
     }
    ],
@@ -319501,8 +319522,10 @@
     91,
     99,
     130,
+    245,
     279,
     341,
+    826,
     896,
     1076,
     1083,
@@ -319541,6 +319564,12 @@
      "d": "2026-12-30"
     },
     {
+     "t": "Il 2027 inizia con lo sciopero del personale Amt: bus a rischio, orari e modalità",
+     "o": "GenovaToday",
+     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IZFJvZFZiUzZvYVVjSVFucEp3dXJTR2tzVFVFcFJ4YV82SXZHbjczQzRSTGxXSU0xSV9UT1ZPamdtanpYN21MdlZPSzZtQnBGUHhUc3Jnd2dndllIeDF4bkFSU2NkbHRtSzBPUHlabW5TbThxSTVqVGtmdw?oc=5",
+     "d": "2026-12-30"
+    },
+    {
      "t": "Sciopero trasporti Austria gennaio 2027: ÖBB, Vienna, Brennero e trasferte business",
      "o": "missionline",
      "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaG4yLUN6U21CR3NBSzJ4S2ZFRDlIWmc4Mk00allqNUFLRC11SHpnWHJMRTNjdUpyTUcyMHpNVDc5WDYtbHUxV1NIaHhuZ2JiRW9DSHVVczRoOVBiVnIydmJ6aXY2VDlOdWJjU2ZmbnNGQjY0TzNZV2lkZWVUMVNkSW54N0JRMnZFUG44VGJVSXI?oc=5",
@@ -319550,12 +319579,6 @@
      "t": "Sciopero trasporti Regno Unito gennaio 2027: metro Londra sospesa, treni e trasferte business",
      "o": "missionline",
      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNDRtR0N2STR3STR2WUdtX2NwcVZwYmluYjFpT09STEY1c3hoa1NzM1JacXAzT0FQSTk4VHMxXzB0T3FobHVmX3FHQzVqWGR3ckJyT2E5YzNnbUgxZWhRRGd1TFczZDRnQUdqWDc4aTl0M3lwMmdIeVMwTEItZE9pdWNBdENEN3JmVjdaaGtoaEp2QXRXVzhMYw?oc=5",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Il 2027 inizia con lo sciopero del personale Amt: bus a rischio, orari e modalità",
-     "o": "GenovaToday",
-     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IZFJvZFZiUzZvYVVjSVFucEp3dXJTR2tzVFVFcFJ4YV82SXZHbjczQzRSTGxXSU0xSV9UT1ZPamdtanpYN21MdlZPSzZtQnBGUHhUc3Jnd2dndllIeDF4bkFSU2NkbHRtSzBPUHlabW5TbThxSTVqVGtmdw?oc=5",
      "d": "2026-12-30"
     },
     {
@@ -319586,6 +319609,18 @@
      "t": "Sciopero dei trasporti dicembre 2026: calendario e orari città per città",
      "o": "Virgilio",
      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU0pudklNQmp2ZG1GdVAzX0U1QVdiSHVyNG93d3REbHJjeTFfbFF2V2RSTUNrLVhxSkJuWk9GcDloTC1EcHZmTnR6Wlp3Z2xvR3JWYi1SaWNfR1RYQlppOXNvOUhOUnRWQUwwcWZqSmZUcmNIYUZZckRYZEE0bjVQMmZKWjFCU3dlMHBIcG81aE9UMjZaeG03QUdUeXplRG9RZWhjR0VHdEVTZkZY?oc=5",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "Scioperi dicembre 2026: il calendario delle proteste generali e nazionali tra trasporti, scuola e servizi",
+     "o": "LiveUniCT – Notizie su Catania e Università",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQckpaVTc5UENVcHlibE5XQ1gxaU9hMVR5VEJUUk5UWkxmSTEtM2g0cnViSzM5MkZhRDJ3NXFPd3htNlVVMGFqRjBVQl90NGRTdVZQVHl6Y2NqbWRSQnhzYkpvdkZoWEpCcEFOV2FmWjNqMnZiblZCeGJQQlBqNnVKMnJ2VkRWaHpwOFh2TTJrQ1loSXotUkYzU3Z0X2xvMUJSY3JfZXNrbUZwZzFtQVdLRXY0ZVhIYkp6LUVTTkdZRdIBxAFBVV95cUxQdy1lNk1FdlBLQjNVd3FwN1RCb1hlR3VxdUs5N3RMaE9tZWU1eFJuY3ZaRjRmOFZBOWx4VlFVOFF1Z3Q1MUVubFVSanFURnExdGlVdFo4SU1nUjRaT01xSTlyYktxa0pGOFFITVZvWDZIT2E0a1hvd3VwcnplMFpCUDBOOEtvOThqRko2Y2RJVEFtdFZwMHl1c0dGMEZiVmFjblFkN09ROXVPSjhENWhhOXFlU1YxaWxabFBYejJtcV9oNUdU?oc=5",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "Sciopero treni CP Portogallo 31 dicembre 2026: cosa circola",
+     "o": "Pixidia",
+     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wSGthNDRFcDRKbHhEbVNCWXREczhJa2dOd2ljMnQyY05JTWlLWV9memgwTUhWQkN4WWtaSHhnNHRMU1RZYnNpUUhjVGZqS2wzdGJHLVRURWZlU1pfbVRUWVZMNjdKTnFVSzNzVTJCV3A3VFJHU0xGSA?oc=5",
      "d": "2026-12-31"
     },
     {
@@ -319648,46 +319683,6 @@
    "r": "Toscana",
    "l": "Firenze",
    "a": "da verificare",
-   "x": "Presidio e corteo di solidarietà: \"Ci hanno aiutati durante il Covid. L’imperialismo viola il diritto\"",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Presidio e corteo di solidarietà: \"Ci hanno aiutati durante il Covid. L’imperialismo viola il diritto\"    La Nazione",
-   "s": [
-    38
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Presidio e corteo di solidarietà: \"Ci hanno aiutati durante il Covid. L’imperialismo viola il diritto\"",
-     "o": "La Nazione",
-     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVRPSFhBZzJPbm05dndZQmVNbWZHTXNFQk56NUJnSjh0dU9LMFJVRkNIZmh6OFlUcFdyc20wcXZiYkFFYjBZeUkwVGd3cmtqRm1YMGRkRjlram9uWGJiTjN4MEZ1dmluXzBFQi1iekNWSC15MlJLRWR6c3RQeWd4dTJmYzh5NE1Dd0hscg?oc=5",
-     "d": "2026-12-29"
-    }
-   ],
-   "terms": [
-    [
-     "diritto",
-     "temi"
-    ],
-    [
-     "solidarietà",
-     "temi"
-    ],
-    [
-     "viola",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-29-presidio-e-corteo-di-solidariet-ci-hanno-aiutati-"
-  },
-  {
-   "d": "2026-12-29",
-   "t": "Corteo",
-   "h": "Diritti e libertà",
-   "r": "Toscana",
-   "l": "Firenze",
-   "a": "da verificare",
    "x": "In trecento scendono in piazza. Ma scoppia la lite sul corteo. Manifestanti divisi a metà",
    "m": [
     "da verificare"
@@ -319736,6 +319731,46 @@
     ]
    ],
    "v": "e-2026-12-29-in-trecento-scendono-in-piazza-ma-scoppia-la-lite"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Corteo",
+   "h": "Diritti e libertà",
+   "r": "Toscana",
+   "l": "Firenze",
+   "a": "da verificare",
+   "x": "Presidio e corteo di solidarietà: \"Ci hanno aiutati durante il Covid. L’imperialismo viola il diritto\"",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Presidio e corteo di solidarietà: \"Ci hanno aiutati durante il Covid. L’imperialismo viola il diritto\"    La Nazione",
+   "s": [
+    38
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Presidio e corteo di solidarietà: \"Ci hanno aiutati durante il Covid. L’imperialismo viola il diritto\"",
+     "o": "La Nazione",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVRPSFhBZzJPbm05dndZQmVNbWZHTXNFQk56NUJnSjh0dU9LMFJVRkNIZmh6OFlUcFdyc20wcXZiYkFFYjBZeUkwVGd3cmtqRm1YMGRkRjlram9uWGJiTjN4MEZ1dmluXzBFQi1iekNWSC15MlJLRWR6c3RQeWd4dTJmYzh5NE1Dd0hscg?oc=5",
+     "d": "2026-12-29"
+    }
+   ],
+   "terms": [
+    [
+     "diritto",
+     "temi"
+    ],
+    [
+     "solidarietà",
+     "temi"
+    ],
+    [
+     "viola",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-29-presidio-e-corteo-di-solidariet-ci-hanno-aiutati-"
   },
   {
    "d": "2026-12-29",
@@ -321323,46 +321358,6 @@
   {
    "d": "2026-12-30",
    "t": "Manifestazione",
-   "h": "Migrazioni e accoglienza",
-   "r": "Piemonte",
-   "l": "Torino",
-   "a": "da verificare",
-   "x": "Cpr, la protesta contro il nuovo appalto: “Fermate il bando, non le persone”",
-   "m": [
-    "cpr"
-   ],
-   "o": "Cpr, la protesta contro il nuovo appalto: “Fermate il bando, non le persone”    La Stampa",
-   "s": [
-    29
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Cpr, la protesta contro il nuovo appalto: “Fermate il bando, non le persone”",
-     "o": "La Stampa",
-     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNjJuM0F3enRUVVpNRmVVYS10aWNiOXA3VHpqbjFvUlVuUWFnZUpDTGtqQUFSN1B1R3hHLTc4Yll2UTNIZEhraUktWEdXUElBU29WV21PZEtnNDVHVGJ5cG1Fd0VEVnhOWG9XV0NhSWlieEVLV1k4NFk5dnZXSTVDa0E2V25EM2lkVW4tN1c4cHNwdzBjRmYzdjJTamUtUThQYmFzVkhBUW5MTmhaZ1M5S0R1Z1M0S2RtWFduYmFoQ054ZHhYU0pz?oc=5",
-     "d": "2026-12-30"
-    }
-   ],
-   "terms": [
-    [
-     "appalto",
-     "temi"
-    ],
-    [
-     "bando",
-     "temi"
-    ],
-    [
-     "fermate",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-30-cpr-la-protesta-contro-il-nuovo-appalto-fermate-i"
-  },
-  {
-   "d": "2026-12-30",
-   "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Piemonte",
    "l": "Torino",
@@ -321403,6 +321398,46 @@
     ]
    ],
    "v": "e-2026-12-30-direttore-d-orchestra-russo-al-capodanno-di-vienn"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Manifestazione",
+   "h": "Migrazioni e accoglienza",
+   "r": "Piemonte",
+   "l": "Torino",
+   "a": "da verificare",
+   "x": "Cpr, la protesta contro il nuovo appalto: “Fermate il bando, non le persone”",
+   "m": [
+    "cpr"
+   ],
+   "o": "Cpr, la protesta contro il nuovo appalto: “Fermate il bando, non le persone”    La Stampa",
+   "s": [
+    29
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Cpr, la protesta contro il nuovo appalto: “Fermate il bando, non le persone”",
+     "o": "La Stampa",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNjJuM0F3enRUVVpNRmVVYS10aWNiOXA3VHpqbjFvUlVuUWFnZUpDTGtqQUFSN1B1R3hHLTc4Yll2UTNIZEhraUktWEdXUElBU29WV21PZEtnNDVHVGJ5cG1Fd0VEVnhOWG9XV0NhSWlieEVLV1k4NFk5dnZXSTVDa0E2V25EM2lkVW4tN1c4cHNwdzBjRmYzdjJTamUtUThQYmFzVkhBUW5MTmhaZ1M5S0R1Z1M0S2RtWFduYmFoQ054ZHhYU0pz?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "terms": [
+    [
+     "appalto",
+     "temi"
+    ],
+    [
+     "bando",
+     "temi"
+    ],
+    [
+     "fermate",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-30-cpr-la-protesta-contro-il-nuovo-appalto-fermate-i"
   },
   {
    "d": "2026-12-30",
@@ -321697,46 +321732,102 @@
   },
   {
    "d": "2026-12-30",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
+   "t": "Corteo",
+   "h": "Scuola e università",
    "r": "Emilia-Romagna",
    "l": "Bologna",
-   "a": "da verificare",
-   "x": "Bologna, in 300 al presidio di Non Una di Meno per Lethicia",
+   "a": "studenti",
+   "x": "Omicidio Lethicia, centinaia al corteo di \"Non una di meno\"",
    "m": [
-    "da verificare"
+    "student"
    ],
-   "o": "Bologna, in 300 al presidio di Non Una di Meno per Lethicia    Sky TG24",
+   "o": "Omicidio Lethicia, centinaia al corteo di \"Non una di meno\"    RaiNews",
    "s": [
+    9,
     37,
-    9
+    41,
+    44,
+    53,
+    54,
+    71,
+    455
    ],
    "auto": true,
    "news": [
     {
-     "t": "'Non una di meno' in presidio, al portico dei Servi suonano le chiavi per ricordare Lethicia",
+     "t": "Il corteo per Lethicia, uccisa a Bologna: 300 persone in piazza Maggiore: “Un’altra sorella è stata ammazzata, siamo stanche”",
      "o": "Il Resto del Carlino",
-     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeGQtUTRCZGQ3VV92T3ptanpZdG9VZlZSSy10M29ENmYydUJxaVhqV25oWGE0elFsNnRXZkRZRkJYeThQZ011bGJmMkVYbXBQaFphZjByajdvR2dvc3NoYVdOaHpZM3l0bE9RWU1Ia0lYN0UzYi03Si1kS2ExUVVsQlQzT1lTemNYZHY5U1M2dTM4elNrN2dqYjl4bk5HYUxmMU5oRGd3UHIxWlZnRVhNOHFSaERsSjVUdzExa2RMS1M3LVdBT1Z2WmRMZEcwdVpoTlVn?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUl9tOUJHQlVFYjhpdW90amFyM21TNllxZ2lHVDBZbkJQd3hsdFZ4OUdJYjAzMTJXN3VvTnEzZm5ET2l0VFI2SDd5UFJhcy1DYklld0Q0b2w1bnJDUWpWRzg5UWRyZUh1RHVUNjctTnJDZ0tzdXl3dFppZ25UNkkxbkZQOA?oc=5",
      "d": "2026-12-30"
+    },
+    {
+     "t": "A Bologna 300 persone al presidio di Non Una di Meno per Lethicia",
+     "o": "Il Mattino",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMU1KNmpDZ1NuVmtqaFBLV05BZVk1UWQzUkZ4V0E3aVJzcGFqVTFkMlB0d1ZKd3JHbTdHOGp1MWF0NUM0NDloUktWbnFhWnpEeU44ZmgwYzJQRDVhOTJveXNmY2ZUYUluMUpVQmxoY0djdnZMQV93OXhxSlp0aEtQMFhodUotUXFZalhHdU55RXRJcHNpd0hKc3E3aHZZbTJHU2ZtZ0R6MzlERm1xR2JxUVB3NVMwRzVIRkZpb9IBswFBVV95cUxPOWMwa1V2REo3XzR4elVfdlV3Nk5SWktXUjh4UElseHRjbGZ6Q2VrWC1OaWp5eWxJTWZaMFhOZmJPM3dJSjUybV92UDYxWjFqYjhxdS1uZ091YlZsWHJLRV9iSUxHY1o4MlNtYmpjZmYxTXg0REhzUUFHbzh4d28yS0JndXdUZXI0Q2ZraW92bGhTZFd2NTdtMUdVTElueFpTYXRTX1Z1QWNjbUVpLU0xTFlKYw?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Omicidio Lethicia, centinaia al corteo di \"Non una di meno\"",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOX3AxZUVpY1Zwck8yMXYydUw2SThkLV9udTBOR0FBVU9iaDZyelpQMmRuZmV4WWI1NlJLTlZhSUlTMTlwVmlXaVFPN0VtdDVSV2dYMHViRk45UW1IaVY4eHdzemdZQTNGN215bmVWUUw4eDVzVm5idUlJLWlTc0pfb3EtLWtESzdNXzFYR2tMczl6VGJ0Zzh6VzFSZHBDSFVBdHExYTZDSUJ2d25meUtMZVRKTUxqcllnaHlfRVh1Z1JkVzNUUkVCSV9PVnhxRUZGazAyNC16a0pDeWF0eWfSAeMBQVVfeXFMTTVoX2pDcEpOMWJRUjN0eUFhWHBVaGFIZXQzNVgzUnNnYlFRQmFuMUtxLWZvT0UxZ3pWOHQxV2gwNU5pZE41NHNhUzU5NWlSbTNtcktKQUFjQS1NT2hKdTJWaVRZRDljOEdONmphXzlvbEEybDBYVHpRS2xyMTJpSzNIajhWMUV5bURBQ3psS0pXM0J5X1ZXeC1tOUdjZEg1bnNTNHNWcl95a3Vvb3RqbEFIOW9BZF9yMm8zWGJDSDE0YmRhSktKX3BNRW53SGIzSFJ3WGJVZ1RmeGN2VEVIUTJHcXc?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Bologna: dalle 18 presidio di Non Una di Meno “per Lethicia, Graziella, Fatima, Fatiha, per tuttx”",
+     "o": "Radio Onda d'Urto",
+     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQlFxcHdraFA2LUllbzE1cnMyM3ROODFTS0RqSjcwdGlSeWJnNUhXXzA3Sm8wOVlma3gwZmdtVEU0NUk5RG5WbFlfSXh5Y0VaV05ReENqZ0FQYm03LVJSZGRzbU1ON2ZwbE16dFF1cEpiT3BmXzllMDlLNDJSdXNxa2otNWtXNk9oMmV6QmtHVVRkd0hqQ3piSmFjVzU5NGUyRXY0aDFaN1ZOZFNyOVpaejYwS3pXTUF4QlZLdmIyV18ydldMYWR5c3Z2bk9aQQ?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Centinaia di studenti in corteo lungo le strade di Avellino: «Non siamo in vacanza, chiediamo più diritti",
+     "o": "Orticalab",
+     "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZTBJc21KNVFjN1JKUTNIOVVpdlBRTWVfSUtGNVZxR3FJX2UtRVhEdldRU1JRNUtIZVlnTG1IWUtKZ0NlUTZRelFuZ1J5UURoQ19KNnNrUDZoY3pTd3lTQUo3NXdfVHVWZVo5MzJqM1JUVkZmenpyaEZVUkRVYW9OV1RYaGVwT1RlcWxoV05oUDhRbk5XblRIV1hsYzg4WkpVUDMzc2RLOTZGd2pKVTN4RzdDNnFoMEw3S2RfRktnWU16SnN4TmZfZUdGdTJObTNnYklmOGJSZ01vdkhDVWxiQTJ4VVNIRkZ0dkRnaG1TUDJkQ0xlZG9LblFjZU9BRXlzemRVcFA1bnZFdzhJSkdLQXFiWEpqcWJ1VXg0V2p3?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Bologna, presidio in ricordo della morte di Lethicia Willians",
+     "o": "Tgcom24",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaTYzVVRBbmtfOHoxMFFsYTBHNE5iR3M0WWZNUnVKZXppV3hmekVWcGlNaXd4ZU1jVXdoYnR1SDVQUDMza01DWkFJSy1NbHdUY015UlBmZnVNLTZudUNRX0FmMEJDWG5hY1pBa1JMR3ZfQTNQaVAtOEw2SEpQWUVkY2o0andGa29iS3Ezak04LVAtdGdnbHpFUmp6STBZdzE3NjZMUklwVVVnRlR0NXMzdlN1TXlBUy1QY1BVRnB5bmZTMENieWx6NdIBb0FVX3lxTE9LaGZJRWVUdmJhSEIzWVpwVE5kdWtUbVJvQjZPdnVrYlNuTjI1WnpYTDg5eExCNmh4YVZKWFNKa3d4Q19lTU0wNXJNQWJObk4wanFuMGdHeWFDQXJLck8tWEVTTXVZV09DX3UyYkVfYw?oc=5",
+     "d": "2026-12-31"
     },
     {
      "t": "Bologna, in 300 al presidio di Non Una di Meno per Lethicia",
      "o": "Sky TG24",
      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbm5NRWI3Q0xZeWZjZEk0Uk1ZTlk0aTlnVGZGWVl1b085UlhrYVdhWTNQemNxMGEtc1lNM0dyYl9OLXlSY0Z1bHh4LWhTNmhaTW5qMEVDMmlmdTNYV0sxcm9yLWFtWVJQeG0tMmo3Y3lwc1d2eDFISk1mSVRPZF9nWVJPU2tKWGxsWGsyTzlsSjl1aHJPVWNERGxUUGVpTzl3YXRRd05TcjFEMkZEX3NkUg?oc=5",
      "d": "2026-12-31"
+    },
+    {
+     "t": "Violenza sulle donne, presidio rumoroso di 'Non una di meno' in piazza Pia a Roma",
+     "o": "Il Messaggero",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU3luU1Q0VjVrMTd2bTNBNFNmblFHQktUVkFSVzVxRXB6ZFVqNEZkU0NXbDZwekMxS1dqUFVJZkNHWllEdG1qQ0RJSzROeHVrYk1nZnpqN2dVNDNJQlJUUVRxR2FVbHhyN0h6dGJERzg4cUNoMTNZQWNoNjBhVDVGOExkZzYxOFlvUUpYUWwtUC03TjIwX2dtLXowUHlSdGlZdGpWMVVPTUk3TGtXaXRNV01TZElzdlBrRURNZ3I2Zkl5SjVHSV9zRXVKV2J4bWVJVTdN?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "'Non una di meno' in presidio, al portico dei Servi suonano le chiavi per ricordare Lethicia",
+     "o": "Il Resto del Carlino",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeGQtUTRCZGQ3VV92T3ptanpZdG9VZlZSSy10M29ENmYydUJxaVhqV25oWGE0elFsNnRXZkRZRkJYeThQZ011bGJmMkVYbXBQaFphZjByajdvR2dvc3NoYVdOaHpZM3l0bE9RWU1Ia0lYN0UzYi03Si1kS2ExUVVsQlQzT1lTemNYZHY5U1M2dTM4elNrN2dqYjl4bk5HYUxmMU5oRGd3UHIxWlZnRVhNOHFSaERsSjVUdzExa2RMS1M3LVdBT1Z2WmRMZEcwdVpoTlVn?oc=5",
+     "d": "2026-12-30"
     }
    ],
    "terms": [
     [
-     "lethicia",
+     "meno",
      "temi"
     ],
     [
-     "meno",
+     "omicidio lethicia",
      "temi"
+    ],
+    [
+     "student",
+     "temi"
+    ],
+    [
+     "studenti",
+     "attori"
     ]
    ],
-   "v": "e-2026-12-30-bologna-in-300-al-presidio-di-non-una-di-meno-per"
+   "v": "e-2026-12-30-omicidio-lethicia-centinaia-al-corteo-di-non-una-"
   },
   {
    "d": "2026-12-30",
@@ -321984,8 +322075,7 @@
    "o": "Deruta, il Nido d'Argento compie 20 anni: un presidio di cura e socialità per gli anziani del territorio    Corriere dell’Umbria",
    "s": [
     39,
-    51,
-    108
+    51
    ],
    "auto": true,
    "news": [
@@ -321999,12 +322089,6 @@
      "t": "Emergenza dati e informatica forense: l’ecosistema di SISDE Srls, tra eccellenza storica nella Capitale e presidio tecnologico su tutto il territorio nazionale",
      "o": "Adnkronos",
      "u": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNak1WWEZVSnpDVkJDOVlKSzRadm9falNpTW15RHJjT0EwdE9fS3pKWS13N3hVMTJuMWUzOUJuZXNQMXlVNzJ3dFBLMDgxUTNHREo0UU5HMjBtOFZuTDFqNHZiVVdtcmRiamsyVEQwcFB0ajJHQ3hBU1lZMkUwakV6RjJPdEllWmhOUURXY2JnQjdLWkRKeHZMOHpFRWZYRm1tN3pzY3FaS2F4MmlpZDNscUhNN21MNzF1eGtnQWN2VjV2N2djSDM1X2pxRll2ODlRNkRiX2xpcmtqcjhtWnJoMURGR3BRaWhXd0ZPUzhvc0dtUXFsYUpkeGI2REFqUEpxU0MwTDNSbnpGNkJpU2xRS0dhMG15TDhvVXB6YW5sRkgtbnJPdEM5akRqWkFtMThUdDRvb0RZZ2IxZGNuWDFn?oc=5",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Sicurezza e legalità il Viminale fa sul serio In arrivo 10mila militari in tutta Italia a presidio del territorio",
-     "o": "Zazoom Social News",
-     "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcHZVbWJrZUd6czBwcVh3VUQ5U2hOYzZoTUFPejUxYjRtWUhVZXBsbTBFdVdhUXdkbS1TSFgtRHF1TERhaGhDYUJFbTVjUDNhbUNMT0QzejRSbWVDRzNTZGQtSTc5bXJHV1JWVUVfaUdNZE1tRlRrZ21hOFR1eFlaTGdKRmJieU94REtSOHhEdjgyS1RBTlRYZ05FRFozZU5mZTN2dlAzd2JXQVdJVlNsU2N3bWpkTjZmN0RRUnhTOUNTc0szSUw1WlkxMk9IZHFzc1JoTlluRHM0VEJGSDZPeldvbTFhUjdNS3pXTg?oc=5",
      "d": "2026-12-30"
     }
    ],
@@ -322030,16 +322114,16 @@
   },
   {
    "d": "2026-12-30",
-   "t": "Manifestazione",
+   "t": "Sciopero",
    "h": "Diritti e libertà",
    "r": "Toscana",
    "l": "Firenze",
    "a": "da verificare",
-   "x": "Lazio, il tifo organizzato diserta Firenze, la protesta continua con l'Inter. Appuntamento alla vigilia alla stazione Termini",
+   "x": "Lazio, la Curva Nord non si ferma: sciopero anche contro l'Inter e niente trasferta a Firenze",
    "m": [
     "da verificare"
    ],
-   "o": "Lazio, il tifo organizzato diserta Firenze, la protesta continua con l'Inter. Appuntamento alla vigilia alla stazione Termini    Il Messaggero",
+   "o": "Lazio, la Curva Nord non si ferma: sciopero anche contro l'Inter e niente trasferta a Firenze    Il Messaggero",
    "s": [
     41
    ],
@@ -322050,19 +322134,27 @@
      "o": "Il Messaggero",
      "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbUxEVlpxc3QxeThMOTlFX0U1VWxmcEdsV1o2YkU1LW1wcVVjaFFZNHhNelV2M21xVUJyR0J4aGROUlBEYnBXMVJWbXFUU1ZGdVdkZzh5cjBYMWJSQklsdHRnbzhkTEhGU1ZKbjROME9xOVpWS3ZtMWNwSmNVUnY0bVVrTFk5eGhLdlpOZlk1SUN0dk8yUTdLNkg3V0d2ZWFORVBrZE1aV29HUS1BTWppazR4YmxpV2ZQcUZEcE96Vlo1OVdKVFJ2bUdTS2F1SC1Zcm9PQ2x0NjdkVzQzbW9mX2t5cEtUNDhqcGtEbFdYNDZ6QdIB7gFBVV95cUxNczZaWEFaSVhuOEJPcXFXcTh6dXFiemQyNUJBUF85WFNRNlh3T2xKYy1lWWxEUjFzVEs1YkNfS19qbW1JRGFqVVl1MXRSNElNZ29PRm9QR1BxSXpnRWdyQ2JMcUdTOVB0dTlxZlZYcC1VNklCYzlOSjFtd3dxM2pQN3NhYUZHNHFqWW1qd1BfRlEwci1zaGp1QTlOUTNuZG5HLTBGSE51dkZrQUdCYkd6dUw3b194a2NtaGpnc18wOF9DVGxIcHhVU3F1aXVjMjhlMllMUEhHOF8yRE1tcE5kcm5KZWlDeWtBT3RrTWRn?oc=5",
      "d": "2026-12-30"
+    },
+    {
+     "t": "Lazio, la Curva Nord non si ferma: sciopero anche contro l'Inter e niente trasferta a Firenze",
+     "o": "Il Messaggero",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV0RyYzhZVUJDTmJsbXJWLXg3ZFBLTG1HOEk4Y3RwbXZORm9NMkgxQmhzOGY3MHU2dGFZMUYxUGc2MDRaRmdramZpU2pZNU5icjB4TzNlMFlFYTJQbkw4SEhMVGFGVmQ0bDF1OXpETFJsdUVCcmlaek1tSHlhNGs5M1dZd0pTZ2dZcWYzdlFUZFlEakwzMlhqWTdZcFh5Y2VWOWfSAZ8BQVVfeXFMTTZVeHNMMklMVlE2U1JnR2Itc1lVWVZpZmZHMnAyVUQ2UTJTUDhoS2JfRzhRbGxJR0J3TFNPbVUwMkJ1aUdYSGV3ZF9NZ2dOVU4xR0Q1M3RqNUVyYlpodkdkY19DYUNUdXNFNUw2RmNyZXBxbVE1SUx2aEh4ZE1zZ3hYRF9XSHdVbWE3QU1jaWNNczkzaGFVQmh3aXZtMGJF?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Lazio, un 2026 agrodolce: iniziato con la protesta del tifo e concluso con la squadra in vetta",
+     "o": "Il Messaggero",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjaHU1UVV1REZVa1liNEtmczczMnlHWldCMnZwWkNDNDE0VmZZWEJ4SWppZjAteXM4VlJycFdPeDV3LVg5czVsa0JaR3RTTTNobFJHZHpYQ1RHV2hqeWZJaURJeGNTS3AtNHJDeVJFWHk2QVRT0gFuQVVfeXFMUDgzSkw0WDlVcUVxRkF6MjVCdXo0SjlyUVFKNXhDSEJNTmMxbG1PTEJsanl3THJkeHNwS2tjQlM5VFJCTXI5b2gwNjlnbDNNUXdpa0dkcjJTNk8wT2dicEhhWVc5bmhadldlTEdWSFE?oc=5",
+     "d": "2027-01-01"
     }
    ],
    "terms": [
     [
-     "appuntamento",
+     "curva",
      "temi"
     ],
     [
-     "continua",
-     "temi"
-    ],
-    [
-     "diserta",
+     "ferma",
      "temi"
     ],
     [
@@ -322070,19 +322162,15 @@
      "temi"
     ],
     [
-     "organizzato",
+     "niente",
      "temi"
     ],
     [
-     "stazione termini",
-     "temi"
-    ],
-    [
-     "vigilia",
+     "nord",
      "temi"
     ]
    ],
-   "v": "e-2026-12-30-lazio-il-tifo-organizzato-diserta-firenze-la-prot"
+   "v": "e-2026-12-30-lazio-la-curva-nord-non-si-ferma-sciopero-anche-c"
   },
   {
    "d": "2026-12-30",
@@ -322293,50 +322381,6 @@
   },
   {
    "d": "2026-12-30",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Capodanno, maxi mobilitazione della Municipale nella Capitale",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Capodanno, maxi mobilitazione della Municipale nella Capitale    RaiNews",
-   "s": [
-    53
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Capodanno, maxi mobilitazione della Municipale nella Capitale",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQXhnTjFaZU5ESEFfUHFjTVNaUmJDNUV5eV8tcXdESlRVSjJ5RFVNQV9yMi1wSmVKMVFHWU1nQ2tnTXlWNmdnVFVVVURNblhHU1ZoTFpobkJFaVFiLWpGOHhZWnVTcXpGRng1YmhSTnZEVjhqallJWEFnbHRVU01TSk50Ylk5dnVWZi1mMDFjcFZ1VElkcXpESTNrUDRlVzRLUm4zTFQ1VW11Y3pWalA5NHhFS0YtOXhGOGg1X0NiUnpJbDIxUUVYRldrQV9ISXR5dWVOMF9yUEZTSnBpZW44SERCZGtaY2PSAewBQVVfeXFMTzAtNnVFWDFUM0RLNnV2cDg0Q1pnX3hZU0ZIUTQ5M2tqZFFVTGdVT3pWWlpIWkFRbUxqenVTQWpiQkozazBWSWhEc1JlVk9kVVJYeHp5Q1NhV3ZTc2FKSFNWRWRHb1JSYWhWS3ZuOWdKODNqcHZMNWluUEJ3Yk41Q2xZMzZ6dzhNNzd2dEpOUWs5dFprRVlQOHpVMDhlTUlwUzdldG96TmVKOTZfZjIxUkJDbDVvR005TXRfeEVmU2dNM0hTakxmLVhranhWSTAwWTJOemc2b0NVWXF5Und3bGxyck1iRWp1WkdGZHU?oc=5",
-     "d": "2026-12-30"
-    }
-   ],
-   "terms": [
-    [
-     "capitale",
-     "temi"
-    ],
-    [
-     "capodanno",
-     "temi"
-    ],
-    [
-     "maxi",
-     "temi"
-    ],
-    [
-     "municipale",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-30-capodanno-maxi-mobilitazione-della-municipale-nel"
-  },
-  {
-   "d": "2026-12-30",
    "t": "Blocco",
    "h": "Pace e riarmo",
    "r": "Nazionale",
@@ -322471,66 +322515,6 @@
   },
   {
    "d": "2026-12-30",
-   "t": "Manifestazione",
-   "h": "Scuola e università",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "studenti",
-   "x": "Lezioni solo online: l’Iran ha paura degli studenti, a un anno dalle proteste",
-   "m": [
-    "student"
-   ],
-   "o": "Lezioni solo online: l’Iran ha paura degli studenti, a un anno dalle proteste    Il Sole 24 ORE",
-   "s": [
-    14
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Lezioni solo online: l’Iran ha paura degli studenti, a un anno dalle proteste",
-     "o": "Il Sole 24 Ore",
-     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZnZ0cExCdUE3WVlSS1F0X3M3NmJGekdva1JTM2Rick52Z1daM2NvX3p2Ym8xZFBQVnNtSVFVS0FJeXFjNmd5azFPZVJYSTZQY1BFeW1nZFRVMmFjQkxQWFlGQTRYSEtZS0V6Wnp4ekl0R1dpZDRZWm5ucTVFb09mWGpLMXZ4NVVuUnNpNUlrdWo1MDdzem9aanFDR0FTbDRmajRCZQ?oc=5",
-     "d": "2026-12-30"
-    }
-   ],
-   "terms": [
-    [
-     "l'iran",
-     "temi"
-    ],
-    [
-     "lezioni",
-     "temi"
-    ],
-    [
-     "online",
-     "temi"
-    ],
-    [
-     "paura",
-     "temi"
-    ],
-    [
-     "proteste",
-     "temi"
-    ],
-    [
-     "solo",
-     "temi"
-    ],
-    [
-     "student",
-     "temi"
-    ],
-    [
-     "studenti",
-     "attori"
-    ]
-   ],
-   "v": "e-2026-12-30-lezioni-solo-online-l-iran-ha-paura-degli-student"
-  },
-  {
-   "d": "2026-12-30",
    "t": "Corteo",
    "h": "Diritti e libertà",
    "r": "Nazionale",
@@ -322631,16 +322615,17 @@
   {
    "d": "2026-12-30",
    "t": "Manifestazione",
-   "h": "Diritti e libertà",
+   "h": "Lavoro",
    "r": "Piemonte",
    "l": "Torino",
    "a": "da verificare",
-   "x": "Torino Mirafiori: capodanno in presidio per 330 interinali non ancora confermati da Stellantis",
+   "x": "Stellantis, presidio degli operai a Mirafiori nella notte di Capodanno · Video",
    "m": [
-    "da verificare"
+    "operai"
    ],
-   "o": "Torino Mirafiori: capodanno in presidio per 330 interinali non ancora confermati da Stellantis    Radio Onda d`Urto",
+   "o": "Stellantis, presidio degli operai a Mirafiori nella notte di Capodanno · Video    Quotidiano Nazionale",
    "s": [
+    11,
     71
    ],
    "auto": true,
@@ -322650,6 +322635,12 @@
      "o": "Radio Onda d'Urto",
      "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONlZoUGlCSTNqTnRBaWNpbF9LVmdCMXRZQ05OZm9jMEpKM0pMSFk3VnNUQ1FoMVhta3dBU1NPZUdROUFQRy1JYVM3bk1WQVR3YTFxZlN3dWpUNVM2OG9XRU05WUF5ZnVjdU5DUnd4b2Y3VU42VGFodG9xMVVMVTZqNUZONzVHVW5fZXhSQjBNeGJyZXFFWE9ORWQ2STJ5Y0JDSjBBM0VBNzhYYWNEa2dXUEw3OTNzS1RSWUhwLS1OMENJTmExX3B1ejNEcnctNTRq?oc=5",
      "d": "2026-12-30"
+    },
+    {
+     "t": "Stellantis, presidio degli operai a Mirafiori nella notte di Capodanno · Video",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd01UM21Bb2E5eEJGR0Nhc1YxdGVfWWpHdkhqelhpYkJDMHFtTVZGbWhtVGI3ZTEycktlUTVoNnlaWVVoSUpwTkdyOVFzNmNjNkxtbm43YWE1QlN6VVJhYWlqYzFlUXdfTnMzenhyWGtBcThQcE43M3BHZVhWQWc2NjViajZITnRmOVRKSlFzczA0d2xjSFRteVpDcVBkdHNjYkJfQWx2X18zNU43YTJ2TEhzaDZxOEt6X0Fv?oc=5",
+     "d": "2027-01-01"
     }
    ],
    "terms": [
@@ -322658,23 +322649,154 @@
      "temi"
     ],
     [
-     "confermati",
-     "temi"
-    ],
-    [
-     "interinali",
-     "temi"
-    ],
-    [
-     "mirafiori",
+     "operai mirafiori",
      "temi"
     ],
     [
      "stellantis",
      "temi"
+    ],
+    [
+     "video",
+     "temi"
     ]
    ],
-   "v": "e-2026-12-30-torino-mirafiori-capodanno-in-presidio-per-330-in"
+   "v": "e-2026-12-30-stellantis-presidio-degli-operai-a-mirafiori-nell"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Blocco",
+   "h": "Ambiente e territorio",
+   "r": "Nazionale",
+   "l": "Polistena",
+   "a": "agricoltori",
+   "x": "Protesta degli agricoltori, blocco sulla superstrada Ionio-Tirreno: lunghe code fino a Polistena",
+   "m": [
+    "agricol"
+   ],
+   "o": "Protesta degli agricoltori, blocco sulla superstrada Ionio-Tirreno: lunghe code fino a Polistena    Telemia",
+   "s": [
+    425
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Protesta degli agricoltori, blocco sulla superstrada Ionio-Tirreno: lunghe code fino a Polistena",
+     "o": "Telemia",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVl9IUGxBdVBRdS1OYW1ZRkRUZ2x5d2V1UG5sRFRGSnFCZXRlTTl6dDhua18tUnJqLWEwYWNybzZIS1RzVDQtMUIyejctdzlHd01BTjFQR29PaXIyMDExU1hsbHVHalZyNGtkUEFGWWhCTF9KUXgxWnRUbkY2RmlvVnZkV3BmdkhJb0pwZ2pjOHY5d0xkQmxjdmZVZEdCRTFUM1Z5YVJvRTRSc3IzRmlPek5SRExIc2czWFE?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "terms": [
+    [
+     "agricol",
+     "temi"
+    ],
+    [
+     "agricoltori",
+     "attori"
+    ],
+    [
+     "ionio-tirreno lunghe",
+     "temi"
+    ],
+    [
+     "lunghe code",
+     "temi"
+    ],
+    [
+     "superstrada ionio-tirreno",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-30-protesta-degli-agricoltori-blocco-sulla-superstra"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Manifestazione",
+   "h": "Scuola e università",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "studenti",
+   "x": "Lezioni solo online: l’Iran ha paura degli studenti, a un anno dalle proteste",
+   "m": [
+    "student"
+   ],
+   "o": "Lezioni solo online: l’Iran ha paura degli studenti, a un anno dalle proteste    Il Sole 24 ORE",
+   "s": [
+    14
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Lezioni solo online: l’Iran ha paura degli studenti, a un anno dalle proteste",
+     "o": "Il Sole 24 Ore",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZnZ0cExCdUE3WVlSS1F0X3M3NmJGekdva1JTM2Rick52Z1daM2NvX3p2Ym8xZFBQVnNtSVFVS0FJeXFjNmd5azFPZVJYSTZQY1BFeW1nZFRVMmFjQkxQWFlGQTRYSEtZS0V6Wnp4ekl0R1dpZDRZWm5ucTVFb09mWGpLMXZ4NVVuUnNpNUlrdWo1MDdzem9aanFDR0FTbDRmajRCZQ?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "terms": [
+    [
+     "l'iran",
+     "temi"
+    ],
+    [
+     "lezioni",
+     "temi"
+    ],
+    [
+     "online",
+     "temi"
+    ],
+    [
+     "paura",
+     "temi"
+    ],
+    [
+     "proteste",
+     "temi"
+    ],
+    [
+     "solo",
+     "temi"
+    ],
+    [
+     "student",
+     "temi"
+    ],
+    [
+     "studenti",
+     "attori"
+    ]
+   ],
+   "v": "e-2026-12-30-lezioni-solo-online-l-iran-ha-paura-degli-student"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Corteo",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Cortei",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Cortei    Quotidiano Nazionale",
+   "s": [
+    11
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Cortei",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmRU9yUXd1dHZ0OHRjeFR0dWh1b0FiTVVER2YtckhPcTZoazVTcEMxUmhFaEdPYXVZZGN6b2ZpejZ4aFJjNUVmX2oyT2tLdw?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "terms": [],
+   "v": "e-2026-12-30-cortei"
   },
   {
    "d": "2026-12-30",
@@ -322738,91 +322860,6 @@
    ],
    "terms": [],
    "v": "e-2026-12-30-cortei"
-  },
-  {
-   "d": "2026-12-30",
-   "t": "Sciopero",
-   "h": "Lavoro",
-   "r": "Lombardia",
-   "l": "Pavia",
-   "a": "Cobas, lavoratori",
-   "x": "Pavia, cariche della polizia al presidio Si Cobas degli operai",
-   "m": [
-    "sindacat",
-    "operai",
-    "lavorator",
-    "licenziament"
-   ],
-   "o": "Pavia, cariche della polizia al presidio Si Cobas degli operai    Avvenire",
-   "s": [
-    31,
-    56,
-    108
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Licenziati per essersi iscritti al sindacato: alla Marr la protesta degli operai, la polizia tenta lo sgombero e partono le cariche",
-     "o": "Il Giorno",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMTFSNmNxaEE0Mi1GMDhTeDJid2lpb0dnZi1HLXRmZmZpbXk5NXRieGxuOWpuT05pNlhTaHA1bDVzV1R1a0w4Nks4VEtTTDJvSFBmUlFaYUR4cUkxZGpTSEM3OGk1aDVkbF83cmdScHNsenYzRUZkalJBM2xFTnlGUTNvOXNWaHFDQXBCLVp1Q2xCQXV2RmFzYzI4V1FXSXc3?oc=5",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "La protesta dei lavoratori della Marr a Marzano dopo i licenziamenti, interviene la polizia",
-     "o": "Il Giorno",
-     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNakphc0FDNE1SRFBleXlrRXNvVjF0UUFINjdVYzcxeGVrdFdzS0k4TUN0TjRIQWFsWWZpX2o3THVVR1Z5M1VqTHpDV19kT2c0M0pzb25XNENQdktqckIybzd1SW5vWXdwN2k4RlJrOC1JYWtJSUs3N2NYY1dvQkYyZFRUeXdub0NCU0hDbVVnVUVqaEFWWk9PQWZJS2JNQXVxNHZQRE1MVkhmX21XWG9RamZSMFkxMTRoeTdZdW1TOXU3ZV9Tc0VOOQ?oc=5",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Pavia, cariche della polizia al presidio Si Cobas degli operai",
-     "o": "Avvenire",
-     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTGM4SnJFX3ZFZXVOOXJpS1pZcmViclBpQmV0VTJzNlZrbEs4Zk5OczJpZTJzVjVmemNucGEwdVcxZGdld1BieEJhWXBDNGtKUnpPdElWWVRvQ0YyNG84RmNwTU5MWHJweTZHT1FSY0FOSjJjU2xuSzh2b0tORk9vQ0duTFhyQVdkTklFa0Z3MnhLRHh3VjFR?oc=5",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Cariche della polizia e feriti ai cancelli della Marr del gruppo Cremonini. Gli operai in sciopero: “Non lo accettiamo”",
-     "o": "Il Giorno",
-     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV3llNmswX0xMckQwOUhSU3JUcTBBRGg0NkhjeHpuUHpGSklQRzJ4SElrRTNIZVpmTHhEekplbEhwY0c3SlkxamhCRFBWX1p1OHNINzU5LWpfc1RTVkY5UWVQUkdyYlZpc2Y3UWlxM0hxMTd6RnFhaVlTSjBWR1VMdmVQajBXbmp2cVgw?oc=5",
-     "d": "2026-12-31"
-    },
-    {
-     "t": "Cariche della polizia e feriti ai cancelli della Marr del gruppo Cremonini Gli operai in sciopero | Non lo accettiamo",
-     "o": "Zazoom Social News",
-     "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLWtjaS1jWHQ0R2tqZ19vUEQ2azd1d3EyVUt0RGJjUFhMdkh2RC1XYjVHZVQtQzBYZ2ZCN1BMZ2JXakdzd1VQV2syQnN3X3o3R1hyb0kxU2tfQkxMU2VwdS1sdDZDYWxtbTd3MkY1Ym96ZHJCcTZmelJpVEk3ZVdaSU1GUE85dTg3T2ViVzRBQ29fVzA1TGY0LVZOV1BhcE1kQnF4R3BydFIyaC1MVkhZQUotNEsyNFZUd2lDa3lKTE5CYTVGdTl1bzZNdEhCbGFSenhid3hfRm5PeWlzUEdwMWVNeV82bV9BWnpUb1hpaw?oc=5",
-     "d": "2026-12-31"
-    }
-   ],
-   "terms": [
-    [
-     "cariche",
-     "temi"
-    ],
-    [
-     "cobas",
-     "attori"
-    ],
-    [
-     "lavorator",
-     "temi"
-    ],
-    [
-     "licenziament",
-     "temi"
-    ],
-    [
-     "operai",
-     "temi"
-    ],
-    [
-     "polizia",
-     "temi"
-    ],
-    [
-     "sindacat",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-30-pavia-cariche-della-polizia-al-presidio-si-cobas-"
   },
   {
    "d": "2026-12-30",
@@ -323468,15 +323505,16 @@
    "d": "2026-12-31",
    "t": "Manifestazione",
    "h": "Ambiente e territorio",
-   "r": "Toscana",
-   "l": "Firenze",
+   "r": "Nazionale",
+   "l": "Italia",
    "a": "da verificare",
-   "x": "Fiorentina, è il giorno della protesta dei tifosi. La rabbia viola arriva al Viola Park",
+   "x": "La manifestazione di protesta dei tifosi della Fiorentina",
    "m": [
     "clima"
    ],
-   "o": "Fiorentina, è il giorno della protesta dei tifosi. La rabbia viola arriva al Viola Park    La Nazione",
+   "o": "La manifestazione di protesta dei tifosi della Fiorentina    La Nazione",
    "s": [
+    28,
     38,
     53
    ],
@@ -323487,6 +323525,24 @@
      "o": "La Nazione",
      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14VUstcEMtc04zdVppSlJJTzBMSF9zOE05YndFcU9aVXplSm9GQXNJY09qS0hIbzgtVHU0bzRFd1FCZ0lSWFQtQThWOWdvNUp2MWJBeTU2Vk9JN0czNjhROUVmcVB0WmdyaHZOR2oyWEVvRVJ3MG80?oc=5",
      "d": "2026-12-31"
+    },
+    {
+     "t": "Carote, letame e pannolini: la protesta dei tifosi della Fiorentina nel giorno di Capodanno",
+     "o": "Il Fatto Quotidiano",
+     "u": "https://www.ilfattoquotidiano.it/2027/01/01/contestazione-fiorentina-viola-park-capodanno-carote-letame-pannolini-striscione/8617363/",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Fiorentina, la protesta al Viola Park. In migliaia sotto il nubifragio per manifestare il proprio malcontento",
+     "o": "La Nazione",
+     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSzZwalJVOG9jUU9weFNLQkJvQUpKazk4a21jTnl5Z0NBRmhtQUFHQ3BlRXhKYW9ZU0RWem02SURwMGJnVmVESDZYcVFmMlFtbl9Qb3NpbU5zaUNGVmVaSTlhOVMzcEYtNEJhU0ZnX05MeWduZzdYdFlzRWF2VDlJYldNMThyMFlLakZ2UURGM2NObmI1RlZVQ2Uzbjl2VWMxNDAwZlJVM2lPVzVJeE1MamZ4WTBPUGhmRGJiZUlmcG1FMExjTFBvYkQ0Z2JNUXl6RkRqZjF2MmdXSmhKQVE?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "La manifestazione di protesta dei tifosi della Fiorentina",
+     "o": "La Nazione",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVlRHYWFyNFFKbDAtcmphVmJCY1haalNpNFBfUXk4UXIxMHpfMWgyWFY0V1kzS3JzSnlFVkVkNWZNMVBkc1ZabE53ME1xUFpjTHhVaTNqNEUySnVuR3cyalpzN1Y5cy1WLXFINWpjT3BsUmdISndYUTA0b1JJaFY2NlY1VFlHak1Yck94N2dRUlpaRXlsVjRwcjdLQWd3dw?oc=5",
+     "d": "2027-01-01"
     },
     {
      "t": "Fiorentina, è il giorno della protesta dei tifosi. La rabbia viola arriva al Viola Park",
@@ -323503,10 +323559,6 @@
    ],
    "terms": [
     [
-     "arriva",
-     "temi"
-    ],
-    [
      "clima",
      "temi"
     ],
@@ -323515,23 +323567,11 @@
      "temi"
     ],
     [
-     "park",
-     "temi"
-    ],
-    [
-     "rabbia",
-     "temi"
-    ],
-    [
      "tifosi",
-     "temi"
-    ],
-    [
-     "viola",
      "temi"
     ]
    ],
-   "v": "e-2026-12-31-fiorentina-il-giorno-della-protesta-dei-tifosi-la"
+   "v": "e-2026-12-31-la-manifestazione-di-protesta-dei-tifosi-della-fi"
   },
   {
    "d": "2026-12-31",
@@ -323703,95 +323743,6 @@
   },
   {
    "d": "2026-12-31",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Lazio",
-   "l": "Roma",
-   "a": "da verificare",
-   "x": "Soldati peruviani si trasformano in torce umane durante una manifestazione",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Soldati peruviani si trasformano in torce umane durante una manifestazione    Il Messaggero",
-   "s": [
-    41
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Soldati peruviani si trasformano in torce umane durante una manifestazione",
-     "o": "Il Messaggero",
-     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWE93ZVJ6Z1RsRnhZaF9lT09vTFgxcl81Ni1RRWhac1VubDBOa1A4eWl2Q1BVM2RJRFRxYVQzbzJaR2JMb0JZY3V2S1ZxUE1SU1JRXzhIVDNuVWowLW9VRFFlR3RIcGl0Vmk1U3ltVVkzYXEyUWxlcmdMTzRzTENhVTFXRnRPQjlHS1I4eHcxMkJucmJYMEVaSU1UbkJBZWxkNWEweXg4ODBvVHl2alMyVXlVQkVOa2plakY3VzNPX21SSU5mZDVZdDdQZnBYLVBrYU80M3VqQVlxbkNaOXNMa2Nfb0NrcU1YTGk40gG4AUFVX3lxTFBUX1pjdjNSeVZmcFlhTHBhOENueF9IV2pzcjktTmY5aHFfX1N3VXFKYkJUMlJpS09BSFdwQTFBLUpQanBMNVduQ0tCOU1tTkJHWE5GUkQxanVHNHdMcTBMOEhpb3IwVUFVczZZUWFPck82MzM1d3hoajZ2Z1hLZDNWWjJQSnE3RWhscDdVeXU1czhxdUlXWmRqUHJSUHMxcjlNOERTNjJmUEg4VnJRR25sSHFha1FLQzk?oc=5",
-     "d": "2026-12-31"
-    }
-   ],
-   "terms": [
-    [
-     "trasformano",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-31-soldati-peruviani-si-trasformano-in-torce-umane-d"
-  },
-  {
-   "d": "2026-12-31",
-   "t": "Occupazione",
-   "h": "Lavoro",
-   "r": "Puglia",
-   "l": "Bari",
-   "a": "da verificare",
-   "x": "Ex Ilva, pressing dei sindacati per anticipare il confronto sulle tutele occupazionali",
-   "m": [
-    "ex ilva",
-    "sindacat"
-   ],
-   "o": "Ex Ilva, pressing dei sindacati per anticipare il confronto sulle tutele occupazionali    La Gazzetta del Mezzogiorno",
-   "s": [
-    45
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Ex Ilva, pressing dei sindacati per anticipare il confronto sulle tutele occupazionali",
-     "o": "La Gazzetta del Mezzogiorno",
-     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcTV3ekVvaGdEby0xMVMyUlFjYnpKdDBpTS1IT3VTNkZVUWZ0dkk3WGUtOF9iX2hEdDdEY09RaGgzVC04NkY0OGNfXzJ4OHZLQk1tbkVJWUM0UE41cl9KTXRMNWs1NmZxajV1NmlYdVlodFF0ajR0emc1V3dzeGRBcU0xSFM4bm8zWmlSRl9TMWdBYmRobGNFc01IRVF1cVp1aXZVY1o0OXkwdnhrQzBtQ2pXdVppcWgzT2pReTlUcmRZdU1FSEtPeWlXU2NCUWk1aFc0ODg1SjdpNjRnWE5SU1lqbjFHQdIB5AFBVV95cUxPNU5iZE8ydzI4RkNVbmpMQjZwRXdGR0NqM01MbklaTFlqZ0pxQVpIcGVWSWdCUUJ1OXZHWXZ4SFhBMmtNcnpQbm9vTzVWeWxTam4xRndtcXZUQUpQazRmN0RQMXlRdElHTUkwVmx3dkZULWp3dTFFQWFkcVdrNU91MExicGRuc05YR1VSaS1jUXhzM1dDWk5lUE8xMXF1N2ZFZUlXZU1fWW1VLU1YYWZISVhWbzdZYS1ZMDd6OUx4Y1dUT0h1R1JZVnRMektCTUJPc0dTZlFZbEpEdVpvRHJrSHh2eG8?oc=5",
-     "d": "2026-12-31"
-    }
-   ],
-   "terms": [
-    [
-     "anticipare confronto",
-     "temi"
-    ],
-    [
-     "ex ilva",
-     "vertenze"
-    ],
-    [
-     "ilva pressing",
-     "temi"
-    ],
-    [
-     "pressing sindacati",
-     "temi"
-    ],
-    [
-     "sindacat",
-     "temi"
-    ],
-    [
-     "sindacati anticipare",
-     "temi"
-    ],
-    [
-     "tutele occupazionali",
-     "temi"
-    ]
-   ],
-   "v": "ex-ilva"
-  },
-  {
-   "d": "2026-12-31",
    "t": "Sciopero",
    "h": "Lavoro",
    "r": "Sicilia",
@@ -323949,46 +323900,6 @@
   },
   {
    "d": "2026-12-31",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Emilia-Romagna",
-   "l": "Bologna",
-   "a": "da verificare",
-   "x": "Bologna, presidio in ricordo della morte di Lethicia Willians",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Bologna, presidio in ricordo della morte di Lethicia Willians    Tgcom24",
-   "s": [
-    54
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Bologna, presidio in ricordo della morte di Lethicia Willians",
-     "o": "Tgcom24",
-     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaTYzVVRBbmtfOHoxMFFsYTBHNE5iR3M0WWZNUnVKZXppV3hmekVWcGlNaXd4ZU1jVXdoYnR1SDVQUDMza01DWkFJSy1NbHdUY015UlBmZnVNLTZudUNRX0FmMEJDWG5hY1pBa1JMR3ZfQTNQaVAtOEw2SEpQWUVkY2o0andGa29iS3Ezak04LVAtdGdnbHpFUmp6STBZdzE3NjZMUklwVVVnRlR0NXMzdlN1TXlBUy1QY1BVRnB5bmZTMENieWx6NdIBb0FVX3lxTE9LaGZJRWVUdmJhSEIzWVpwVE5kdWtUbVJvQjZPdnVrYlNuTjI1WnpYTDg5eExCNmh4YVZKWFNKa3d4Q19lTU0wNXJNQWJObk4wanFuMGdHeWFDQXJLck8tWEVTTXVZV09DX3UyYkVfYw?oc=5",
-     "d": "2026-12-31"
-    }
-   ],
-   "terms": [
-    [
-     "lethicia",
-     "temi"
-    ],
-    [
-     "morte",
-     "temi"
-    ],
-    [
-     "ricordo",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-31-bologna-presidio-in-ricordo-della-morte-di-lethic"
-  },
-  {
-   "d": "2026-12-31",
    "t": "Occupazione",
    "h": "Diritti e libertà",
    "r": "Nazionale",
@@ -324109,6 +324020,42 @@
     ]
    ],
    "v": "e-2026-12-31-tragedia-in-kashmir-dopo-i-morti-i-villaggi-sepol"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Sciopero",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Sciopero Trasporto Aereo",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Sciopero Trasporto Aereo    Quotidiano Nazionale",
+   "s": [
+    11
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Sciopero Trasporto Aereo",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xdU83ME9Nc0g3OU04ZnJWUVNBRnVnRV90VnRyVjdBbjZ0UndjdExKd01pSmFaeDI0c1YycEpFcTQ4RmZNaHhlSWRYR1lDbjEyOGZiM012bmNsOXJ0SXFndGNtWVh5UQ?oc=5",
+     "d": "2026-12-31"
+    }
+   ],
+   "terms": [
+    [
+     "aereo",
+     "temi"
+    ],
+    [
+     "trasporto",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-31-sciopero-trasporto-aereo"
   },
   {
    "d": "2026-12-31",
@@ -324258,6 +324205,18 @@
      "o": "055 Firenze",
      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMlF6cGNlYmpwQ1F6V1JkWERHU0I4YUN2YzJRVUZWOTNTS1Z0cEd4TWtHV01qNzZHNzZjem43ZVNQNTNLNEQ5d0xPTXR4Vjg4WG16ZG9QNWNVbEpmZW1GTFhoVnkwUFV0ZzhJbEVzbDFheTg5b0swRlR1TVhENEcyTjVoVklyOGFJQ0t4akZLTFlhUmVMNkxQeWRVRkN4WmlyNFZDOWJRNUhJNC1hZ194Q2VJSE43TE0tT2lGS3FZQzA?oc=5",
      "d": "2026-12-31"
+    },
+    {
+     "t": "Sciopero generale, in migliaia in corteo a Firenze: 'Contro guerra e carovita blocchiamo tutto'",
+     "o": "055 Firenze",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYWlfazJQSi1BWEpOTFlxb1lqSnFaUXdwM0dpWGFWenpVU2Y3QmdUMlV3QWNuenlHYmwzOVp4MGwwNExQQ3I1SkFMNWlGMTJlbnRyRGI2SkdtaXBFbHBscXpxSmg5djhtRXV6Wk5lX1pSbThPRzg0ZFQxNVNwRWMxU2c4UzdMSzZKTWhQVmpxWU9tdE80ODlwTVJFWU5ZZm1UUzJiTTd1eExWTzJFYXdWLVZ2MlpMVTZWemhFTi1ELUtWZw?oc=5",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "Sciopero generale e mobilitazione contro il riarmo, due cortei a Firenze. Cgil: 'In piazza 70mila persone'",
+     "o": "055 Firenze",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmIxTm5XaTU0b2ZzOElZY0VXLWZVUzV3eDF6UWZpM0VUZ2s4V2JUUXgtbi1PQmRPS2lLSkFuTEJqaHNxcVp0cEEyOFFrWVcyLWFsVFlUZkVMRm1renhFbEY1MGY3RkZCdUR1Yi1ieHQxakZhZlZ0WU92T2tCY2YzSDRaUmxXcTY1dzNxWTBfUEF3YzFhVzVqLU5NbDNoNURqOElFc3B0X3NTblR5SUV6NkJB?oc=5",
+     "d": "2027-01-01"
     }
    ],
    "terms": [
@@ -324333,6 +324292,50 @@
   {
    "d": "2026-12-31",
    "t": "Corteo",
+   "h": "Lavoro",
+   "r": "Toscana",
+   "l": "Firenze",
+   "a": "da verificare",
+   "x": "Primo Maggio di cortei: le iniziative dei sindacati nel fiorentino",
+   "m": [
+    "sindacat"
+   ],
+   "o": "Primo Maggio di cortei: le iniziative dei sindacati nel fiorentino    055 Firenze",
+   "s": [
+    303
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Primo Maggio di cortei: le iniziative dei sindacati nel fiorentino",
+     "o": "055 Firenze",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSDBSUDBRNnNwMVZ4YVp0MFYxbTNRTHdkZXdBV0xxeTFRbkJWVnNZLVl2UnBHN21Zc2tqTmxGYkJmWGkwTU90ZTJfMk1XVzhQcm5rTUdyWEd3N2VqRVBqcktVbFZtZ2Z5NzhqQXNCWHF6ZmtvWF9RRXhQa2FoM0xYWktUWndJU05zMWIyZDR1RjU5Vng4NFlSZkNLOW53MGFIbU9tZWVacm9JNEY0SmJRbzhqcGpVYzQ?oc=5",
+     "d": "2026-12-31"
+    }
+   ],
+   "terms": [
+    [
+     "iniziative sindacati",
+     "temi"
+    ],
+    [
+     "maggio",
+     "temi"
+    ],
+    [
+     "sindacat",
+     "temi"
+    ],
+    [
+     "sindacati fiorentino",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-31-primo-maggio-di-cortei-le-iniziative-dei-sindacat"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Corteo",
    "h": "Scuola e università",
    "r": "Toscana",
    "l": "Firenze",
@@ -324390,6 +324393,147 @@
     ]
    ],
    "v": "e-2026-12-31-prof-e-studenti-per-una-scuola-migliore-corteo-a-"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Lazio",
+   "l": "Roma",
+   "a": "da verificare",
+   "x": "Soldati peruviani si trasformano in torce umane durante una manifestazione",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Soldati peruviani si trasformano in torce umane durante una manifestazione    Il Messaggero",
+   "s": [
+    41
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Soldati peruviani si trasformano in torce umane durante una manifestazione",
+     "o": "Il Messaggero",
+     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWE93ZVJ6Z1RsRnhZaF9lT09vTFgxcl81Ni1RRWhac1VubDBOa1A4eWl2Q1BVM2RJRFRxYVQzbzJaR2JMb0JZY3V2S1ZxUE1SU1JRXzhIVDNuVWowLW9VRFFlR3RIcGl0Vmk1U3ltVVkzYXEyUWxlcmdMTzRzTENhVTFXRnRPQjlHS1I4eHcxMkJucmJYMEVaSU1UbkJBZWxkNWEweXg4ODBvVHl2alMyVXlVQkVOa2plakY3VzNPX21SSU5mZDVZdDdQZnBYLVBrYU80M3VqQVlxbkNaOXNMa2Nfb0NrcU1YTGk40gG4AUFVX3lxTFBUX1pjdjNSeVZmcFlhTHBhOENueF9IV2pzcjktTmY5aHFfX1N3VXFKYkJUMlJpS09BSFdwQTFBLUpQanBMNVduQ0tCOU1tTkJHWE5GUkQxanVHNHdMcTBMOEhpb3IwVUFVczZZUWFPck82MzM1d3hoajZ2Z1hLZDNWWjJQSnE3RWhscDdVeXU1czhxdUlXWmRqUHJSUHMxcjlNOERTNjJmUEg4VnJRR25sSHFha1FLQzk?oc=5",
+     "d": "2026-12-31"
+    }
+   ],
+   "terms": [
+    [
+     "peruviani trasformano",
+     "temi"
+    ],
+    [
+     "soldati peruviani",
+     "temi"
+    ],
+    [
+     "torce umane",
+     "temi"
+    ],
+    [
+     "trasformano torce",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-31-soldati-peruviani-si-trasformano-in-torce-umane-d"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Occupazione",
+   "h": "Lavoro",
+   "r": "Puglia",
+   "l": "Bari",
+   "a": "da verificare",
+   "x": "Ex Ilva, pressing dei sindacati per anticipare il confronto sulle tutele occupazionali",
+   "m": [
+    "ex ilva",
+    "sindacat"
+   ],
+   "o": "Ex Ilva, pressing dei sindacati per anticipare il confronto sulle tutele occupazionali    La Gazzetta del Mezzogiorno",
+   "s": [
+    45
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Ex Ilva, pressing dei sindacati per anticipare il confronto sulle tutele occupazionali",
+     "o": "La Gazzetta del Mezzogiorno",
+     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcTV3ekVvaGdEby0xMVMyUlFjYnpKdDBpTS1IT3VTNkZVUWZ0dkk3WGUtOF9iX2hEdDdEY09RaGgzVC04NkY0OGNfXzJ4OHZLQk1tbkVJWUM0UE41cl9KTXRMNWs1NmZxajV1NmlYdVlodFF0ajR0emc1V3dzeGRBcU0xSFM4bm8zWmlSRl9TMWdBYmRobGNFc01IRVF1cVp1aXZVY1o0OXkwdnhrQzBtQ2pXdVppcWgzT2pReTlUcmRZdU1FSEtPeWlXU2NCUWk1aFc0ODg1SjdpNjRnWE5SU1lqbjFHQdIB5AFBVV95cUxPNU5iZE8ydzI4RkNVbmpMQjZwRXdGR0NqM01MbklaTFlqZ0pxQVpIcGVWSWdCUUJ1OXZHWXZ4SFhBMmtNcnpQbm9vTzVWeWxTam4xRndtcXZUQUpQazRmN0RQMXlRdElHTUkwVmx3dkZULWp3dTFFQWFkcVdrNU91MExicGRuc05YR1VSaS1jUXhzM1dDWk5lUE8xMXF1N2ZFZUlXZU1fWW1VLU1YYWZISVhWbzdZYS1ZMDd6OUx4Y1dUT0h1R1JZVnRMektCTUJPc0dTZlFZbEpEdVpvRHJrSHh2eG8?oc=5",
+     "d": "2026-12-31"
+    }
+   ],
+   "terms": [
+    [
+     "anticipare confronto",
+     "temi"
+    ],
+    [
+     "ex ilva",
+     "vertenze"
+    ],
+    [
+     "ilva pressing",
+     "temi"
+    ],
+    [
+     "pressing sindacati",
+     "temi"
+    ],
+    [
+     "sindacat",
+     "temi"
+    ],
+    [
+     "sindacati anticipare",
+     "temi"
+    ],
+    [
+     "tutele occupazionali",
+     "temi"
+    ]
+   ],
+   "v": "ex-ilva"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Emilia-Romagna",
+   "l": "Bologna",
+   "a": "da verificare",
+   "x": "Bologna, presidio in ricordo della morte di Lethicia Willians",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Bologna, presidio in ricordo della morte di Lethicia Willians    Tgcom24",
+   "s": [
+    54
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Bologna, presidio in ricordo della morte di Lethicia Willians",
+     "o": "Tgcom24",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaTYzVVRBbmtfOHoxMFFsYTBHNE5iR3M0WWZNUnVKZXppV3hmekVWcGlNaXd4ZU1jVXdoYnR1SDVQUDMza01DWkFJSy1NbHdUY015UlBmZnVNLTZudUNRX0FmMEJDWG5hY1pBa1JMR3ZfQTNQaVAtOEw2SEpQWUVkY2o0andGa29iS3Ezak04LVAtdGdnbHpFUmp6STBZdzE3NjZMUklwVVVnRlR0NXMzdlN1TXlBUy1QY1BVRnB5bmZTMENieWx6NdIBb0FVX3lxTE9LaGZJRWVUdmJhSEIzWVpwVE5kdWtUbVJvQjZPdnVrYlNuTjI1WnpYTDg5eExCNmh4YVZKWFNKa3d4Q19lTU0wNXJNQWJObk4wanFuMGdHeWFDQXJLck8tWEVTTXVZV09DX3UyYkVfYw?oc=5",
+     "d": "2026-12-31"
+    }
+   ],
+   "terms": [
+    [
+     "lethicia",
+     "temi"
+    ],
+    [
+     "morte",
+     "temi"
+    ],
+    [
+     "ricordo",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-31-bologna-presidio-in-ricordo-della-morte-di-lethic"
   },
   {
    "d": "2026-12-31",
@@ -324601,42 +324745,6 @@
   },
   {
    "d": "2026-12-31",
-   "t": "Sciopero",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Sciopero Trasporto Aereo",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Sciopero Trasporto Aereo    Quotidiano Nazionale",
-   "s": [
-    11
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Sciopero Trasporto Aereo",
-     "o": "Quotidiano.net",
-     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xdU83ME9Nc0g3OU04ZnJWUVNBRnVnRV90VnRyVjdBbjZ0UndjdExKd01pSmFaeDI0c1YycEpFcTQ4RmZNaHhlSWRYR1lDbjEyOGZiM012bmNsOXJ0SXFndGNtWVh5UQ?oc=5",
-     "d": "2026-12-31"
-    }
-   ],
-   "terms": [
-    [
-     "aereo",
-     "temi"
-    ],
-    [
-     "trasporto",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-31-sciopero-trasporto-aereo"
-  },
-  {
-   "d": "2026-12-31",
    "t": "Occupazione",
    "h": "Pace e riarmo",
    "r": "Nazionale",
@@ -324821,6 +324929,857 @@
   },
   {
    "d": "2027-01-01",
+   "t": "Occupazione",
+   "h": "Diritti e libertà",
+   "r": "Emilia-Romagna",
+   "l": "Piacenza",
+   "a": "da verificare",
+   "x": "Il giallo dei furti a Villa Piacenza, allarme degli eredi a Fubine: “Temiamo occupazioni abusive”",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Il giallo dei furti a Villa Piacenza, allarme degli eredi a Fubine: “Temiamo occupazioni abusive”    La Stampa",
+   "s": [
+    29
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Il giallo dei furti a Villa Piacenza, allarme degli eredi a Fubine: “Temiamo occupazioni abusive”",
+     "o": "La Stampa",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdlVxWS1JUzAzRkhMeHMzU3VJTU1KOHVSVDlXLTh6N1FBT3NHcGFCSGlfZGQ3UWVxWDZ2bUJHWHlOODhnaDd6dFl6TjBkcTh2UXRiUEV0bTE3WVkyRmxZeWc1ZXJxbnhJdzVUX2x4T0JraXZyU3FmQ19JTmJkMmpxVk9DM2JMa0ExWmdVOVNreGNtZmRSM3FwN3owY3l5b2twMjBxZlgtX3BMdDls?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "abusive",
+     "temi"
+    ],
+    [
+     "allarme",
+     "temi"
+    ],
+    [
+     "eredi",
+     "temi"
+    ],
+    [
+     "furti",
+     "temi"
+    ],
+    [
+     "villa",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-il-giallo-dei-furti-a-villa-piacenza-allarme-degl"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Puglia",
+   "l": "Brindisi",
+   "a": "da verificare",
+   "x": "Viaggio nella notte di Capodanno tra brindisi, proteste e incendi",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Viaggio nella notte di Capodanno tra brindisi, proteste e incendi    La Stampa",
+   "s": [
+    29,
+    53
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Viaggio nella notte di Capodanno tra brindisi, proteste e incendi",
+     "o": "La Stampa",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY1czR29zTDQwWHJyckNPUktDXzVuengxaG9BbFVOUm94OTdublowTnRkTzJmWm4zWmhIdEcwT1dMUnQ0ZTNmTnFjbXZlSkc5UnNuQ25MclpoM0c0ZEliUUFzN1ZuQzVTODlwYXA2UGVjNDBoU1h3aFBrVml6dDJGWElNM1hxdmk2cXRYNFZ3R1hHaGZ1dER6bUlBU29TR2VOSElF?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Notte di Capodanno in presidio contro i licenziamenti",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObnZIYnVaS0hBSmQ1WFhaa3M3NGhjRmVyX3pqY0NYNWY0M1lNZ3d4ZDFiNTVTT1YyNmFRY2pBQ0tucjFPMU90VXlTOURRX2lPUk5ZZGRBU2dxN2dSdGh2QWl4LVNwZjh4eVJmV1N6YjF6em9pOHFDcFdIQ1VLcWZtbHd0ZE1iaXJUX2xHMFQyTl9rQlJ0d3RHd2NjRTBmcE1iYkFxcUctTnQ0SEJmT1Jud0d1Nm12RkdqOHA4N2QyNV85bkZrYTM1eTZvcGxFMW9pYndTcGRXZmEwTTVmSTU1amFMTF9yTHNvbk1qYjJtamZ0RVcydERV0gH8AUFVX3lxTE55TzVQZ3RYbkx3WVllRVZvYmpMVkhJZG10UTZPX21hZFBEWWlQeVNLZzhZMXR1VGZMUC1hb2dlUF9HQzVVaGNqNzk5UExNWXlmNjlTU05lbHVha3B3eHVaczBpakl6ek5DeFltR2o5RHBQTE4yMHNUNEpSUkJoRUh2eHdrMXNnREVnR0RsZW9VOGxDdk1XeVM5TDNOLUJGR3Q4N3BFaEZHaXBJazg1OWVEemdMOUtQblZlOEtZUnNKQl9oa0hERjBMUm1SRWZ6OEVpZnJYZlA0LWJCdFpJZXY1S2pTbnpFZ18wY1dFQWQ0M1Nwa1hzU2RtRFMtYw?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "capodanno",
+     "temi"
+    ],
+    [
+     "incendi",
+     "temi"
+    ],
+    [
+     "proteste",
+     "temi"
+    ],
+    [
+     "viaggio",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-viaggio-nella-notte-di-capodanno-tra-brindisi-pro"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Trentino-Alto Adige",
+   "l": "Alto Adige",
+   "a": "da verificare",
+   "x": "Procura Stato Israele, uso granate stordenti in proteste è una risposta proporzionata",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Procura Stato Israele, uso granate stordenti in proteste è una risposta proporzionata    L'Adige",
+   "s": [
+    33,
+    45,
+    11,
+    32
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Procura Stato Israele, uso granate stordenti in proteste è una risposta proporzionata",
+     "o": "l'Adige",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd19FcWlwcngwemhLal93RTE1Y1YzRTFCTktObHRScGVKRjRMVG1NeVJ5SE5XNXdmeTBEcERSdVhmdUhUQnhCMElWSlo3eHVFZEpuZVVxNlVhaThwZDZGY1IwMkU3aU5MY3JHT2tLaWNnMEFUZzlUUm4tbG5kb0FfQWhERmFtSzhucEhONGVlSFJsT1hnMlhjVm04NE9lWHEzVjc5OHpWMmtKT0ppdG04blpPcHdkRWc0S0JVWVhMZ3h1TUk?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Procura Stato Israele, uso granate stordenti in proteste è una risposta proporzionata",
+     "o": "Alto Adige",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU095eExUdnBxNGdsUk1FLW5ZM2NvbzVtRDF0cjlxSm9NMl9SYk5IOGJPU0V2YlVMNDExVGFvQnJ1QmJmcF92c3JWeVZuSGxQeXBTZzVLbDIwUUtLN0xKT1NGYjJDczNua1JUcUtTaWVScDYzdlV3SFYzRlgtZnpma1JDSTVJbHJiaFY0UjdpX0VpY2hOTlJkd3pPb0paX3lmVFJoaDhWcEhVdnJMeUhSTUM3TkZnV3ZEUkVYQjZiX19OYUxMVUh1dy14SQ?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Procura Stato Israele, uso granate stordenti in proteste è una risposta proporzionata",
+     "o": "La Gazzetta del Mezzogiorno",
+     "u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPaVJ1VEZpaUZUTTlZX2FrYlpRX2dFMUVoM0laSjY2OWpBUGtjSlU0Q3pPSl9Rb1pRTUFRWERrMFZ0R052eVl3VmFPem52VjZtQVc2MWFYU2xuQUdtS1lHa1ZjWVR1d2NENzZPWTA0Y293RVJuUllDVnpEbUs0REhqWEJ5UlJ4enNyajNzdUJsaDlFcXZYZHNybW12QzZ3bWVvb3duUE9QWU1zV0pGNlN3dEZ6bVAxS1FjMWdUTkNqVnUtdV9aYjRzbGUybzhha0haeFExMklkNU1PSjROOTUwckNMUUNDNnBRai05RG83V0Z0RDZfZmYxc2tDTFExdlUzeFllcWV5YXVXZm8?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Procura Stato Israele, uso granate stordenti in proteste è una risposta proporzionata",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc1FwOGhoS0laRkJsTXpQXzBSLTVBRURMYlFsYTNaY0h4dWVSYXJyZnBnWkw1cTdPX21ONHl6d3NkZU1leGdxdlFpSm5RUVNndHRFNzJXZ0xwX2tpSm1nNG1VVGE2NlJaZ19OUzFOT1Y5UkdOUVk5Q0J1b2VQcHozN3hEdFE5QQ?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "israele",
+     "temi"
+    ],
+    [
+     "procura",
+     "temi"
+    ],
+    [
+     "proteste",
+     "temi"
+    ],
+    [
+     "risposta proporzionata",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-procura-stato-israele-uso-granate-stordenti-in-pr"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Emilia-Romagna",
+   "l": "Bologna",
+   "a": "da verificare",
+   "x": "Attacco a Cuba, Bologna si muove: oggi il presidio in solidarietà. La chiamata di Lepore: \"L'1 gennaio in marcia\"",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Attacco a Cuba, Bologna si muove: oggi il presidio in solidarietà. La chiamata di Lepore: \"L'1 gennaio in marcia\"    Il Resto del Carlino",
+   "s": [
+    37
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Attacco a Cuba, Bologna si muove: oggi il presidio in solidarietà. La chiamata di Lepore: \"L'1 gennaio in marcia\"",
+     "o": "Il Resto del Carlino",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbU5TVURES1dFOUxpU0x1Vk8ySWs4TXBhWmZWOWRMaDdLRlZXYS1odUY5WDhMS213dnFSZ0loYS1MU296UmpKTmNMZlUwZ2FEdlFSYk1zQkxRd2V0b2dSeHl3SU10U242Q0hQSjBXMUpvQUtaWGNaTF9vVEg3dm1QWXBUc3E4Y01RVFFwSmQxOA?oc=5",
+     "d": "2026-12-28"
+    }
+   ],
+   "terms": [
+    [
+     "attacco cuba",
+     "temi"
+    ],
+    [
+     "chiamata",
+     "temi"
+    ],
+    [
+     "gennaio",
+     "temi"
+    ],
+    [
+     "lepore",
+     "temi"
+    ],
+    [
+     "marcia",
+     "temi"
+    ],
+    [
+     "muove",
+     "temi"
+    ],
+    [
+     "solidarietà",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-attacco-a-cuba-bologna-si-muove-oggi-il-presidio-"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Sciopero",
+   "h": "Diritti e libertà",
+   "r": "Piemonte",
+   "l": "Torino",
+   "a": "da verificare",
+   "x": "Sciopero, a Torino in piazza anche le maestre precarie",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Sciopero, a Torino in piazza anche le maestre precarie    Il Messaggero",
+   "s": [
+    41
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Sciopero, a Torino in piazza anche le maestre precarie",
+     "o": "Il Messaggero",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTVptUmE3aEFhRlNlZXRvZVd4NEpkSlF5RlM0NjBnVkdndWpwMnNKMW5McjgxYjhZcHlzT2xkaEJXdzJxenhFX2JOSGpMUEJJMzh5ZVhfRTlxLTFBYnRDbERaMnRfWF9xNF92b1I2RmwxSjBYbUZSRmFxVmR2YkZkeEVqNFhKa0NqQTdEQjBsMFRLREJDU21UZm4yOTd5VHF4V0hwbm11b2Q1ZHZkTGx2V196WFNLYVdKYU9KSWlwQTBjN0I1Q0Rr0gGYAUFVX3lxTE9LM0w5YjBCRi1JLThEMlVXUjlDdHZXZm85ZzRnX1M5LXQtMHZpeTB0aDB2eFdxcDFvTUVDYU91aGFRMXI3OVZFYUZZUTFENVFGdERWclJFbm1ENmEtd2tmOWtVM181Z0lab1IwRHdqc2NFQXBBWkVrZ1BWUzRLVmVRRjJ0R3FiM3d5c2VJT1J0ZmFnTk5xQWFx?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Cuba, l'Italia scende in piazza: manifestazioni da Torino a Roma a sostegno dell'isola caraibica",
+     "o": "Il Messaggero",
+     "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPeGlWUjFGUzV0dzBnZVhjaTFIR3doeWJXa2dJTE5feDlmaVFwZURFWnFXOGE3am5tZUoyTEZzRmc0R3FFQnpRR0VScnFFMVJMUGJuazNWbWd6VXpWbXVTQzJwTmZLaUhxbEdqbFB3eGM0dEk0ZThlV21JN3JTWFJDeHNyWjlQLWp3V1JiVDZOS2I1U3lXMjRaMWMwU3FxSE5xS3kydlpMSXItemNsRG1DV0ZkYkRWbUhnNmF5OEFDdzJTQmxWUUlXMVdNNFlqTFpWYU04V0FGMkZZaTlsN3BIdjM3bVJYWTA0V0xYZWQ2aExaRnVoR1JJdHZRTURlekJ40gGGAkFVX3lxTFAtZTRkRzBrekMtc1YtZ25ORnlnSW9SSEhaNEVrcGpzYWlGM3ZhcVhoalRLZTRNeHR4QkN0ejJKd0IwTmgtMDlzMVJKUEo0MmNYelhLaGZLUm8tT2pzWWZDcGlmbTIwNGpSQUdhaXRMU29tSFE3S1JHSUtyUDJSM2pZUm5FWWJlWWpJdmtWYnlfWlEyM09GcE1iR1JfWnVXRXNueXI0N1hEaWJ1WHJwbW8tdDBzZGRCYmJlU3hLUGVnNDFvTUxYdGJpOXZhLUNoMFJoSmM2SnE5STl1Y3pNVjBPOGJyQVQ0RGc0X18zMlVUS1ZKOWYwUXkzanQ1ZlZ5N0l5NmExd2c?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "piazza",
+     "temi"
+    ],
+    [
+     "precarie",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-sciopero-a-torino-in-piazza-anche-le-maestre-prec"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Lazio",
+   "l": "Roma",
+   "a": "da verificare",
+   "x": "Giovanni Panichelli: «Sparco orgoglio per Volpiano, realtà industriale globale e un presidio fondamentale di welfare per il territorio»",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Giovanni Panichelli: «Sparco orgoglio per Volpiano, realtà industriale globale e un presidio fondamentale di welfare per il territorio»    Il Messaggero",
+   "s": [
+    41
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Giovanni Panichelli: «Sparco orgoglio per Volpiano, realtà industriale globale e un presidio fondamentale di welfare per il territorio»",
+     "o": "Il Messaggero",
+     "u": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPeXZuSW1pbXcxdTBZNktDQTFhakp1UTgtd0ZvZm5fVzlMTUw0YTRISk14XzFaZXJwTExIOGR6MThjVUVTQkk2cS1zVU45UVU0NThnU214aHpnUU9OWGRLNWRXbVBkWGVGNy0xa0NYTjFuY2FPNTI0eWJneWF3YlVXaWgyWU0wbmo1emZROURtZ052ZUlDd2E5NHBkaUxYVXo2SThBM1J1RU1hRVgxM3JsQzAySk5sLWl3YWtyQXNDR0JpQ0QtMkgyU2Vub3lXdVVfU1pMdEJnVGw3cENTQXZfTzEyNHJsOHFzQWhfTVlJMEJ5bXU1UUQwNGF0eS1iMzdHdVZmc2NKaERiY1V6UWNWbUtDcDJDMXNobTk2ZGhfb0FmdDZLZ2NVWUxTQlpJd0hLMGlUeHJKNlJVYVNXeEVSUXdGUEplOTlpN1pB0gHHAkFVX3lxTE5lZi04Qkg3bkw0UWY1RzVTZ1R1QzBYTzMzcy11WnZtZ3pvTXc0Tmhkb2w5bG5rS3JQV2dzM21YYmVYZ2RGVHI4VG1XWm16SG5NbG5XQVFwdzZPNzRONjhCbjZmTFpmVUEwYy04WHQ4XzhUTEVCMTZGeU9fQXRmYUQ1N0hYSE9FTE4yZDRNY0xnU2NGVF9GcWZUS2MtdGVsWlR2QTZUU0hpelJ4Um1DN3lsckwwYllsWlNwTUxKcGxRTzR0cm51OS1lb3ZUVTItYzVTem9xUTdRUXptVlZxb3YxMjJHTWxtV2JjWS1rUjFwejBlTWtfb2NIQW84V25PQmltazhzTGNfazRIcEVFdXlRSXg2Z0Viekd0SmMxQ3dQbFNVTlpHbkdaMHNvTTc3dms0VXBQcmxKVHNhTkdWUFZJUVhnT0s2TQ?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "fondamentale",
+     "temi"
+    ],
+    [
+     "giovanni",
+     "temi"
+    ],
+    [
+     "globale",
+     "temi"
+    ],
+    [
+     "industriale",
+     "temi"
+    ],
+    [
+     "orgoglio",
+     "temi"
+    ],
+    [
+     "territorio",
+     "temi"
+    ],
+    [
+     "welfare",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-giovanni-panichelli-sparco-orgoglio-per-volpiano-"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Lazio",
+   "l": "Roma",
+   "a": "da verificare",
+   "x": "Soldati peruviani si trasformano in torce umane durante una manifestazione",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Soldati peruviani si trasformano in torce umane durante una manifestazione    Il Messaggero",
+   "s": [
+    41
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Soldati peruviani si trasformano in torce umane durante una manifestazione",
+     "o": "Il Messaggero",
+     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcnlabE1BZDJWOWFPVWlyT2M3cEJselhWMjlBY3A4bW5ZZ0pOSGNib1JBZHVuTE1MWjI0Tkcwci1taGQtbjZyRnliR1JGdmoyZmtQMk16UFlJR0dNNmppeVNsYklqaTJjQnk3ODBZeGV6WUN3aXRrcU5HY28yNUtsLUtsY0NoMzZGZkY0S1dTMDYycE9jejBvTXo0c3F1UXB3bnBhWS1GN0VocWZBS3dOb0FCS1Z6NEh2akVKNmE0S1hyNDk0OVFpMm9MZ2pXTE5vclhPRW1xY09wcV9BMU5nTHNzcmdkZ9IBuAFBVV95cUxQVF9aY3YzUnlWZnBZYUxwYThDbnhfSFdqc3I5LU5mOWhxX19Td1VxSmJCVDJSaUtPQUhXcEExQS1KUGpwTDVXbkNLQjlNbU5CR1hORlJEMWp1RzR3THEwTDhIaW9yMFVBVXM2WVFhT3JPNjMzNXd4aGo2dmdYS2QzVloyUEpxN0VobHA3VXl1NXM4cXVJV1pkalByUlBzMXI5TThEUzYyZlBIOFZyUUdubEhxYWtRS0M5?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "peruviani trasformano",
+     "temi"
+    ],
+    [
+     "soldati peruviani",
+     "temi"
+    ],
+    [
+     "torce umane",
+     "temi"
+    ],
+    [
+     "trasformano torce",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-soldati-peruviani-si-trasformano-in-torce-umane-d"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Occupazione",
+   "h": "Ambiente e territorio",
+   "r": "Puglia",
+   "l": "Bari",
+   "a": "da verificare",
+   "x": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
+   "m": [
+    "ponte sullo stretto"
+   ],
+   "o": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"    La Gazzetta del Mezzogiorno",
+   "s": [
+    45
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
+     "o": "La Gazzetta del Mezzogiorno",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUzZ2elNyZWRZaTNWWVV6d2lJU1haV1g5MEtieFlDOTlyQlJGR3EzZFoyTmFYUHR1YThTOEtxdFlMX1pjSHVFSU56eTFnbGktTGwzZEQtLThuYW9KbjljOG5HVVplTndrXzBrQUczX1E4S2JMV0xLT1lzT0s3MWVCck96Z2RMQW9UUjN1a00yZDBCcFAwSHRKOC04bXN2V216blNnOU1ISkVPOHZ5dnJkMW1rNlRsWEhZSVNJM1h3WVppdXctSjV3Rlp4cE5Zd1ZvZXN0YUNxNjExaEpjdFNvc2V3QQ?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "ciucci studi",
+     "temi"
+    ],
+    [
+     "confermano grandi",
+     "temi"
+    ],
+    [
+     "grandi benefici",
+     "temi"
+    ],
+    [
+     "ponte sullo stretto",
+     "temi"
+    ],
+    [
+     "stretto ciucci",
+     "temi"
+    ],
+    [
+     "studi confermano",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-ponte-sullo-stretto-ciucci-studi-confermano-grand"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Occupazione",
+   "h": "Lavoro",
+   "r": "Puglia",
+   "l": "Bari",
+   "a": "da verificare",
+   "x": "Ex Ilva, pressing dei sindacati per anticipare il confronto sulle tutele occupazionali",
+   "m": [
+    "ex ilva",
+    "sindacat"
+   ],
+   "o": "Ex Ilva, pressing dei sindacati per anticipare il confronto sulle tutele occupazionali    La Gazzetta del Mezzogiorno",
+   "s": [
+    45
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Ex Ilva, pressing dei sindacati per anticipare il confronto sulle tutele occupazionali",
+     "o": "La Gazzetta del Mezzogiorno",
+     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcTV3ekVvaGdEby0xMVMyUlFjYnpKdDBpTS1IT3VTNkZVUWZ0dkk3WGUtOF9iX2hEdDdEY09RaGgzVC04NkY0OGNfXzJ4OHZLQk1tbkVJWUM0UE41cl9KTXRMNWs1NmZxajV1NmlYdVlodFF0ajR0emc1V3dzeGRBcU0xSFM4bm8zWmlSRl9TMWdBYmRobGNFc01IRVF1cVp1aXZVY1o0OXkwdnhrQzBtQ2pXdVppcWgzT2pReTlUcmRZdU1FSEtPeWlXU2NCUWk1aFc0ODg1SjdpNjRnWE5SU1lqbjFHQdIB5AFBVV95cUxPNU5iZE8ydzI4RkNVbmpMQjZwRXdGR0NqM01MbklaTFlqZ0pxQVpIcGVWSWdCUUJ1OXZHWXZ4SFhBMmtNcnpQbm9vTzVWeWxTam4xRndtcXZUQUpQazRmN0RQMXlRdElHTUkwVmx3dkZULWp3dTFFQWFkcVdrNU91MExicGRuc05YR1VSaS1jUXhzM1dDWk5lUE8xMXF1N2ZFZUlXZU1fWW1VLU1YYWZISVhWbzdZYS1ZMDd6OUx4Y1dUT0h1R1JZVnRMektCTUJPc0dTZlFZbEpEdVpvRHJrSHh2eG8?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "anticipare confronto",
+     "temi"
+    ],
+    [
+     "ex ilva",
+     "vertenze"
+    ],
+    [
+     "ilva pressing",
+     "temi"
+    ],
+    [
+     "pressing sindacati",
+     "temi"
+    ],
+    [
+     "sindacat",
+     "temi"
+    ],
+    [
+     "sindacati anticipare",
+     "temi"
+    ],
+    [
+     "tutele occupazionali",
+     "temi"
+    ]
+   ],
+   "v": "ex-ilva"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Corteo",
+   "h": "Pace e riarmo",
+   "r": "Liguria",
+   "l": "Genova",
+   "a": "da verificare",
+   "x": "Genova, corteo per la pace nel centro città con Tasca e Paglia",
+   "m": [
+    "pace"
+   ],
+   "o": "Genova, corteo per la pace nel centro città con Tasca e Paglia    RaiNews",
+   "s": [
+    53
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Genova, corteo per la pace nel centro città con Tasca e Paglia",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWjlaOWVqYjRYT2twUlpCX0kzemwwb1lQTkQ4TkZycDA4Q1d6c2k2b2I5ZElXbndpWklPRnotYzQxblIxNlBOSWVpa2lvdTZSel9yY2tfSVRNR1JORnRHdWFaaTVsZk9STElZNFFpZ1FWYjQzVi1makJRdTRXQ0F6OFJ3RzdYQi0yWEdlMVZFWEtPSzBYWTUtYmVtVjRCMlZqTVg0aWh5Q05EMDdRMEd6NmhSdDcxRFE5bm5QQWtlNkhldE5Ec0tpME1ya3VLZ1dQZUF2bHdIeUUxek5TcjdQOW1iTWlyVFVBRVJj0gHwAUFVX3lxTE1UdGZBWUpZeFdBOWxJZXF5OENjcXV6bkEwT1JWRTdsNUhPNW9JQjZ1SzlPZThnXzFzbUVEb3FKRjhFU2VGVEtDaFpPTVBlS19aekVPN2ZoNkI2RTFpSmNTVzBsS3NBWG1nOC1vbGg5VlVSSmRKVzZBdWlJbV9MdmJiemlZX2luSkFvUk5CT3lfcFF4Snh4UUZZLS0wRzhoWEhDMW5HYXJmUk5reGU0ZGZySnA2elctem94bjhLWTJ3QVpabEJvRkY2WlduS01aazdyM3djTm9yZ25ybXh4MllEc0IxOEVxOC0zWldsS3BTYQ?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "centro",
+     "temi"
+    ],
+    [
+     "pace",
+     "temi"
+    ],
+    [
+     "tasca",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-genova-corteo-per-la-pace-nel-centro-citt-con-tas"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Sciopero",
+   "h": "Scuola e università",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Scioperi di gennaio 2027, treni e aerei: le date",
+   "m": [
+    "scuola",
+    "student"
+   ],
+   "o": "Scioperi di gennaio 2027, treni e aerei: le date    ScuolaLink",
+   "s": [
+    606,
+    12,
+    27,
+    57,
+    203,
+    91,
+    139,
+    140,
+    221,
+    1162,
+    9,
+    142,
+    54,
+    66,
+    99,
+    108,
+    1161,
+    57
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Trasporti, sanità e giustizia: tutti gli scioperi di gennaio 2027",
+     "o": "Tgcom24",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd3dNMU9FWVhwWUFhZ2JITURPV0xCNHVjQVhtS3BqQWtXYjE0cVBxT3FucFFZM0x4LXlnaXJfdldSNWZVcUZRYUtlbEJfYUdDTDYyQXdkVlM5REh3LTN2MkhmQmJsbUxmekcxelBDWXRkSU9rREpXUWh0V3R6Y0VxNFoxYWZXQU9oWlU0azBkRzhxNzlKZGdNalVqUUbSAWhBVV95cUxOX05pSkRsQXRpdUhkUTRIVkdxSUVFTDJTOGRWdGVXSlY5RHVXb2N6eDhBVWJwVmRaa3pyRFdKMzBlbUFXVy15aVBtanE4WjllOWduLUJVVmJXODdXLWVlNDV2X0xSZ1NmYg?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Scioperi a gennaio 2027: calendario manifestazioni, date e orari",
+     "o": "Sky TG24",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4dk02bjEtdFFQYlF2N3BpcVJJbmx3S05XQzM3V3FqMFFmVm5ob3BzTWJGMHlhdl85ZnF1dkltZEpPRDVkWVVJalpiRk51LXNXTF9iMDlLVzdIZUk4by12TG91VDBxS1IwdUM1aw?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Il 2027 si apre con una nuova ondata di scioperi: tutte le agitazioni già in calendario",
+     "o": "Il Giornale",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVVFVWDc5aWJQRlM3dTdsUEF0ZTd0UXRJdVNWd0xBU3hQVXBlb29KVlpjWThFamhmT0tSVENZS2tmaEV1R1ZoNXBWcGhYdTNrWVBjU0pZYU5zWWYxdmxETkxHTmhFVlhNUVlWaThGcTliRFBaQTBPVGUzU0N3b2RfZ29Ca2M3VkxKVkozTFpBY2lITVYzeE9fMENvUl9OaU5pc2FlaTdfWldKbk1IYmxKdHBEaUs5ZmVOaG5zOXpVQnRJQ0FPMlE?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Gennaio 2027 è un mese pieno di scioperi. Trasporti pubblici, treni, aerei: le date da segnare nel calendario",
+     "o": "Today",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWGlRRnFfRElCVzV2aTFWcWpUX2podUhmWDdNcWktcExCbU9WVjRaeXd0ZlpueVgycjBQX1NNQ3cwSVJBVjk1UU5XaDhuMlBRd0FRUC1QSk9OUWJ1dWtOd1BaODZhcFA5V0l3N1U0OGhKZXh1dkIyS0dnRVUxSS1RQ2ZIdXRtOUwwQmkzRnFzaE9ldTRZeVc0akRrY9IBmwFBVV95cUxOd2Fnd0l1UVdVNS1tM2xVZmNFaHBRSFBBcm9UMGJNMnhGWkJHcmJJRjlfaU9SVS1DV2RaT21wcDJLNHZoamZWYndWakxxclVSdlM5QnNQR0wzSnFwZTZiTFR0TUxYTUd3OWVmVEFVOERPQkpDRFBTVlhLcS16SnVDLWdQWUZLR2FfZmk0cTUxOVJjN3VieE5LczJ3UQ?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Sciopero dei trasporti gennaio 2027: calendario e orari città per città",
+     "o": "Virgilio",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3luNWJTRlZRODk5S2hEaDZBcGJwRTh0LVl0ZkMwX0J1QldWQ3g2R0NQcUFhODRLM2NvcDVZbjhNMkVLQlhDUVB6SUNSTC1mZmZvYVlkU1JhOVJ3Y3VSWFROS1RnQnZQYWpOamJnY1lVMzdOVlZ2bVdXTktyejE3a2dxeTAwOGFqc3J1OG50RF9DbkNBcW81bG12SHYtaEVDaHJvVkM2TE5HbDQ?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Trasporti sanità e giustizia | tutti gli scioperi di gennaio 2027",
+     "o": "Zazoom Social News",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanZLd0JMLTF6WHVxOGFFdzhidkdvSkV2UkxoUTlYTmVIVTRpWnBIS3BSNHFMUTRza0Q0MEhlOXZRTkp0TlJUM1FfYlZDa2xlbHg2YUtYeG5BZ0pxcGR5djR1em1GQjBmVFhERV9LMlNyMzkydDUtRzJpNEV5WlFOeWZ5VktiTmJndmxITTZUd0hIYzdNWlp3bGxpcU0zNXVGaGk1bk1UQzVmUQ?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Gennaio 2027 è un mese pieno di scioperi Trasporti pubblici treni aerei | le date da segnare nel calendario",
+     "o": "Zazoom Social News",
+     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQWNjMGVIa3pabjJPSUxVZ2pWR3BwZXQ5WERyb1ZzZlBwVFhHTGdSWWdHRG9lN0ctSW9PeXAwVERCX0N2MXV0Zm8xU3hRMjdlakk5NGFfV25tczNIbFlUQWlvOGVWdWEtZlc5QjlpcFZXanFWZzVvRko2bmtCajMzVkstRGJhdVhpOGN2UDZzZmxoTXU2cVE2NkFhbFRhclJzZEJsNFJnQ3ZGTS1hME1uQUMtSXZmMjhTWk1FeUhfc0s4R1U3NmtIN29scGF3U2ZYb1l4c3lUQlRpWXhNSFlLcGJB?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Treni, aerei e bus fermi: ecco il calendario completo degli scioperi di gennaio 2027, con tutte le date a rischio e le fasce di garanzia",
+     "o": "Orizzonte Scuola Notizie",
+     "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaWJjMFRxc0Y4TXpLeGRLVTExMGNGVnY0dGFPVERTc0ZERXYtb2JlQ3RhdWdpa3lsbnFYZXRIUDJ5TjViMUVBVUYwN2xaeVZuVm5BYTFSQVB1X3ZCdGRNdm1HUkRVYWFTREhBT3JTNGJ1TGlwQlhoM2JRT0Q4ZG5KSVZrVEV0N2pDUm1DN1JHM3l6QV85bmNRX2thYXlLdFZpUTFSUEtsVDZBWUJlTTlpUmdZczg4MkFaQlhBUGxJRnR3MTVLWEFGNDMzbDFzdGI3X001SUg3d2pRazdQdWRva1JrUHJrRGxCMFdCaGhNZGNzemlhS0tZcw?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Dallo stop nazionale degli aerei a disagi nei trasporti pubblici: il calendario completo degli scioperi di gennaio 2027",
+     "o": "Moveo by Telepass",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iUVhvNDVhanZqeDNvdHRlc2JSZXpoTVg1cndhbkhBSk1PTW1JbE5nd2dLLU8tZkZHZ05xSjQ4N1g5d1ZZZ2tsanNnUXVGNjFKdHJPZXJHQTVQcGN0UHBMSXlHTXVSZTZfZXFF?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Scioperi gennaio 2027, si fermano treni, aerei e trasporto pubblico locale: il calendario con date e orari",
+     "o": "Fanpage",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZHFYdmcxeWtWQ045S3UxYXY4NUprdW5wRTQ1R3A3Rlc5QnozcGRjZ3kyMTB4VjZaTUZDX19vdU45VnMtSWNXeGJPaERLTzd0Y29pdGpBZERtQXJNTlUxaHp1UEZQaVZHUXJTQndmU1JmZUlFVXlUQXJwakxjY3FJcU40WlktTEdIZDBGQTd4U0lTdklralRjbUlGUzc5WjYwMkl6VW9FLW9vcTlOYVRoaWxtYjY4d3J2YkFWdlc0NUZKbHpyaDNOM0lTNTlNRWg2djhZ?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Guida agli scioperi dei trasporti di gennaio 2027: date, orari e fasce di garanzia per treni, aerei e mezzi pubblici",
+     "o": "Moveo by Telepass",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tLUVjQkRaaDFEN0pLNHFrNUk0cnpjU1JYVWVBdG1SZW56N1hMVXBkQ3hXdU9uQ3Z2bDRvQjE5dEdVLTdwaW9mVDF4eEQ2SkxqNDRlTERIaVhzQTZRNXVBSWRnVkFLdzNwWWJKMU9pcjA0ZG9x?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Sciopero treni gennaio 2027, stop nazionale il 19 e 20: orari e fasce garantite",
+     "o": "BusinessMobility.travel",
+     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUdzFWX1ZnUml3UFZpZVV0WUhOUFlqM2lGYXpnTEZCVVVncVJtdTZBU2didWxYRkxVdVRtV1RUSWFtWHdtd2lZaHNtdmNRZFJPVkhienNjY0tqMHAtQy1mdGJSNWdZVG1hNEdmMGM4eWZxZ21zSnFtN3p3?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "I primi scioperi dei trasporti a gennaio. Si parte sabato 9, poi stop ai treni tra il 19 e il 20",
+     "o": "ParmaToday",
+     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQTVXT2drRHh1bFowZ2Z3dTYxd3V2d2s1azlQUmEwU1NkeDJmZ1FYR0JJUTkyeG1PZHJfdkczZm96dkMyZWlXaDM5ZXNKSmxZQ3hWMWFtUDR4N3BmZktidXQ1ZXU5MmZocE5tQVJ6NFdEdi13WUlsUV81WkNFRGpSX0x2MHNwQQ?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "SCIOPERI GENNAIO 2027: le date più critiche da controllare",
+     "o": "Studenti.it",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qMV9kU2JBaEJOTW9PeWtncG1NN0l1cXlTdmpyVXNadFFkcjFOZ3lIWXRqcDM0N3VPVU9KMFgwNkZHOVRMSUpxUHJGZlZZeTE5YXZZUEFqZGgzM2o4SnhnbUtUQm0yUFczNlE?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Scioperi trasporti gennaio 2027: calendario, date e fasce orarie per treni, voli e bus",
+     "o": "Leggo.it",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUW91dXk0YTQwRFhybm83Rk5GRU4taEdDalRWRVZTdzgzbmZobjE5NDZNUktyQXFRUUFkcnYzdF9yZlkzcjYwU05QVUR6TkF1UXlhZGE2VE1qUmRIVDJGRF9qZWJtUjQtUnFPaXBDbW50ZzFHNWFfcnd6UDQ0SFNFdE1QLUFxWDNoamtQY28tSFVOb2RDXzBzT29RR1J0TFhSeVHSAZIBQVVfeXFMTVNlY2ZlY2tMcDhNRF9PM1JBWW1heWlnMmJWVnRac3FSZklJNXdZa0lZZ3lYcWxmY0ZUOGh1UmFwX2Fsc0c2clB6YjM3NWJxM0wxeWMxdGZQTHlwaEhnNTF1c08tc2s2aXVyRGtQWDlBZ2RUbWhoenRhTE1mNEFBNXJPWmQ0ZkV0Tl90dWZKWFNESHc?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Scioperi gennaio 2027: calendario, treni, aerei e bus a rischio",
+     "o": "News Istruzione",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZWZZR2p6MWhJaEkzQWQxa05XMjJwczJQVFNjVGw5dFdpODAyLXRudi15LXBMT1pybFNqZzlhUVZDRnBLSkxFMDJta2pwaWEzeDd5TUR2cW1wMnZGWmhJLW02TnU3Wm1FYnZ5aFJ4Z3A3UzVSeFRGcjlhV3phMVFkcUxqTFFhLVExRXVVQ1hBNjN0UdIBlwFBVV95cUxNRjZjRXBRQnJHLUhjV1pKa1laOGhJVzlIYncxcTczR3RwWktRUU9xNW9xbkJobzdLakk4TWg4REpkd2lmRVFKVkVBcV9JY1pzR2dOZnpEVGpkczgyd1kwOC1za0hXN3RLQmJqNlFndVEtd3RqLXdMclhTTmdtSnhVX056RHBUYmZ1OFlyRDdxNkdRUkZiNTFV?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Il 2027 si apre con una nuova ondata di scioperi: tutte le agitazioni già in calendario",
+     "o": "il Giornale",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVVFVWDc5aWJQRlM3dTdsUEF0ZTd0UXRJdVNWd0xBU3hQVXBlb29KVlpjWThFamhmT0tSVENZS2tmaEV1R1ZoNXBWcGhYdTNrWVBjU0pZYU5zWWYxdmxETkxHTmhFVlhNUVlWaThGcTliRFBaQTBPVGUzU0N3b2RfZ29Ca2M3VkxKVkozTFpBY2lITVYzeE9fMENvUl9OaU5pc2FlaTdfWldKbk1IYmxKdHBEaUs5ZmVOaG5zOXpVQnRJQ0FPMlE?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Gennaio 2027, mese di scioperi: tutte le date da segnare per trasporti, aerei e giustizia",
+     "o": "bigodino.it",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTjhQLWE1UEhSVksyX0Fvdi1IWFpweUk4Qk9NSEJnUU9kc0hZa2dyVnpIOXN5dk5oY0xUbi1MUFRQVUtYYTNZMEF1ZmFIaEVpSmZZelJySmN4VUtrYlQyQ1J2UjVOZFhNUHBJalNyeGlnTGw3bS04N0dlNnZYWGM1VEI2eThkTnNEcGZ0T0NwV2JVMU5O?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Scioperi gennaio 2027, calendario con date e orari di treni, aerei e trasporto pubblico locale",
+     "o": "bigodino.it",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTDhhRWZzREx6SHotY0RPVjhWbkZhQXEzdWtrSXJwTFJ1X0R1LVB2eHhCSnBGY3ZrSGRQSHpWOVZNbWRHcnZtaGVBYmZLLXBrZmltWW9UV01rRWhmdG4xVXlYQ21HUTBvZDk0cWZXSFBvZFBESll6ZkNtdEJFWEc4b2U5VTB5T1ZaZktIUDlvTkFLVU9ySnFLZThrdW1QdjhXNE5kS0tBa3E3MzNhVTF5SGNCZ3d4RWZZMlE?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Scioperi di gennaio 2027, treni e aerei: le date",
+     "o": "ScuolaLink",
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRzFmbmwzZDJBMVBMVENoUWZ5NEppTjNKQWs5RzVoS3JPQVFhdTMza0NMYkJnYUNtVkd2a09zVWFoZnU2Q05MUUNZZlRqa01mNktsMzRLUEVucGZEWnV2b1FSaGI1eGxmaE1HRUZ5OTl0bFdYSHhHRG1yQVNTNTVSZlh2c192NzRrT0ln?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Scioperi dei trasporti a gennaio 2027, le date più critiche e le fasce garantite",
+     "o": "Zazoom Social News",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMFppSzZIZDFYb1RTNE13andwZTJ4bmowUlJNc09JeVRKQWpPUjdZelJiS0ZUUi1faHVJazBONEoxSnV6N2VDOW5LaldEbDR0YnJ5aXVtSDRPWXRNeUlaQ1lfWDVKeTdSNW1vNTZhZUd1cnRSMHkydmpyZnhrWnlsa3ZneW5ObXgyZjFqLWlkT213Ym1pcGgzNWc3LVNjYWl0dThpVlpwVlFKdUxuYTRiWmJmdlJndkMya2hsVWhMMGwzNFNfTkNqdV9odw?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Treni aerei e bus fermi | ecco il calendario completo degli scioperi di gennaio 2027 con tutte le date a rischio e le fasce di garanzia",
+     "o": "Zazoom Social News",
+     "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdXh3aFlVTkFlQmc0QlNPNjNvVHg0OWdudFVjb1lLTElUM0t6WnN5dHgyTkhuZXpYQVhROTF0ZzB4OTNDeXdXR1JHcmk2SklRN2xqSDZ1bk9zdTVSV1N5c2h4bnJES3RxZjB1U3VMaTlmdnllTHgtRWZtSkRKMm0tQmZKc18tRXY5Qld0SDJxa1NpS1BrV0hSeExjczZDdU1CczlLcWs2WFdSaTZlaVZGWTlZcFRabG9rQ0pxWTVnRGlJS25tYTRGdm5nSGx5aGhhQS1ESk9NTzNraC1UMEpqOTdULThFYlFkRkF3aXRIOXhwOFhETHRmR1FHeTlQVUZKNUVqbnF0RQ?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Portogallo, sciopero del personale di cabina EasyJet fino al 3 gennaio: cancellati 280 voli",
+     "o": "Euronews",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU2lVcHNYTTQ3YmVJenhIMFhxWk8yWlJlVXdzc2NHUHRhcXQyUGRCM2Fja0t4bzdaZmc3V2RBUEkxeEdWUEVJbFJreFlNalQ2Nmk2WTF6RXRZQlJRM0hmU2tqMC1fdi1Ecjh6SUd5MFd6XzNSaUpVOFBRakhHRlI4ekppUS1Fejd1aGJxZkhIczN5V09kVTBJYWIyV04xUFJNZ3E0a1hHVklrRjFDbDNPUE1lanExd1VvWnFoN3VURXBBZw?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Portogallo, sciopero degli assistenti di volo Easyjet fino al 3 gennaio: già cancellati 280 voli",
+     "o": "Euronews",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT1JVdm9qNVA2QVBUZjFoNEk5OTdzVE9yQVBZTnNkcDM1cnJ4aFo1WXpKSHFuTDE3UnBCajVBR016a09ZTF9HSGdyOTI5M21uZmhaVVB4SHpOOUZLYVE5YnFyenc3VFNaSHR4bTF1Ni1IRkc4VjhrZGVGOVRiQ2RyTUxvQk5QWTVTMGJwMU01bHBCcE9TZHpTaHRaTWpjZFRwbnZFdVFLWDV6cmpwcmhiM1V1bDhzcTFpS0E0ajlTTXlaZw?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Portogallo, sciopero degli assistenti di volo Easyjet: cancellati 280 voli fino al 3 gennaio",
+     "o": "Euronews",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY09QeG9TdUE5NVg5WDI1OVFaX1U3NFhKMDZ1UFBQcWhjWGIzZWdGdHVjVGU1VThGbVM0VU9VWFpRRXNhMkpfZk1ubE4ySjdaVHN5QmJ3Y016OUE5S0pMb012WkVOb3F0U1RCV3NiS2ZzTTdHMlFMZVRZLTZIVldXMER2WU00QV9hTTlKYi04a3NUd1F5RkdyVVoxMjMtTkVSc2JJWDltTHZ4RFJOcGU0VWhOanMwbmRYUGo0Sm9OYUtwTW8?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Portogallo, sciopero degli assistenti di volo Easyjet fino al 3 gennaio: cancellati 280 voli",
+     "o": "Euronews",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUWEyN1l3QzV2bFhhV3VmTmtrMEw4NWx3M2NJWGN3dUphZUdRbGI3QXhiaUVmVEZIOWZkZ0ZCQnRVUENlYV9UVk1zX0tGdnluTTNJalhwak5XZFFGLWxuWXJhM0pUa1ZlTGdIeU1IaVlDa0E3c19aa3VQXzY4VVRfb2VBSkVfOE1sak93Wjh4VEc2RW9TdWdvVHBKWEszRHNRYXBLUzhmMVh6QUxNTWp4aE1KMHIzbHVGOEhiUW1HOTd5WVU?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "terms": [
+    [
+     "2027 treni",
+     "temi"
+    ],
+    [
+     "date",
+     "temi"
+    ],
+    [
+     "gennaio 2027",
+     "temi"
+    ],
+    [
+     "scuola",
+     "temi"
+    ],
+    [
+     "student",
+     "temi"
+    ],
+    [
+     "treni aerei",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-scioperi-di-gennaio-2027-treni-e-aerei-le-date"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Blocco",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Bonifici online bloccati per tre giorni: ecco chi non potrà farli",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Bonifici online bloccati per tre giorni: ecco chi non potrà farli    Libero Quotidiano",
+   "s": [
+    58
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Bonifici online bloccati per tre giorni: ecco chi non potrà farli",
+     "o": "Libero",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZUZLSkx2NEJ2U0hKd1ZseEt0ZS1SS0NiaGN5dTNrbEU2VnlsdGhiTjFka24zbGFZMmVLYjZfVjdCazIwWkxYRUtsTFFXMWtyUFZiT1Fzc1FOZDVvNU5tdVdaQ21TajNVTkRia3JjZ2xWVC1MUmh4bVZWVDdmNm8yNUhiNWtLNnVyVkVUTk1ORGN3ZHU1aW41MTRjU2JrTk1IYTVSWXd4LTV1U0syaUE?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "bonifici",
+     "temi"
+    ],
+    [
+     "ecco",
+     "temi"
+    ],
+    [
+     "online bloccati",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-bonifici-online-bloccati-per-tre-giorni-ecco-chi-"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Sciopero",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Calcio: Gattuso, 'sciopero tifosi? Sono molto arrabbiato, meglio se sto zitto..'",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Calcio: Gattuso, 'sciopero tifosi? Sono molto arrabbiato, meglio se sto zitto..'    QS Quotidiano Sportivo",
+   "s": [
+    11
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Calcio: Gattuso, 'sciopero tifosi? Sono molto arrabbiato, meglio se sto zitto..'",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSkR6QW1uMHNGQmtueEVwNjlIdFJSNFVDZW0zazV6blNqRUd1X2FxOGotV1cyeUJfWTIxNEJtRDZDdnEyTDI5R1lUbUhocWpDTW1mcW5OOE5WZkJESW9qSlhGb09wS2JrcFFPMFZpVjlncVVyNFJ0OHZTZ1FUQk1aa3RBWVhNemE5MVhj?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "'sciopero",
+     "temi"
+    ],
+    [
+     "calcio",
+     "temi"
+    ],
+    [
+     "gattuso",
+     "temi"
+    ],
+    [
+     "meglio",
+     "temi"
+    ],
+    [
+     "tifosi",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-calcio-gattuso-sciopero-tifosi-sono-molto-arrabbi"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "protesta sociale Archives",
+   "m": [
+    "da verificare"
+   ],
+   "o": "protesta sociale Archives    Pressenza - International Press Agency",
+   "s": [
+    65
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "protesta sociale Archives",
+     "o": "Pressenza",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ENEJ3N2tQZC1QS1U1TnZkemVMVVJrakZIM3Y5clFzN3NONHZGTnNzRDRUc2hMX21DcWM3Vk9DbEtjNE5TNm5jRlU2cFMzeWk0Zi1tSms5TDhTUzg?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "archives",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-protesta-sociale-archives"
+  },
+  {
+   "d": "2027-01-01",
    "t": "Corteo",
    "h": "Diritti e libertà",
    "r": "Lazio",
@@ -324960,150 +325919,6 @@
     ]
    ],
    "v": "e-2027-01-01-roma-parade-di-capodanno-2027-orari-percorso-del-"
-  },
-  {
-   "d": "2027-01-01",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Emilia-Romagna",
-   "l": "Bologna",
-   "a": "da verificare",
-   "x": "Attacco a Cuba, Bologna si muove: oggi il presidio in solidarietà. La chiamata di Lepore: \"L'1 gennaio in marcia\"",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Attacco a Cuba, Bologna si muove: oggi il presidio in solidarietà. La chiamata di Lepore: \"L'1 gennaio in marcia\"    Il Resto del Carlino",
-   "s": [
-    37
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Attacco a Cuba, Bologna si muove: oggi il presidio in solidarietà. La chiamata di Lepore: \"L'1 gennaio in marcia\"",
-     "o": "Il Resto del Carlino",
-     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbU5TVURES1dFOUxpU0x1Vk8ySWs4TXBhWmZWOWRMaDdLRlZXYS1odUY5WDhMS213dnFSZ0loYS1MU296UmpKTmNMZlUwZ2FEdlFSYk1zQkxRd2V0b2dSeHl3SU10U242Q0hQSjBXMUpvQUtaWGNaTF9vVEg3dm1QWXBUc3E4Y01RVFFwSmQxOA?oc=5",
-     "d": "2026-12-28"
-    }
-   ],
-   "terms": [
-    [
-     "attacco cuba",
-     "temi"
-    ],
-    [
-     "chiamata",
-     "temi"
-    ],
-    [
-     "gennaio",
-     "temi"
-    ],
-    [
-     "lepore",
-     "temi"
-    ],
-    [
-     "marcia",
-     "temi"
-    ],
-    [
-     "muove",
-     "temi"
-    ],
-    [
-     "solidarietà",
-     "temi"
-    ]
-   ],
-   "v": "e-2027-01-01-attacco-a-cuba-bologna-si-muove-oggi-il-presidio-"
-  },
-  {
-   "d": "2027-01-01",
-   "t": "Sciopero",
-   "h": "Diritti e libertà",
-   "r": "Piemonte",
-   "l": "Torino",
-   "a": "da verificare",
-   "x": "Sciopero, a Torino in piazza anche le maestre precarie",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Sciopero, a Torino in piazza anche le maestre precarie    Il Messaggero",
-   "s": [
-    41
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Sciopero, a Torino in piazza anche le maestre precarie",
-     "o": "Il Messaggero",
-     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTVptUmE3aEFhRlNlZXRvZVd4NEpkSlF5RlM0NjBnVkdndWpwMnNKMW5McjgxYjhZcHlzT2xkaEJXdzJxenhFX2JOSGpMUEJJMzh5ZVhfRTlxLTFBYnRDbERaMnRfWF9xNF92b1I2RmwxSjBYbUZSRmFxVmR2YkZkeEVqNFhKa0NqQTdEQjBsMFRLREJDU21UZm4yOTd5VHF4V0hwbm11b2Q1ZHZkTGx2V196WFNLYVdKYU9KSWlwQTBjN0I1Q0Rr0gGYAUFVX3lxTE9LM0w5YjBCRi1JLThEMlVXUjlDdHZXZm85ZzRnX1M5LXQtMHZpeTB0aDB2eFdxcDFvTUVDYU91aGFRMXI3OVZFYUZZUTFENVFGdERWclJFbm1ENmEtd2tmOWtVM181Z0lab1IwRHdqc2NFQXBBWkVrZ1BWUzRLVmVRRjJ0R3FiM3d5c2VJT1J0ZmFnTk5xQWFx?oc=5",
-     "d": "2027-01-01"
-    }
-   ],
-   "terms": [
-    [
-     "piazza",
-     "temi"
-    ],
-    [
-     "precarie",
-     "temi"
-    ]
-   ],
-   "v": "e-2027-01-01-sciopero-a-torino-in-piazza-anche-le-maestre-prec"
-  },
-  {
-   "d": "2027-01-01",
-   "t": "Occupazione",
-   "h": "Ambiente e territorio",
-   "r": "Puglia",
-   "l": "Bari",
-   "a": "da verificare",
-   "x": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
-   "m": [
-    "ponte sullo stretto"
-   ],
-   "o": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"    La Gazzetta del Mezzogiorno",
-   "s": [
-    45
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
-     "o": "La Gazzetta del Mezzogiorno",
-     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeVBDTzlzTTMxbW52dWdqSUVGZjdVeDlCa1lBS2pxSUxVSE1LQnF1d0ViRTYwSDhraS1jbWhKR09MOWkxMmsxRHlEcGg2UU42LW1mYlA3RGZCM3FhTjBrVzdHSWpXOE8wM3VRMllINUlaNUxkcGdvdnYzSmZ3QXRHbGdqWFN2THVweG5QVlBDNUppNUlWYkNudlprd0dPY2l3RGFRVHFIQzBLRHpaVVFZSXMyaEFtU051cl9FREJfUGU2NG5HQ2tlS1gzeUhvN0pvRG9kOWp3UzQyNXNHdHNUSW1oUQ?oc=5",
-     "d": "2027-01-01"
-    }
-   ],
-   "terms": [
-    [
-     "ciucci studi",
-     "temi"
-    ],
-    [
-     "confermano grandi",
-     "temi"
-    ],
-    [
-     "grandi benefici",
-     "temi"
-    ],
-    [
-     "ponte sullo stretto",
-     "temi"
-    ],
-    [
-     "stretto ciucci",
-     "temi"
-    ],
-    [
-     "studi confermano",
-     "temi"
-    ]
-   ],
-   "v": "e-2027-01-01-ponte-sullo-stretto-ciucci-studi-confermano-grand"
   },
   {
    "d": "2027-01-01",
@@ -325249,10 +326064,6 @@
      "temi"
     ],
     [
-     "bloccati",
-     "temi"
-    ],
-    [
      "conti",
      "temi"
     ],
@@ -325269,7 +326080,7 @@
      "temi"
     ],
     [
-     "online",
+     "online bloccati",
      "temi"
     ],
     [
@@ -325515,18 +326326,25 @@
    "r": "Nazionale",
    "l": "Oltranza",
    "a": "da verificare",
-   "x": "Sciopero aerei il 15 gennaio 2027: stop di 24 ore del personale ENAV",
+   "x": "Sciopero aereo Italia 15 gennaio 2027: ENAV e Techno Sky",
    "m": [
     "da verificare"
    ],
-   "o": "Sciopero aerei il 15 gennaio 2027: stop di 24 ore del personale ENAV    https://web.sassaresemedio.it/",
+   "o": "Sciopero aereo Italia 15 gennaio 2027: ENAV e Techno Sky    Pixidia",
    "s": [
     606,
+    245,
     659,
     1146
    ],
    "auto": true,
    "news": [
+    {
+     "t": "Sciopero aereo Italia 15 gennaio 2027: ENAV e Techno Sky",
+     "o": "Pixidia",
+     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vWHJISk1IVnZ4czU5RjdQQVRPYThBY0JscTVLa19fZVNOTzRfV3g2aUxlcE4wWWM1Ni1ST0Q3Xzk3MkZwbElPaVl2c0ExbEVVWWpYdTFQNjRNcWo0MVJ3dnB0MWdfMmhDM2p1MUJMWnBjb21KR2RsRWw4Zw?oc=5",
+     "d": "2026-12-27"
+    },
     {
      "t": "Sciopero aerei il 15 gennaio 2027: stop di 24 ore del personale ENAV",
      "o": "https://web.sassaresemedio.it/",
@@ -325548,23 +326366,15 @@
    ],
    "terms": [
     [
-     "2027 stop",
-     "temi"
-    ],
-    [
-     "aerei",
+     "aereo",
      "temi"
     ],
     [
      "gennaio 2027",
      "temi"
-    ],
-    [
-     "personale",
-     "temi"
     ]
    ],
-   "v": "e-2027-01-15-sciopero-aerei-il-15-gennaio-2027-stop-di-24-ore-"
+   "v": "e-2027-01-15-sciopero-aereo-italia-15-gennaio-2027-enav-e-tech"
   },
   {
    "d": "2027-01-20",
