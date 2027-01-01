@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:44",
+ "updated": "2027-01-01T07:14",
  "sources": [
   [
    "CGIL · calendario scioperi 12–18 ott",
@@ -5805,6 +5805,11 @@
    "Amiatanews",
    "Online",
    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON3kybkQ1enloUFFnWW5HN213UmJCMnZyRVlvYm9GXzRiVG9NUWV1ekI5d0VyeXQtdWtOeWtsWXhtZ3RzQ2VLRjBvODdoNnpNRk04ZUlwaGVOelROaUhnS0hfUHd6S01ycmdBWXdYazMzNEJlS3FOTVRualljMlNORGJXRWoweGs5bDFVQ1BNeFp4REpRWjJuM0I5VEU1UTdFOUdzR2F3YkNDcVFsZzEyWkVSVlpZMG9C?oc=5"
+  ],
+  [
+   "bigodino.it",
+   "Online",
+   "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTDhhRWZzREx6SHotY0RPVjhWbkZhQXEzdWtrSXJwTFJ1X0R1LVB2eHhCSnBGY3ZrSGRQSHpWOVZNbWRHcnZtaGVBYmZLLXBrZmltWW9UV01rRWhmdG4xVXlYQ21HUTBvZDk0cWZXSFBvZFBESll6ZkNtdEJFWEc4b2U5VTB5T1ZaZktIUDlvTkFLVU9ySnFLZThrdW1QdjhXNE5kS0tBa3E3MzNhVTF5SGNCZ3d4RWZZMlE?oc=5"
   ]
  ],
  "panel": {
@@ -21933,16 +21938,16 @@
    "t": "Il Natale della Royal Family: Louis guida il corteo e George è già alto quanto papà William"
   },
   {
+   "id": "e-2026-12-25-domani-sciopero-sindacati-autonomi-treni-a-rischi",
+   "t": "Domani sciopero sindacati autonomi, treni a rischio già stasera"
+  },
+  {
    "id": "e-2026-12-25-chiusura-henkel-anche-quadrini-al-presidio-dei-la",
    "t": "Chiusura Henkel, anche Quadrini al presidio dei lavoratori a Ferentino"
   },
   {
    "id": "e-2026-12-25-sciopero-metro-londra-gennaio-sospeso-date-di-feb",
    "t": "Sciopero metro Londra : gennaio sospeso, date di febbraio"
-  },
-  {
-   "id": "e-2026-12-25-arriva-un-nuovo-sciopero-generale-a-dicembre-conv",
-   "t": "Arriva un nuovo sciopero generale a dicembre, convolti anche treni, mezzi e autostrade: cosa sappiamo finora"
   },
   {
    "id": "e-2026-12-25-sciopero-10mila-in-piazza-corteo-pacifico-tra-ban",
@@ -22033,12 +22038,8 @@
    "t": "A Parigi si sono verificati cortei spontanei e non autorizzati di giovani manifestanti, sgomberati dalla polizia"
   },
   {
-   "id": "e-2026-12-26-scioperi-gennaio-2027-le-26-date-tra-treni-voli-e",
-   "t": "Scioperi gennaio 2027, le 26 date tra treni, voli e bus"
-  },
-  {
-   "id": "e-2026-12-26-in-corso-lo-sciopero-generale-attenzione-a-traspo",
-   "t": "È in corso lo sciopero generale. Attenzione a trasporti e servizi"
+   "id": "e-2026-12-26-sciopero-trasporti-francia-gennaio-2027-parigi-sn",
+   "t": "Sciopero trasporti Francia gennaio 2027: Parigi, SNCF, RATP e viaggiatori business"
   },
   {
    "id": "e-2026-12-26-spagna-autisti-verso-lo-sciopero-a-oltranza-per-c",
@@ -22081,8 +22082,8 @@
    "t": "“Anch’io ho dimenticato mia figlia come in ‘Mamma, ho perso l’aereo’. Momenti folli, siamo saliti sul corteo di auto e siamo partiti, l’abbiamo lasciata al Cremlino. È stato traumatico”: il racconto di Hillary Clinton"
   },
   {
-   "id": "e-2026-12-27-milano-alla-guida-del-corteo-pro-pal-proprio-lui-",
-   "t": "Milano, alla guida del corteo pro-Pal proprio lui..."
+   "id": "e-2026-12-27-milano-al-corteo-pro-palestina-sfila-anche-yousse",
+   "t": "Milano, al corteo pro Palestina sfila anche Youssef Siher"
   },
   {
    "id": "e-2026-12-27-la-protesta-dei-genitori-contro-il-caro-scuola",
@@ -22141,8 +22142,8 @@
    "t": "Livorno, 18enne accoltellato nella movida: residenti chiedono un presidio fisso"
   },
   {
-   "id": "e-2026-12-27-golfo-e-latina-scioperi-a-gennaio-2027-le-date-pe",
-   "t": "Golfo e Latina, scioperi a gennaio 2027: le date per treni, bus e voli"
+   "id": "e-2026-12-27-sciopero-treni-gennaio-2027-stop-nazionale-il-19-",
+   "t": "Sciopero treni gennaio 2027, stop nazionale il 19 e 20: orari e fasce garantite"
   },
   {
    "id": "e-2026-12-27-sospeso-il-presidio-dei-lavoratori-adi",
@@ -22413,12 +22414,8 @@
    "t": "Hong Kong Manifestazione Contro Cina"
   },
   {
-   "id": "e-2026-12-29-prof-e-studenti-per-una-scuola-migliore-corteo-a-",
-   "t": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara"
-  },
-  {
-   "id": "e-2026-12-29-ascoli-beko-il-2027-sar-l-anno-della-verit-comuna",
-   "t": "Ascoli: Beko, il 2027 sarà l’anno della verità: Comunanza attende risposte su produzione e occupazione"
+   "id": "e-2026-12-29-beko-il-2027-sar-l-anno-della-verit-comunanza-att",
+   "t": "Beko, il 2027 sarà l’anno della verità: Comunanza attende risposte su produzione e occupazione"
   },
   {
    "id": "e-2026-12-29-a-tel-aviv-32-persone-sono-state-arrestate-durant",
@@ -22429,12 +22426,16 @@
    "t": "Scioperi trasporti, Filt: “Da Salvini solo slogan populisti”"
   },
   {
+   "id": "e-2026-12-29-in-spagna-si-prepara-uno-sciopero-a-oltranza-dei-",
+   "t": "In Spagna si prepara uno sciopero a oltranza dei camionisti"
+  },
+  {
    "id": "e-2026-12-29-bus-extraurbani-24-ore-di-sciopero-attualit-firen",
    "t": "Bus extraurbani, 24 ore di sciopero | Attualità FIRENZE"
   },
   {
-   "id": "e-2026-12-29-in-spagna-si-prepara-uno-sciopero-a-oltranza-dei-",
-   "t": "In Spagna si prepara uno sciopero a oltranza dei camionisti"
+   "id": "e-2026-12-29-prof-e-studenti-per-una-scuola-migliore-corteo-a-",
+   "t": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara"
   },
   {
    "id": "e-2026-12-29-aqp-scontro-sindacati-management-proclamato-lo-st",
@@ -22529,12 +22530,12 @@
    "t": "Samuel Fabbri, bolognese a Cuba: \"La situazione qui è surreale. Social bloccati e manipolati\""
   },
   {
-   "id": "e-2026-12-30-protesta-di-attivisti-antispecisti-indipendenti-b",
-   "t": "Protesta di Attivisti antispecisti indipendenti: \"Basta uccidere animali, cibiamoci di vegetali\""
-  },
-  {
    "id": "e-2026-12-30-dipendenti-comunali-mancano-tre-milioni-per-pagar",
    "t": "Dipendenti comunali. Mancano tre milioni per pagare i bonus. Scoppia la protesta"
+  },
+  {
+   "id": "e-2026-12-30-protesta-di-attivisti-antispecisti-indipendenti-b",
+   "t": "Protesta di Attivisti antispecisti indipendenti: \"Basta uccidere animali, cibiamoci di vegetali\""
   },
   {
    "id": "e-2026-12-30-deruta-il-nido-d-argento-compie-20-anni-un-presid",
@@ -22581,10 +22582,6 @@
    "t": "Video. Cubani della diaspora protestano contro il regime a Madrid"
   },
   {
-   "id": "e-2026-12-30-quando-tradizione-fa-rima-con-occupazione-",
-   "t": "Quando \"tradizione\" fa rima con \"occupazione\""
-  },
-  {
    "id": "e-2026-12-30-lezioni-solo-online-l-iran-ha-paura-degli-student",
    "t": "Lezioni solo online: l’Iran ha paura degli studenti, a un anno dalle proteste"
   },
@@ -22603,6 +22600,10 @@
   {
    "id": "e-2026-12-30-torino-mirafiori-capodanno-in-presidio-per-330-in",
    "t": "Torino Mirafiori: capodanno in presidio per 330 interinali non ancora confermati da Stellantis"
+  },
+  {
+   "id": "e-2026-12-30-quando-tradizione-fa-rima-con-occupazione-",
+   "t": "Quando \"tradizione\" fa rima con \"occupazione\""
   },
   {
    "id": "e-2026-12-30-pavia-cariche-della-polizia-al-presidio-si-cobas-",
@@ -22633,14 +22634,6 @@
    "t": "Il Comune Crans-Montana oggi rimuoverà il telo bianco davanti a memoriale"
   },
   {
-   "id": "e-2026-12-31-ryanair-il-capo-parte-per-le-ferie-ma-finisce-a-c",
-   "t": "Ryanair, il capo parte per le ferie ma finisce a controllare i bagagli dei passeggeri al gate: quattro bloccati"
-  },
-  {
-   "id": "e-2026-12-31-lascia-qui-i-tuoi-pensieri-all-aeroporto-di-phila",
-   "t": "“Lascia qui i tuoi pensieri”: all’aeroporto di Philadelphia arriva il deposito dei bagagli emotivi"
-  },
-  {
    "id": "e-2026-12-31-verezzi-rubinetti-chiusi-la-protesta-del-sindaco-",
    "t": "Verezzi rubinetti chiusi, la protesta del sindaco: “Un ritardo inaccettabile”"
   },
@@ -22657,8 +22650,8 @@
    "t": "\"No alla chiusura del punto nascita\". L’opposizione lancia la manifestazione"
   },
   {
-   "id": "e-2026-12-31-fiorentina-monta-la-protesta-carote-e-letame-dava",
-   "t": "Fiorentina, monta la protesta: carote e letame davanti al Viola Park. Striscioni anche al Franchi: “Questo clima l’avete creato voi”"
+   "id": "e-2026-12-31-fiorentina-il-giorno-della-protesta-dei-tifosi-la",
+   "t": "Fiorentina, è il giorno della protesta dei tifosi. La rabbia viola arriva al Viola Park"
   },
   {
    "id": "e-2026-12-31-portovenere-isolata-la-protesta-di-consorzio-turi",
@@ -22673,16 +22666,12 @@
    "t": "Aeroporto, dubbi dei lavoratori. Le richieste del sindacato Cub: \"Continuità occupazionale\""
   },
   {
-   "id": "e-2026-12-31-soldati-peruviani-si-trasformano-in-torce-umane-d",
-   "t": "Soldati peruviani si trasformano in torce umane durante una manifestazione"
-  },
-  {
    "id": "e-2026-12-31-manifestazione-per-i-mar-a-viterbo",
    "t": "Manifestazione per i marò a Viterbo"
   },
   {
-   "id": "e-2026-12-31-ponte-sullo-stretto-ciucci-studi-confermano-grand",
-   "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\""
+   "id": "e-2026-12-31-soldati-peruviani-si-trasformano-in-torce-umane-d",
+   "t": "Soldati peruviani si trasformano in torce umane durante una manifestazione"
   },
   {
    "id": "e-2026-12-31-cgil-cisl-e-uil-sciopero-dei-lavoratori-eurospin-",
@@ -22709,8 +22698,8 @@
    "t": "Tragedia in Kashmir: dopo i morti, i villaggi sepolti dalla neve arrivano le proteste: accelerate i soccorsi"
   },
   {
-   "id": "e-2026-12-31-sciopero-trasporto-aereo",
-   "t": "Sciopero Trasporto Aereo"
+   "id": "e-2026-12-31-manifestazione-roma",
+   "t": "Manifestazione Roma"
   },
   {
    "id": "e-2026-12-31-manifestazione-contro-l-ice-a-springfield-dopo-un",
@@ -22729,16 +22718,36 @@
    "t": "CCOO chiama 45.000 fattorini alla seconda giornata di sciopero del delivery il 1 gennaio"
   },
   {
+   "id": "e-2026-12-31-prof-e-studenti-per-una-scuola-migliore-corteo-a-",
+   "t": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara"
+  },
+  {
+   "id": "e-2026-12-31-caro-gasolio-trattori-in-presidio-su-aurelia-e-pa",
+   "t": "Caro gasolio, trattori in presidio su Aurelia e Palermo-Agrigento"
+  },
+  {
+   "id": "e-2026-12-31-ryanair-il-capo-parte-per-le-ferie-ma-finisce-a-c",
+   "t": "Ryanair, il capo parte per le ferie ma finisce a controllare i bagagli dei passeggeri al gate: quattro bloccati"
+  },
+  {
+   "id": "e-2026-12-31-lascia-qui-i-tuoi-pensieri-all-aeroporto-di-phila",
+   "t": "“Lascia qui i tuoi pensieri”: all’aeroporto di Philadelphia arriva il deposito dei bagagli emotivi"
+  },
+  {
+   "id": "e-2026-12-31-ponte-sullo-stretto-ciucci-studi-confermano-grand",
+   "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\""
+  },
+  {
+   "id": "e-2026-12-31-sciopero-trasporto-aereo",
+   "t": "Sciopero Trasporto Aereo"
+  },
+  {
    "id": "e-2026-12-31-mattarella-stagione-difficile-ritrovare-la-fiduci",
    "t": "Mattarella: 'Stagione difficile, ritrovare la fiducia e ricercare la pace'"
   },
   {
    "id": "e-2026-12-31-fdi-d-la-linea-ai-parlamentari-sulle-bombe-usa-su",
    "t": "FdI dà la linea ai parlamentari sulle bombe Usa su Cuba: “Solo un’operazione chirurgica”"
-  },
-  {
-   "id": "e-2026-12-31-prof-e-studenti-per-una-scuola-migliore-corteo-a-",
-   "t": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara"
   },
   {
    "id": "e-2026-12-31-il-nostro-augurio-per-il-2027-ribelliamoci-a-un-m",
@@ -22749,8 +22758,20 @@
    "t": "Sciopero treni CP Portogallo 31 dicembre 2026: cosa circola"
   },
   {
+   "id": "e-2027-01-01-roma-parade-di-capodanno-2027-orari-percorso-del-",
+   "t": "Roma Parade di Capodanno 2027: orari, percorso del corteo e programma della 20ª edizione"
+  },
+  {
    "id": "e-2027-01-01-attacco-a-cuba-bologna-si-muove-oggi-il-presidio-",
    "t": "Attacco a Cuba, Bologna si muove: oggi il presidio in solidarietà. La chiamata di Lepore: \"L'1 gennaio in marcia\""
+  },
+  {
+   "id": "e-2027-01-01-sciopero-a-torino-in-piazza-anche-le-maestre-prec",
+   "t": "Sciopero, a Torino in piazza anche le maestre precarie"
+  },
+  {
+   "id": "e-2027-01-01-ponte-sullo-stretto-ciucci-studi-confermano-grand",
+   "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\""
   },
   {
    "id": "e-2027-01-01-ccoo-chiama-45-000-fattorini-alla-seconda-giornat",
@@ -22781,8 +22802,8 @@
    "t": "Porto Marghera hub dei materiali ferrosi rubati a Gaza? Da Venezia esposto in Procura e presidio sabato 9 gennaio."
   },
   {
-   "id": "e-2027-01-15-sciopero-aereo-italia-15-gennaio-2027-enav-e-tech",
-   "t": "Sciopero aereo Italia 15 gennaio 2027: ENAV e Techno Sky"
+   "id": "e-2027-01-15-sciopero-aerei-il-15-gennaio-2027-stop-di-24-ore-",
+   "t": "Sciopero aerei il 15 gennaio 2027: stop di 24 ore del personale ENAV"
   },
   {
    "id": "e-2027-01-20-sciopero-19-e-20-gennaio-2027-possibile-stop-anch",
@@ -22871,6 +22892,10 @@
   {
    "id": "e-2027-11-20-sciopero-generale-del-20-novembre-gli-edili-della",
    "t": "Sciopero generale del 20 novembre, gli edili della Fillea Cgil in piazza a Cosenza con il Segretario Generale Antonio Di Franco"
+  },
+  {
+   "id": "e-2027-12-31-sciopero-treni-cp-portogallo-31-dicembre-2026-cos",
+   "t": "Sciopero treni CP Portogallo 31 dicembre 2026: cosa circola"
   }
  ],
  "events": [
@@ -56322,10 +56347,6 @@
    "terms": [
     [
      "carovita",
-     "temi"
-    ],
-    [
-     "letame",
      "temi"
     ],
     [
@@ -106428,10 +106449,6 @@
     ],
     [
      "diverso",
-     "temi"
-    ],
-    [
-     "finora",
      "temi"
     ],
     [
@@ -205948,6 +205965,10 @@
      "temi"
     ],
     [
+     "precarie",
+     "temi"
+    ],
+    [
      "scadenza",
      "temi"
     ],
@@ -218689,10 +218710,6 @@
     ],
     [
      "l'europa",
-     "temi"
-    ],
-    [
-     "proprio",
      "temi"
     ]
    ],
@@ -296970,6 +296987,10 @@
      "temi"
     ],
     [
+     "stasera",
+     "temi"
+    ],
+    [
      "weekend",
      "temi"
     ]
@@ -297745,6 +297766,10 @@
     }
    ],
    "terms": [
+    [
+     "2027 stop",
+     "temi"
+    ],
     [
      "gennaio 2027",
      "temi"
@@ -302998,7 +303023,7 @@
    ],
    "terms": [
     [
-     "attenzione trasporti",
+     "attenzione",
      "temi"
     ],
     [
@@ -303010,7 +303035,11 @@
      "temi"
     ],
     [
-     "trasporti servizi",
+     "servizi",
+     "temi"
+    ],
+    [
+     "trasporti",
      "temi"
     ]
    ],
@@ -303091,10 +303120,6 @@
    "terms": [
     [
      "bruciato",
-     "temi"
-    ],
-    [
-     "golfo",
      "temi"
     ],
     [
@@ -311963,7 +311988,7 @@
      "temi"
     ],
     [
-     "treni",
+     "treni rischio",
      "temi"
     ]
    ],
@@ -313482,6 +313507,54 @@
   },
   {
    "d": "2026-12-25",
+   "t": "Sciopero",
+   "h": "Lavoro",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Domani sciopero sindacati autonomi, treni a rischio già stasera",
+   "m": [
+    "sindacat"
+   ],
+   "o": "Domani sciopero sindacati autonomi, treni a rischio già stasera    Telemia",
+   "s": [
+    425
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Domani sciopero sindacati autonomi, treni a rischio già stasera",
+     "o": "Telemia",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWmVtQWJXN1lfa3ZsZ0U5aVNiZjZTOFkxNUs4dmI0SlplMFBWZHZMMWtpRU5CeTZvLS1TZlRuNDJ4ZWxsTml5N2szZlVReU9LSnd1WU94WkY1bUhwemVoeW5zTzNKeVU2M081ekw1SHJ3Q3RCbnhvQzl6U29YSVNEcGdrVTBFYUxUQVhhSGl4Yw?oc=5",
+     "d": "2026-12-25"
+    }
+   ],
+   "terms": [
+    [
+     "autonomi",
+     "temi"
+    ],
+    [
+     "sindacat",
+     "temi"
+    ],
+    [
+     "sindacati",
+     "temi"
+    ],
+    [
+     "stasera",
+     "temi"
+    ],
+    [
+     "treni rischio",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-25-domani-sciopero-sindacati-autonomi-treni-a-rischi"
+  },
+  {
+   "d": "2026-12-25",
    "t": "Manifestazione",
    "h": "Lavoro",
    "r": "Lazio",
@@ -313598,62 +313671,6 @@
     ]
    ],
    "v": "e-2026-12-25-sciopero-metro-londra-gennaio-sospeso-date-di-feb"
-  },
-  {
-   "d": "2026-12-25",
-   "t": "Sciopero",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Arriva un nuovo sciopero generale a dicembre, convolti anche treni, mezzi e autostrade: cosa sappiamo finora",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Arriva un nuovo sciopero generale a dicembre, convolti anche treni, mezzi e autostrade: cosa sappiamo finora    Moveo by Telepass",
-   "s": [
-    91
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Arriva un nuovo sciopero generale a dicembre, convolti anche treni, mezzi e autostrade: cosa sappiamo finora",
-     "o": "Moveo by Telepass",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mZnV0amJOY1ZKaEpRLVVYSDlTTk9ZVkNfR05jUzkxYzN6Z3U5ODNFSEpLSk9fN0V0RGFLQnJSejAzSkl5S0pMYW1YYXg1TzBxU19haFBXNDlqdWI3d3JaMnh1TTJLNk1pbHJFbUtIY3JOQQ?oc=5",
-     "d": "2026-12-25"
-    }
-   ],
-   "terms": [
-    [
-     "arriva",
-     "temi"
-    ],
-    [
-     "autostrade",
-     "temi"
-    ],
-    [
-     "finora",
-     "temi"
-    ],
-    [
-     "mezzi",
-     "temi"
-    ],
-    [
-     "sappiamo",
-     "temi"
-    ],
-    [
-     "sciopero generale",
-     "temi"
-    ],
-    [
-     "treni",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-25-arriva-un-nuovo-sciopero-generale-a-dicembre-conv"
   },
   {
    "d": "2026-12-25",
@@ -314680,12 +314697,6 @@
      "d": "2026-12-28"
     },
     {
-     "t": "Scioperi Europa dicembre 2026: calendario voli, treni e aeroporti",
-     "o": "BusinessMobility.travel",
-     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVhMZERtWXVrV2VvSGpjdk9zS0lrTF9fVk12N3pJeUVPLWZnam0tblRVelBrVnZaRlM4Qzl4ZDUxMzY4WnQ0eGVaYkNLRG5fc3ZoMFFDeHh4UXZKdTRHYkRZU052ZXJ4MzlGLXFPOHUxQ3liTDhrQTVDS29LWm1zV0RHNEZYVkZBanZyVzlGeldDOGpPQXB2OFpjUkVMT29IdS01QXVGbXhmZWpCY1laUFowWGJObS1zQkE?oc=5",
-     "d": "2026-12-28"
-    },
-    {
      "t": "Scioperi settimana dal 28 dicembre 2026 al 3 gennaio 2027, quali settori si fermano e le città coinvolte",
      "o": "Virgilio",
      "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQb3hzc0RUNHUtdU5pbU5kS2FyemRvdmFDTGJON1ZiSU1Ub19RSE1NbWlCdFpOVnBoZWlJcTJrX0ktX3A0YldEcFFwcmJsZGowSWR2Q2p6Q3dtbjNTVHpoVmlieGpKdGMwQ2I3Y2ZxaWtzbVEtWGk5TXhvNlhmT2NTTDBVc092OFF2LWFlWkhGSjR1M1ZqMTZkQ3hmcmN1a1lQOHpndFV5NkdXXzZJUU9aNzVjWDhjT3dwSmoxcVR1SVE1NllCMk41Sm41OUF5eXBrWThPV19BSV80akXSAeABQVVfeXFMT09TMk94RDdRT0ZOYkZ5VE5UZzh5a1l3RS10Y1l2bVk0VHVtQ1BMeEc3NWQzeDU4NjVUSHJQdEFZZkY2X3VRXy1RWmljOW1tRXJJWVlwWWcyeDlYcHRlTnE1SW1OdWtrSlFLeWRpUTV4OFZaYUd5dGFxbjJVNTF0THFGdW12S2F6ODhLRWFZSEwwcVJUSFJpM0FPX3lhVUhKSTEydjZwRDBkZml6VkU4a1lXMDZyTFROR21sVE00M3RTQVljN0g5NElCVy1kbjVGMHN1b1dGM0l4cjVlVGFFaDI?oc=5",
@@ -315382,18 +315393,31 @@
    "r": "Nazionale",
    "l": "Italia",
    "a": "da verificare",
-   "x": "Scioperi gennaio 2027, le 26 date tra treni, voli e bus",
+   "x": "Sciopero trasporti Francia gennaio 2027: Parigi, SNCF, RATP e viaggiatori business",
    "m": [
     "da verificare"
    ],
-   "o": "Scioperi gennaio 2027, le 26 date tra treni, voli e bus    Sbircia la Notizia",
+   "o": "Sciopero trasporti Francia gennaio 2027: Parigi, SNCF, RATP e viaggiatori business    missionline",
    "s": [
-    1063,
     227,
-    435
+    279,
+    435,
+    1063
    ],
    "auto": true,
    "news": [
+    {
+     "t": "Sciopero trasporti Francia gennaio 2027: Parigi, SNCF, RATP e viaggiatori business",
+     "o": "missionline",
+     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR05ldDU4a1F0M3ItbnB6VzFkVWJ4OXB2SDdCb2R6QVp1dVZIeEZ0QW1LWUs0N2pmYWNTTjZDLWEyaU1ya1o5Y2tpeDNtMlVTU3hpVE5QaGdfUjlYdWVzdmwwYmFpSG1TMEJfQWZIQzAxQnAwa1pfMkVDY18zZEZUUzFRZ2pPQQ?oc=5",
+     "d": "2026-12-26"
+    },
+    {
+     "t": "Sciopero trasporti Spagna gennaio 2027: bus dal 15, torri Saerco, Barcellona e trasferte business",
+     "o": "missionline",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1X0FmUHhLQjZZaE5wMVB4QlVzc2ZzX2FHMG9mRU85MTJaM2lYRmpPOVFjem9sUHJxNkQ5aEF4VFUxZGJ0QlNYaUJaSUhhN2lDYzN6TGNYdkV4MnJiTmFZNHlOWUxMWXp3aDlBWnJrSkw1dzN5?oc=5",
+     "d": "2026-12-27"
+    },
     {
      "t": "Scioperi gennaio 2027, treni a rischio il 10 e il 20, aerei il 15",
      "o": "Il Politico Web",
@@ -315415,11 +315439,7 @@
    ],
    "terms": [
     [
-     "2027 date",
-     "temi"
-    ],
-    [
-     "date treni",
+     "francia",
      "temi"
     ],
     [
@@ -315427,55 +315447,19 @@
      "temi"
     ],
     [
-     "treni voli",
+     "parigi",
+     "temi"
+    ],
+    [
+     "trasporti",
+     "temi"
+    ],
+    [
+     "viaggiatori",
      "temi"
     ]
    ],
-   "v": "e-2026-12-26-scioperi-gennaio-2027-le-26-date-tra-treni-voli-e"
-  },
-  {
-   "d": "2026-12-26",
-   "t": "Sciopero",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "È in corso lo sciopero generale. Attenzione a trasporti e servizi",
-   "m": [
-    "da verificare"
-   ],
-   "o": "È in corso lo sciopero generale. Attenzione a trasporti e servizi    ÈliveBrescia TV",
-   "s": [
-    970
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "È in corso lo sciopero generale. Attenzione a trasporti e servizi",
-     "o": "ÈliveBrescia TV",
-     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZEQtWFVsVEgzRDBxbXlqNlh0SV9zczRnLXRlYWNMNFktOHY4aERnZFpCU0pJTktSMkFPMmpULVFjTmYya2xXVEc4aVFlRXItME5pSDZMRjNRQ2MzQlJ0bHlKNmVCemFLQVJNZ3AzQUdGSWtQYjJHMExJN3BDU0FiQkVvMVZUWW41VVJ3MGxoYWpzSGppbXBYctIBoAFBVV95cUxNUER3c3hNVExOOVd5NGJLSnJkR09MRW9FTVFXSUxjYmZncFdURUJqTzduaHdSTHpsTVM0U0JOb1c2U3I4b2V6QS0wNVdDTjZsMF9nR09wN2ZzdFhqSzN4NW5XMGdKbWVsNGs0VVRWQzBMOGt1SDZ5TWo2VmYtWTFSWnVheEhjWHVBQXRkdk1kZGZFQkVZSlozQkM5aDBLOXpO?oc=5",
-     "d": "2026-12-26"
-    }
-   ],
-   "terms": [
-    [
-     "attenzione trasporti",
-     "temi"
-    ],
-    [
-     "corso",
-     "temi"
-    ],
-    [
-     "sciopero generale",
-     "temi"
-    ],
-    [
-     "trasporti servizi",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-26-in-corso-lo-sciopero-generale-attenzione-a-traspo"
+   "v": "e-2026-12-26-sciopero-trasporti-francia-gennaio-2027-parigi-sn"
   },
   {
    "d": "2026-12-26",
@@ -316089,11 +316073,11 @@
    "r": "Lombardia",
    "l": "Milano",
    "a": "da verificare",
-   "x": "Milano, alla guida del corteo pro-Pal proprio lui...",
+   "x": "Milano, al corteo pro Palestina sfila anche Youssef Siher",
    "m": [
     "palestin"
    ],
-   "o": "Milano, alla guida del corteo pro-Pal proprio lui...    Libero Quotidiano",
+   "o": "Milano, al corteo pro Palestina sfila anche Youssef Siher    Il Giorno",
    "s": [
     10,
     11,
@@ -316151,12 +316135,6 @@
      "d": "2026-12-27"
     },
     {
-     "t": "Milano, alla guida del corteo pro-Pal proprio lui...",
-     "o": "Libero",
-     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMzNLY3BLcmVvSmVZSUpoclFmakVpa3ZieVpsNktndVU2SUlhRWdtUzVLaVpOXzBoeVdqV0QwUWN4SmZQNV91SkJadHl5clg3V0VNUDlWUGhBalE5TkhXd3FRSU54X1FKUVc2Ry1ZSE1DLW1qTFlHekt6dFBtNm1CcXBpNWpKY0FLLVgzeHdad0dhRmlmR1p2UA?oc=5",
-     "d": "2026-12-27"
-    },
-    {
      "t": "Milano, corteo Pro Pal a un anno dagli arresti degli attivisti palestinesi",
      "o": "Il Sole 24 Ore",
      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONUdHY3NMNUFxVFJGUTdrdUdKYm5ET0NZbm92SFZKb0J6NHpSbDlvSXd3djE5dmlnUzY4Q05VTEdQUG5iaHdRY3FoTzJSUkZ2U09vdjVlWFBrbU5UV1lEWWZ2bDBKb0ZNVGgzZUNYQ3dZLXpuaWlVZ3NhWW9ia2o0WG1JT1kzdmlfaVdLRjd6WjJRNGNKcTZvWDI2RU9ZM0RTcjNTV2ZkRWZKaDFHeGZBbVdLRTk?oc=5",
@@ -316207,23 +316185,23 @@
    ],
    "terms": [
     [
-     "guida",
-     "temi"
-    ],
-    [
      "palestin",
      "temi"
     ],
     [
-     "pro-pal",
+     "palestina",
      "temi"
     ],
     [
-     "proprio",
+     "sfila",
+     "temi"
+    ],
+    [
+     "youssef siher",
      "temi"
     ]
    ],
-   "v": "e-2026-12-27-milano-alla-guida-del-corteo-pro-pal-proprio-lui-"
+   "v": "e-2026-12-27-milano-al-corteo-pro-palestina-sfila-anche-yousse"
   },
   {
    "d": "2026-12-27",
@@ -316239,8 +316217,7 @@
    "o": "La protesta dei genitori contro il caro scuola    Il Giorno",
    "s": [
     31,
-    51,
-    425
+    51
    ],
    "auto": true,
    "news": [
@@ -316254,12 +316231,6 @@
      "t": "\"Babbo Natale non esiste, Gesù sì\", le parole del parroco a messa e la protesta dei genitori",
      "o": "Adnkronos",
      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXV5dEVMSmZLeThUU2lqdU5NajFER3BsNHltam5MOGhISTBKWjB3VzhnaXdVdlJ4RlB0WnJraWYzWFNUc0R0NGZFbWF5VDRIbldHaTI4Tko5YkxOZThaWGx0QVBLY0NnR1NNWWJPWFdyUEZOZVpqZC1IRGM4SHpoSC1zakZoV2FVNVBtdS11c3V1NFdX?oc=5",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "Locri, continua lo sciopero degli studenti: caro carburanti, trasporti e scuole al centro della protesta",
-     "o": "Telemia",
-     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR2NHNlc3MHk3Mkc5Vk9ISGdEbDBZNm0ycFBRbkhndFJWOFJoMmM4YzZzbHFRUHJ6ZXFMLUxzalZVQmdMTWtPNjFuMllfRXNqeXg0YWhzVHhJX3o0OGpCMVUtTk5aNjFHRTh5RzRwYXJCbEJhR2NsazhQbFBFRllDQmtycnNFaVhrYjNBMy1SYnlQaTB4VjBDcm1adXlJaXJXTXlHUG1kUmIwUGhJcnVnVFhzanE5MGNPeDM4UVpFZlk0VDg?oc=5",
      "d": "2026-12-27"
     }
    ],
@@ -316896,11 +316867,11 @@
    "r": "Piemonte",
    "l": "Torino",
    "a": "CGIL",
-   "x": "Golfo e Latina, scioperi a gennaio 2027: le date per treni, bus e voli",
+   "x": "Sciopero treni gennaio 2027, stop nazionale il 19 e 20: orari e fasce garantite",
    "m": [
     "da verificare"
    ],
-   "o": "Golfo e Latina, scioperi a gennaio 2027: le date per treni, bus e voli    Gazzettino del Golfo",
+   "o": "Sciopero treni gennaio 2027, stop nazionale il 19 e 20: orari e fasce garantite    BusinessMobility.travel",
    "s": [
     91,
     132,
@@ -316909,8 +316880,7 @@
     493,
     606,
     1089,
-    1154,
-    1155
+    1154
    ],
    "auto": true,
    "news": [
@@ -316951,12 +316921,6 @@
      "d": "2026-12-29"
     },
     {
-     "t": "Golfo e Latina, scioperi a gennaio 2027: le date per treni, bus e voli",
-     "o": "Gazzettino del Golfo",
-     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOWE5ZUE4WGxHOFdsTU1DUEEzSXB4aV9saHBRRE1KbGhWOW5lT3B5YWRSNURjcnhyYnhhVDBzQXN0UmY3aG00cW1FZlp6N2lTYUh0VEQ4VUtFVEFEdTdHR0toM0laQ1hhU181ZTdVZ3VWNkh3bUNoLWhSSFNBOWQxcGhZWFJwbzZZSDcxY0oyQVRwUEIyUVJSTHVHajBtRUxWNVdvTQ?oc=5",
-     "d": "2026-12-29"
-    },
-    {
      "t": "Scioperi gennaio 2027, treni e aerei a rischio: ecco le date da segnare e le fasce garantite",
      "o": "Eventi e News",
      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ2FFamZBQ3paMVhBMjBZZlFWVW9XVnZUaDliVEp5MjVVZl9vS1FUSU5YWWF3SllNVXJJeThTamV3LVZwWHp2TmN0TkVwcV9JN19GVVpaRXI0c3hYYVNGZFZrckJ1T3RSeWgyakstQXVmSXpwcTZRX2NHajZ0dmZYel9sOU9FV1ZyWHo2eUZzUVdueXU0dXRxeHpWM3VwaDc5SG1fcnRUYzZXVGlmSmRZbnBraDM?oc=5",
@@ -316971,7 +316935,7 @@
    ],
    "terms": [
     [
-     "2027 date",
+     "2027 stop",
      "temi"
     ],
     [
@@ -316979,7 +316943,7 @@
      "attori"
     ],
     [
-     "date treni",
+     "fasce garantite",
      "temi"
     ],
     [
@@ -316987,15 +316951,15 @@
      "temi"
     ],
     [
-     "golfo",
+     "orari fasce",
      "temi"
     ],
     [
-     "treni voli",
+     "treni",
      "temi"
     ]
    ],
-   "v": "e-2026-12-27-golfo-e-latina-scioperi-a-gennaio-2027-le-date-pe"
+   "v": "e-2026-12-27-sciopero-treni-gennaio-2027-stop-nazionale-il-19-"
   },
   {
    "d": "2026-12-27",
@@ -317615,6 +317579,7 @@
     14,
     61,
     17,
+    49,
     38,
     29,
     58,
@@ -317653,6 +317618,12 @@
      "t": "Cuba sotto attacco, la proposta di Fiorita: «Boicottiamo le Olimpiadi di Los Angeles come protesta contro Trump»",
      "o": "Corriere della Calabria",
      "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSGY4b1oxSWZnNm5CSjNma1hnRmNFcFFldzlveTkwSkxlT0JXTDAyM3Vwci1uVS1oZFhCX0t5WWI3QVlWbVc1VWVJNm5JejlZXzFTUm9oRmU5VUZ5cU5yMU1pbjdRMXRTTFhmbERlUzZ4U2JRUENvUG55UVRYN3llZjVMWlVTdXNTYnZLUkhhWHhpOUdnMFBLUVFISWVYM21aX2VaNGRiOFhGTlpQREloZ2xxckFmZjJ2QWxtZHo0M21TWHFfVlFTdmJyLXpvWmcyZS1iaDZpa2Y3Y19VdWFQS1ZUdlZXMW1CMEF4TXln?oc=5",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "Manifestanti anti-USA in corteo a Roma: Giù le mani da Cuba",
+     "o": "L'Unione Sarda",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLWQzbW9SazRrQ3BFanJQZFZjX0dPX0RaVWs3cFQ2RlQxc3pYb3RaSGlWa19fQ25xbzllZlZuQWNldjNRVVo2ZjVUYV93Mk1SZTlrQzZQWV9IOFlRVThBUHY4c2lWWGhOT3VPMk5HT0dOUFJ0ZWJwbWdRc040RkszVEw1cXR1M2hHaTdFQU50NWMzVnM1T21pN3hNa01ENU1pWE9rQU9NWVrSAbABQVVfeXFMTV81Mm94TFJvUUtNN1VuYk1jemFKeTZPb2g2dXdVNk1VQ0lVR3RkaThIczJKTFlSSE5pdEc5Zk9xcjBuakNUQUhoUWxoVi1VcUsyQTJLM1ZpWmtRSHNSVVo1d1hFYllxdndkdjNIWDlOaktBZE5yWUh0QlB4bFNtSDlTN0c0ZldBc0FDbmdKRXk4LURnRGpjS0xCYlNlMjBUS3VQT2kxSWlFTjJGS2Y5bEk?oc=5",
      "d": "2026-12-29"
     },
     {
@@ -317869,7 +317840,7 @@
     {
      "t": "Stop sci, la protesta dei gestori degli impianti a Livigno: «Delusi e sconcertati»",
      "o": "Il Messaggero",
-     "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQ1BNX2l2ZkRIWXlqancyaWJTWHdqN040Q2RMUkthTF9RYUE2a0twaTZqdmliVlI5MzVzTjZGUFN0R0dydnJJbS01dUU2aFd3LXd2NGpNbXJfU3hkRVNJRXhUYVNLcHZsQ2psVXhqdHl2cnBLc202azJHYkhnSXRoLUlwVWRjbzI4d2JmNHVuZEwtV0U2cU8tY3dRd1g5OUtMWXUySl9jQ1pWYU5KQVRtRHlVMC1CNENnbnBhd2dVUnFRMjZaOS1OTXpFYjcybnJZczVqaEMzd3k5MlJXc2l1RlhTdkdVM1lBQ2lEaNIBvgFBVV95cUxNTTBHYm0tWUpMeWZhWmJzQ2FjUTRMa2VKdTA1c1NiMWl6OV9XX2gwWEM2UV9IWkxzRDN2VnhVejF1SExNSTIzTmhxQ1R5YW9ySjV0MElVYmUtcldhUTBDd1RmU0wxR1hmVk84aEZaOU1sTU5yelg5U1BOTlhHRktnVWx2MEtIcEhpbU5qNG0wVEIxbmkwNER2V1hhLWhiQmZQaFd6R09yZjlURl9wWjJSR0xPa0otaXVwNklGMmtn?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZDBZOXdvNExBaUMtb2E2NkdOa1Q4YWMzN0RuSjI1WURtenFsUEVlRTZwUHZBTzI0OUtySzJRTm80R01CRFI5eGVHMW9SaW8yeUt1U1lwcEhvdVgzcVppQ05vZlVSeHJHMWdGT3pIbnpOenVwQUZ6RUgzU1paYlg4ZU1VOHAxNkdja29sSXVha2pDN0E0T1Fob1c4aGtUbmluNlk5U1JYOTR0NVJXVHBYMzlHc2FNRl9aV3R3cVJ3UXJUdU1HS012dHlSMjdLcHF0UG52ZGlNWlJnbWpfNFQzSUF0V1l1VEnSAb4BQVVfeXFMTU0wR2JtLVlKTHlmYVpic0NhY1E0TGtlSnUwNXNTYjFpejlfV19oMFhDNlFfSFpMc0QzdlZ4VXoxdUhMTUkyM05ocUNUeWFvcko1dDBJVWJlLXJXYVEwQ3dUZlNMMUdYZlZPOGhGWjlNbE1OcnpYOVNQTk5YR0ZLZ1VsdjBLSHBIaW1OajRtMFRCMW5pMDREdldYYS1oYkJmUGhXekdPcmY5VEZfcFoyUkdMT2tKLWl1cDZJRjJrZw?oc=5",
      "d": "2026-12-28"
     }
    ],
@@ -319532,7 +319503,6 @@
     130,
     279,
     341,
-    826,
     896,
     1076,
     1083,
@@ -319616,12 +319586,6 @@
      "t": "Sciopero dei trasporti dicembre 2026: calendario e orari città per città",
      "o": "Virgilio",
      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU0pudklNQmp2ZG1GdVAzX0U1QVdiSHVyNG93d3REbHJjeTFfbFF2V2RSTUNrLVhxSkJuWk9GcDloTC1EcHZmTnR6Wlp3Z2xvR3JWYi1SaWNfR1RYQlppOXNvOUhOUnRWQUwwcWZqSmZUcmNIYUZZckRYZEE0bjVQMmZKWjFCU3dlMHBIcG81aE9UMjZaeG03QUdUeXplRG9RZWhjR0VHdEVTZkZY?oc=5",
-     "d": "2026-12-31"
-    },
-    {
-     "t": "Scioperi dicembre 2026: il calendario delle proteste generali e nazionali tra trasporti, scuola e servizi",
-     "o": "LiveUniCT – Notizie su Catania e Università",
-     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQckpaVTc5UENVcHlibE5XQ1gxaU9hMVR5VEJUUk5UWkxmSTEtM2g0cnViSzM5MkZhRDJ3NXFPd3htNlVVMGFqRjBVQl90NGRTdVZQVHl6Y2NqbWRSQnhzYkpvdkZoWEpCcEFOV2FmWjNqMnZiblZCeGJQQlBqNnVKMnJ2VkRWaHpwOFh2TTJrQ1loSXotUkYzU3Z0X2xvMUJSY3JfZXNrbUZwZzFtQVdLRXY0ZVhIYkp6LUVTTkdZRdIBxAFBVV95cUxQdy1lNk1FdlBLQjNVd3FwN1RCb1hlR3VxdUs5N3RMaE9tZWU1eFJuY3ZaRjRmOFZBOWx4VlFVOFF1Z3Q1MUVubFVSanFURnExdGlVdFo4SU1nUjRaT01xSTlyYktxa0pGOFFITVZvWDZIT2E0a1hvd3VwcnplMFpCUDBOOEtvOThqRko2Y2RJVEFtdFZwMHl1c0dGMEZiVmFjblFkN09ROXVPSjhENWhhOXFlU1YxaWxabFBYejJtcV9oNUdU?oc=5",
      "d": "2026-12-31"
     },
     {
@@ -320498,86 +320462,25 @@
   },
   {
    "d": "2026-12-29",
-   "t": "Corteo",
-   "h": "Scuola e università",
-   "r": "Toscana",
-   "l": "Firenze",
-   "a": "studenti",
-   "x": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara",
-   "m": [
-    "student",
-    "scuola"
-   ],
-   "o": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara    055 Firenze",
-   "s": [
-    303
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara",
-     "o": "055 Firenze",
-     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOHJKUUNLN3FpWXNMd2R3bXI0UzNPNWNlV29uVGRfWlJFX0d6V2hWQUNsVHRsbnpWdndCVUpqMEFpQjE0RDJ5UnlTbGlTTk5KdjZSeWs0Sy1IQ3ZhZVVENmd3RndjbkVSQlNvZnhkcEVPWG8zYVdGV3Y2WGxNSE5IY19PTFFKYkRwZ2d2UEZic3ZZTGVmaEpzYzdWOTBzRHBJWmNCVzZ3UnFrb3VScTNYVnh0aWFlWllYMnREQ3U0OG55X2hrdGlCSk4wRkFCUlk?oc=5",
-     "d": "2026-12-29"
-    }
-   ],
-   "terms": [
-    [
-     "'prof",
-     "temi"
-    ],
-    [
-     "'prof studenti",
-     "temi"
-    ],
-    [
-     "dell'arrivo ministro",
-     "temi"
-    ],
-    [
-     "migliore'",
-     "temi"
-    ],
-    [
-     "ministro valditara",
-     "temi"
-    ],
-    [
-     "scuola migliore'",
-     "temi"
-    ],
-    [
-     "student",
-     "temi"
-    ],
-    [
-     "studenti scuola",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-29-prof-e-studenti-per-una-scuola-migliore-corteo-a-"
-  },
-  {
-   "d": "2026-12-29",
    "t": "Occupazione",
    "h": "Diritti e libertà",
    "r": "Marche",
    "l": "Ascoli",
    "a": "da verificare",
-   "x": "Ascoli: Beko, il 2027 sarà l’anno della verità: Comunanza attende risposte su produzione e occupazione",
+   "x": "Beko, il 2027 sarà l’anno della verità: Comunanza attende risposte su produzione e occupazione",
    "m": [
     "da verificare"
    ],
-   "o": "Ascoli: Beko, il 2027 sarà l’anno della verità: Comunanza attende risposte su produzione e occupazione    Vivere Marche",
+   "o": "Beko, il 2027 sarà l’anno della verità: Comunanza attende risposte su produzione e occupazione    Vivere Ascoli",
    "s": [
-    581
+    1156
    ],
    "auto": true,
    "news": [
     {
-     "t": "Ascoli: Beko, il 2027 sarà l’anno della verità: Comunanza attende risposte su produzione e occupazione",
-     "o": "Vivere Marche",
-     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQlBJcnd2MHdKVFBlMDQtTF9PS0F3b3dnQWdLdU5jb2t4cjhsQWxLSmtObnZ0dlhiNlllVG1WNGpOX0pEYWpjbjlCXzQ2VEhYaHJ2TnpQbW92TTZENHZTVlprdV9PbGlEYllDQWR6eTdlaU96UjVoanNxXzd3aWNSMGczLWoxYjNNWHZ5SmRHODZqeUJKYmZxczBLRTlvZGJuWV9PcFpPRnMzWGkzUnhhYVN4OVBGRzJjQjAtU1NnTmxBUm5heXdMQ1N6M2dkSllVaVExUWpYamNQY2M?oc=5",
+     "t": "Beko, il 2027 sarà l’anno della verità: Comunanza attende risposte su produzione e occupazione",
+     "o": "Vivere Ascoli",
+     "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNmNDM044OXoyN1dVYmpyQXRtYVQ3NUpMWnlXcmdoMUhuNlQ3enhnMjNkeWNVZWliYUxodmxwQW5Kd0drQ0ZSRGl2WTlmcDZDcHR5MUIyTzJISWRzRjlEamJOMGdTWlNrWm8wVmg4MHhva25fSkNxNkl0UVV4eEFfSjI5WU5qMmdNVnh1X2FQMFhCRHdHczlSdFhHRkhjeXk1S0ZSbldRQzhFcnliLXpaRFhQelNaUS15RnZaOGR1dTVwWjVVYVpQUC1HX3ZYWUN0?oc=5",
      "d": "2026-12-29"
     }
    ],
@@ -320611,7 +320514,7 @@
      "temi"
     ]
    ],
-   "v": "e-2026-12-29-ascoli-beko-il-2027-sar-l-anno-della-verit-comuna"
+   "v": "e-2026-12-29-beko-il-2027-sar-l-anno-della-verit-comunanza-att"
   },
   {
    "d": "2026-12-29",
@@ -320713,38 +320616,6 @@
    "d": "2026-12-29",
    "t": "Sciopero",
    "h": "Diritti e libertà",
-   "r": "Toscana",
-   "l": "Firenze",
-   "a": "da verificare",
-   "x": "Bus extraurbani, 24 ore di sciopero | Attualità FIRENZE",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Bus extraurbani, 24 ore di sciopero | Attualità FIRENZE    ToscanaMediaNews.it",
-   "s": [
-    927
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Bus extraurbani, 24 ore di sciopero | Attualità FIRENZE",
-     "o": "ToscanaMediaNews.it",
-     "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYdkRkc2lWU3NjdWk5S0NvYzZIT2ZCTGlsbVh3cGJQY1dqaDQ2NGxtSDdDNE5TamVzQXFwdzhVQTA0Z3VLNVRiVk1XWmNGdlluN2I5VlNrTWFXbTluUEpUTVZn?oc=5",
-     "d": "2026-12-29"
-    }
-   ],
-   "terms": [
-    [
-     "extraurbani",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-29-bus-extraurbani-24-ore-di-sciopero-attualit-firen"
-  },
-  {
-   "d": "2026-12-29",
-   "t": "Sciopero",
-   "h": "Diritti e libertà",
    "r": "Nazionale",
    "l": "Italia",
    "a": "da verificare",
@@ -320784,6 +320655,99 @@
     ]
    ],
    "v": "e-2026-12-29-in-spagna-si-prepara-uno-sciopero-a-oltranza-dei-"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Sciopero",
+   "h": "Diritti e libertà",
+   "r": "Toscana",
+   "l": "Firenze",
+   "a": "da verificare",
+   "x": "Bus extraurbani, 24 ore di sciopero | Attualità FIRENZE",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Bus extraurbani, 24 ore di sciopero | Attualità FIRENZE    ToscanaMediaNews.it",
+   "s": [
+    927
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Bus extraurbani, 24 ore di sciopero | Attualità FIRENZE",
+     "o": "ToscanaMediaNews.it",
+     "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYdkRkc2lWU3NjdWk5S0NvYzZIT2ZCTGlsbVh3cGJQY1dqaDQ2NGxtSDdDNE5TamVzQXFwdzhVQTA0Z3VLNVRiVk1XWmNGdlluN2I5VlNrTWFXbTluUEpUTVZn?oc=5",
+     "d": "2026-12-29"
+    }
+   ],
+   "terms": [
+    [
+     "extraurbani",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-29-bus-extraurbani-24-ore-di-sciopero-attualit-firen"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "Corteo",
+   "h": "Scuola e università",
+   "r": "Toscana",
+   "l": "Firenze",
+   "a": "studenti",
+   "x": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara",
+   "m": [
+    "student",
+    "scuola"
+   ],
+   "o": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara    055 Firenze",
+   "s": [
+    303
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara",
+     "o": "055 Firenze",
+     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOHJKUUNLN3FpWXNMd2R3bXI0UzNPNWNlV29uVGRfWlJFX0d6V2hWQUNsVHRsbnpWdndCVUpqMEFpQjE0RDJ5UnlTbGlTTk5KdjZSeWs0Sy1IQ3ZhZVVENmd3RndjbkVSQlNvZnhkcEVPWG8zYVdGV3Y2WGxNSE5IY19PTFFKYkRwZ2d2UEZic3ZZTGVmaEpzYzdWOTBzRHBJWmNCVzZ3UnFrb3VScTNYVnh0aWFlWllYMnREQ3U0OG55X2hrdGlCSk4wRkFCUlk?oc=5",
+     "d": "2026-12-29"
+    }
+   ],
+   "terms": [
+    [
+     "'prof",
+     "temi"
+    ],
+    [
+     "'prof studenti",
+     "temi"
+    ],
+    [
+     "dell'arrivo ministro",
+     "temi"
+    ],
+    [
+     "migliore'",
+     "temi"
+    ],
+    [
+     "ministro valditara",
+     "temi"
+    ],
+    [
+     "scuola migliore'",
+     "temi"
+    ],
+    [
+     "student",
+     "temi"
+    ],
+    [
+     "studenti scuola",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-29-prof-e-studenti-per-una-scuola-migliore-corteo-a-"
   },
   {
    "d": "2026-12-29",
@@ -321917,50 +321881,6 @@
    "r": "Toscana",
    "l": "Firenze",
    "a": "da verificare",
-   "x": "Protesta di Attivisti antispecisti indipendenti: \"Basta uccidere animali, cibiamoci di vegetali\"",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Protesta di Attivisti antispecisti indipendenti: \"Basta uccidere animali, cibiamoci di vegetali\"    La Nazione",
-   "s": [
-    38
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Protesta di Attivisti antispecisti indipendenti: \"Basta uccidere animali, cibiamoci di vegetali\"",
-     "o": "La Nazione",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXlsaXVaSUxSWDJwMXdObGNpZ1hhOXJ0em5TdldUa2hENHNmci1oX1VvcC1td3V1b3lENFkzZ1EyX2dZcTVZWjFDc2VhMFM5ZmF5QzR1b2NlOVJqaXU0dFVSckFldEZHWkRncTNPZkdmNW1aWjAyQ1Zwdi1TZEo2cEhFWmdoSHUwTmQ1RlZWUml0cl9kS3JiYUcyUmU0anNZ?oc=5",
-     "d": "2026-12-30"
-    }
-   ],
-   "terms": [
-    [
-     "animali",
-     "temi"
-    ],
-    [
-     "attivisti",
-     "temi"
-    ],
-    [
-     "basta",
-     "temi"
-    ],
-    [
-     "indipendenti",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-30-protesta-di-attivisti-antispecisti-indipendenti-b"
-  },
-  {
-   "d": "2026-12-30",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Toscana",
-   "l": "Firenze",
-   "a": "da verificare",
    "x": "Dipendenti comunali. Mancano tre milioni per pagare i bonus. Scoppia la protesta",
    "m": [
     "da verificare"
@@ -322010,6 +321930,50 @@
    "d": "2026-12-30",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
+   "r": "Toscana",
+   "l": "Firenze",
+   "a": "da verificare",
+   "x": "Protesta di Attivisti antispecisti indipendenti: \"Basta uccidere animali, cibiamoci di vegetali\"",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Protesta di Attivisti antispecisti indipendenti: \"Basta uccidere animali, cibiamoci di vegetali\"    La Nazione",
+   "s": [
+    38
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Protesta di Attivisti antispecisti indipendenti: \"Basta uccidere animali, cibiamoci di vegetali\"",
+     "o": "La Nazione",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXlsaXVaSUxSWDJwMXdObGNpZ1hhOXJ0em5TdldUa2hENHNmci1oX1VvcC1td3V1b3lENFkzZ1EyX2dZcTVZWjFDc2VhMFM5ZmF5QzR1b2NlOVJqaXU0dFVSckFldEZHWkRncTNPZkdmNW1aWjAyQ1Zwdi1TZEo2cEhFWmdoSHUwTmQ1RlZWUml0cl9kS3JiYUcyUmU0anNZ?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "terms": [
+    [
+     "animali",
+     "temi"
+    ],
+    [
+     "attivisti",
+     "temi"
+    ],
+    [
+     "basta",
+     "temi"
+    ],
+    [
+     "indipendenti",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-30-protesta-di-attivisti-antispecisti-indipendenti-b"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
    "r": "Umbria",
    "l": "Umbria",
    "a": "da verificare",
@@ -322020,7 +321984,8 @@
    "o": "Deruta, il Nido d'Argento compie 20 anni: un presidio di cura e socialità per gli anziani del territorio    Corriere dell’Umbria",
    "s": [
     39,
-    51
+    51,
+    108
    ],
    "auto": true,
    "news": [
@@ -322034,6 +321999,12 @@
      "t": "Emergenza dati e informatica forense: l’ecosistema di SISDE Srls, tra eccellenza storica nella Capitale e presidio tecnologico su tutto il territorio nazionale",
      "o": "Adnkronos",
      "u": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNak1WWEZVSnpDVkJDOVlKSzRadm9falNpTW15RHJjT0EwdE9fS3pKWS13N3hVMTJuMWUzOUJuZXNQMXlVNzJ3dFBLMDgxUTNHREo0UU5HMjBtOFZuTDFqNHZiVVdtcmRiamsyVEQwcFB0ajJHQ3hBU1lZMkUwakV6RjJPdEllWmhOUURXY2JnQjdLWkRKeHZMOHpFRWZYRm1tN3pzY3FaS2F4MmlpZDNscUhNN21MNzF1eGtnQWN2VjV2N2djSDM1X2pxRll2ODlRNkRiX2xpcmtqcjhtWnJoMURGR3BRaWhXd0ZPUzhvc0dtUXFsYUpkeGI2REFqUEpxU0MwTDNSbnpGNkJpU2xRS0dhMG15TDhvVXB6YW5sRkgtbnJPdEM5akRqWkFtMThUdDRvb0RZZ2IxZGNuWDFn?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Sicurezza e legalità il Viminale fa sul serio In arrivo 10mila militari in tutta Italia a presidio del territorio",
+     "o": "Zazoom Social News",
+     "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcHZVbWJrZUd6czBwcVh3VUQ5U2hOYzZoTUFPejUxYjRtWUhVZXBsbTBFdVdhUXdkbS1TSFgtRHF1TERhaGhDYUJFbTVjUDNhbUNMT0QzejRSbWVDRzNTZGQtSTc5bXJHV1JWVUVfaUdNZE1tRlRrZ21hOFR1eFlaTGdKRmJieU94REtSOHhEdjgyS1RBTlRYZ05FRFozZU5mZTN2dlAzd2JXQVdJVlNsU2N3bWpkTjZmN0RRUnhTOUNTc0szSUw1WlkxMk9IZHFzc1JoTlluRHM0VEJGSDZPeldvbTFhUjdNS3pXTg?oc=5",
      "d": "2026-12-30"
     }
    ],
@@ -322500,42 +322471,6 @@
   },
   {
    "d": "2026-12-30",
-   "t": "Occupazione",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Quando \"tradizione\" fa rima con \"occupazione\"",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Quando \"tradizione\" fa rima con \"occupazione\"    Euronews",
-   "s": [
-    12
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Quando \"tradizione\" fa rima con \"occupazione\"",
-     "o": "Euronews",
-     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvamMyVi01dk03X05Nb00zV2x6WEhkU1dpQjNnNXBzbGpkQV9JcF9BWU1GZzR6VFZ3ZkdLYUlFWWh5dF9Hd0xmZ0d5NFkwcnhsVGpDOG1R?oc=5",
-     "d": "2026-12-30"
-    }
-   ],
-   "terms": [
-    [
-     "rima",
-     "temi"
-    ],
-    [
-     "tradizione",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-30-quando-tradizione-fa-rima-con-occupazione-"
-  },
-  {
-   "d": "2026-12-30",
    "t": "Manifestazione",
    "h": "Scuola e università",
    "r": "Nazionale",
@@ -322740,6 +322675,69 @@
     ]
    ],
    "v": "e-2026-12-30-torino-mirafiori-capodanno-in-presidio-per-330-in"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Occupazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Quando \"tradizione\" fa rima con \"occupazione\"",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Quando \"tradizione\" fa rima con \"occupazione\"    Euronews",
+   "s": [
+    12
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Quando \"tradizione\" fa rima con \"occupazione\"",
+     "o": "Euronews",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvamMyVi01dk03X05Nb00zV2x6WEhkU1dpQjNnNXBzbGpkQV9JcF9BWU1GZzR6VFZ3ZkdLYUlFWWh5dF9Hd0xmZ0d5NFkwcnhsVGpDOG1R?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "terms": [
+    [
+     "rima",
+     "temi"
+    ],
+    [
+     "tradizione",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-30-quando-tradizione-fa-rima-con-occupazione-"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Corteo",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Cortei",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Cortei    Quotidiano Nazionale",
+   "s": [
+    11
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Cortei",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmRU9yUXd1dHZ0OHRjeFR0dWh1b0FiTVVER2YtckhPcTZoazVTcEMxUmhFaEdPYXVZZGN6b2ZpejZ4aFJjNUVmX2oyT2tLdw?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "terms": [],
+   "v": "e-2026-12-30-cortei"
   },
   {
    "d": "2026-12-30",
@@ -323281,122 +323279,6 @@
   },
   {
    "d": "2026-12-31",
-   "t": "Blocco",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Ryanair, il capo parte per le ferie ma finisce a controllare i bagagli dei passeggeri al gate: quattro bloccati",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Michael O'Leary, amministratore delegato di Ryanair, si è improvvisato addetto al gate all'aeroporto di Dublino prima di partire per Tenerife. Ha controllato i bagagli a mano e ne ha contestati quattro perché fuori misura. A raccontare la s",
-   "s": [
-    27
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Ryanair, il capo parte per le ferie ma finisce a controllare i bagagli dei passeggeri al gate: quattro bloccati",
-     "o": "Fanpage",
-     "u": "https://www.fanpage.it/esteri/ryanair-il-capo-parte-per-le-ferie-ma-finisce-a-controllare-i-bagagli-dei-passeggeri-al-gate-quattro-bloccati/",
-     "d": "2026-12-31"
-    }
-   ],
-   "terms": [
-    [
-     "bagagli",
-     "temi"
-    ],
-    [
-     "bloccati",
-     "temi"
-    ],
-    [
-     "capo",
-     "temi"
-    ],
-    [
-     "ferie",
-     "temi"
-    ],
-    [
-     "finisce",
-     "temi"
-    ],
-    [
-     "passeggeri",
-     "temi"
-    ],
-    [
-     "quattro",
-     "temi"
-    ],
-    [
-     "ryanair",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-31-ryanair-il-capo-parte-per-le-ferie-ma-finisce-a-c"
-  },
-  {
-   "d": "2026-12-31",
-   "t": "Occupazione",
-   "h": "Scuola e università",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "“Lascia qui i tuoi pensieri”: all’aeroporto di Philadelphia arriva il deposito dei bagagli emotivi",
-   "m": [
-    "scuola"
-   ],
-   "o": "All'aeroporto di Philadelphia è comparso un insolito banco per depositare il \"bagaglio emotivo\": i passeggeri potevano scrivere su un biglietto pensieri e preoccupazioni da lasciarsi alle spalle e inserirlo in un contenitore destinato a bru",
-   "s": [
-    27
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "“Lascia qui i tuoi pensieri”: all’aeroporto di Philadelphia arriva il deposito dei bagagli emotivi",
-     "o": "Fanpage",
-     "u": "https://www.fanpage.it/esteri/lascia-qui-i-tuoi-pensieri-allaeroporto-di-philadelphia-arriva-il-deposito-dei-bagagli-emotivi/",
-     "d": "2026-12-31"
-    }
-   ],
-   "terms": [
-    [
-     "all'aeroporto",
-     "temi"
-    ],
-    [
-     "arriva",
-     "temi"
-    ],
-    [
-     "bagagli",
-     "temi"
-    ],
-    [
-     "deposito",
-     "temi"
-    ],
-    [
-     "lascia",
-     "temi"
-    ],
-    [
-     "scuola",
-     "temi"
-    ],
-    [
-     "tuoi",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-31-lascia-qui-i-tuoi-pensieri-all-aeroporto-di-phila"
-  },
-  {
-   "d": "2026-12-31",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Piemonte",
@@ -323589,13 +323471,14 @@
    "r": "Toscana",
    "l": "Firenze",
    "a": "da verificare",
-   "x": "Fiorentina, monta la protesta: carote e letame davanti al Viola Park. Striscioni anche al Franchi: “Questo clima l’avete creato voi”",
+   "x": "Fiorentina, è il giorno della protesta dei tifosi. La rabbia viola arriva al Viola Park",
    "m": [
     "clima"
    ],
-   "o": "Fiorentina, monta la protesta: carote e letame davanti al Viola Park. Striscioni anche al Franchi: “Questo clima l’avete creato voi”    La Nazione",
+   "o": "Fiorentina, è il giorno della protesta dei tifosi. La rabbia viola arriva al Viola Park    La Nazione",
    "s": [
-    38
+    38,
+    53
    ],
    "auto": true,
    "news": [
@@ -323604,9 +323487,25 @@
      "o": "La Nazione",
      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14VUstcEMtc04zdVppSlJJTzBMSF9zOE05YndFcU9aVXplSm9GQXNJY09qS0hIbzgtVHU0bzRFd1FCZ0lSWFQtQThWOWdvNUp2MWJBeTU2Vk9JN0czNjhROUVmcVB0WmdyaHZOR2oyWEVvRVJ3MG80?oc=5",
      "d": "2026-12-31"
+    },
+    {
+     "t": "Fiorentina, è il giorno della protesta dei tifosi. La rabbia viola arriva al Viola Park",
+     "o": "La Nazione",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa2Z4Sm90WlFJWE1icGFEU1U4d0ZpSGJzbXFld21uRmwtLTA1TDRwSktsSHg0WGdnUGJUdXN2TWh0R2VSRHJxY2JnYnN3S0tQZWJXR2NsOXRqTkliVTBSeEJ4ZHQ4aU9IYWhkOWJJblhfQlZ6OXFuMWhQU1F3eVpEQw?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Commisso è arrivato, oggi la protesta dei tifosi",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWXQydHBZWTBLZ3dZdVJyTVBGU0FKZ3BUVF9rdXlVS1lQemVhcVN5ODRfY2RObU11SWx6cm1YLXpjRkhWVDgtdzJhV1FMQzZmb3BfVmQ4Q3IyWFRrcTFTc3owQkxwbWdmVXI5R1dFMGtfNElTQ0lnVnNHdlVWak1oVklWX3RIX2VPNmUxS05Nb0JmT2lUTk5VdTFKMjVtM3RFSldzS2JRamxBcnRZYUxlQUgwbXowb3QyV1hIRERuQUQ5UHNCMFJ2ZE10Q0h4RHNqQ3Ywc9IB2gFBVV95cUxPWkx5Mk9NbExlY2h6eEJocGkwSHA3cHpvOW5LaGJHWklWUjdQNkRFVW5sRmJRSDJtd3lCYzhQbi13Szhyc1VOeDVrblRpWU1rZ0JTU3VtUW9yMEhMLW5NR3ZMVy01VG5UOUh2WGkzM2RXb3lERWl0ZmhpSFhQSkFTZ2c1LWlCb0hycDlqblBLc3RBMTJZN3oyeXRVMlpINEo4VC1wTlU1bmlKUTEycjRSU1duRDFRaEpIajhfal9wejVnYUl3bi1wWF9DUUh5VnhRLXlVcHkzQ1RXQQ?oc=5",
+     "d": "2026-12-31"
     }
    ],
    "terms": [
+    [
+     "arriva",
+     "temi"
+    ],
     [
      "clima",
      "temi"
@@ -323616,19 +323515,15 @@
      "temi"
     ],
     [
-     "letame",
-     "temi"
-    ],
-    [
-     "monta",
-     "temi"
-    ],
-    [
      "park",
      "temi"
     ],
     [
-     "striscioni",
+     "rabbia",
+     "temi"
+    ],
+    [
+     "tifosi",
      "temi"
     ],
     [
@@ -323636,7 +323531,7 @@
      "temi"
     ]
    ],
-   "v": "e-2026-12-31-fiorentina-monta-la-protesta-carote-e-letame-dava"
+   "v": "e-2026-12-31-fiorentina-il-giorno-della-protesta-dei-tifosi-la"
   },
   {
    "d": "2026-12-31",
@@ -323784,6 +323679,33 @@
    "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Lazio",
+   "l": "Viterbo",
+   "a": "da verificare",
+   "x": "Manifestazione per i marò a Viterbo",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Manifestazione per i marò a Viterbo    Il Messaggero",
+   "s": [
+    41
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Manifestazione per i marò a Viterbo",
+     "o": "Il Messaggero",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTFF3R0R5clpRU1Y2QWI0c2xDWWQ1TU15MGd6elpCMTc0dm5GZHlaUWFVUDg1YXk3ZDlqeHhHamZJZi01QzBuVEREaFllWVc2XzdHZHVTTVdDYVp2VWZFYkF2OUR0TU9ldlNPRUw1X3gtZWF4cEVkWHpRQk90VXhyblMzYWpzZnkzMXVxUWNDY290OXpUT0xGUzl2cUh2QzhnTXQ4QXNBR1c4cHVncEdWeTJ0S2tnZ9IBgwFBVV95cUxPV3k0ajk2MWZpWFlfQTE5eXRoYnFpMXl1TGwtZ1ZRbGJSLXRRSVhvaExPUDNFMWxIT012c0xjczR1UFVoRXljNXpYeld3QzJhSHJrNFVEalpCSE15NllOS1N3eXZBQ0x1bFhmYlZVcVQxWmZ3dUg1RDZ5SG5YOGdmSjFtcw?oc=5",
+     "d": "2026-12-31"
+    }
+   ],
+   "terms": [],
+   "v": "e-2026-12-31-manifestazione-per-i-mar-a-viterbo"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Lazio",
    "l": "Roma",
    "a": "da verificare",
    "x": "Soldati peruviani si trasformano in torce umane durante una manifestazione",
@@ -323810,85 +323732,6 @@
     ]
    ],
    "v": "e-2026-12-31-soldati-peruviani-si-trasformano-in-torce-umane-d"
-  },
-  {
-   "d": "2026-12-31",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Lazio",
-   "l": "Viterbo",
-   "a": "da verificare",
-   "x": "Manifestazione per i marò a Viterbo",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Manifestazione per i marò a Viterbo    Il Messaggero",
-   "s": [
-    41
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Manifestazione per i marò a Viterbo",
-     "o": "Il Messaggero",
-     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdFVjU3NHbWItVWVKbXFGVkdNalg0RjJINVRRcDZYRnMtOGtyVHBlTU84OGhvWDNnTmRkS1BYMDBIWW1fU0N3Qk5hSzhFdkdHQmRsMkpwMzhidndSZFhnbHF4UnJvVzliaFM3RjRnT1BsYmRIa1VpclRMekl2a3djWE9BN3RVVFFWeU5vQkE2SjBseGEtU0dJRG1rZzZLZTVCcFZhcnFMV0pqMmtZeEs5ctIBgwFBVV95cUxPV3k0ajk2MWZpWFlfQTE5eXRoYnFpMXl1TGwtZ1ZRbGJSLXRRSVhvaExPUDNFMWxIT012c0xjczR1UFVoRXljNXpYeld3QzJhSHJrNFVEalpCSE15NllOS1N3eXZBQ0x1bFhmYlZVcVQxWmZ3dUg1RDZ5SG5YOGdmSjFtcw?oc=5",
-     "d": "2026-12-31"
-    }
-   ],
-   "terms": [],
-   "v": "e-2026-12-31-manifestazione-per-i-mar-a-viterbo"
-  },
-  {
-   "d": "2026-12-31",
-   "t": "Occupazione",
-   "h": "Ambiente e territorio",
-   "r": "Puglia",
-   "l": "Bari",
-   "a": "da verificare",
-   "x": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
-   "m": [
-    "ponte sullo stretto"
-   ],
-   "o": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"    La Gazzetta del Mezzogiorno",
-   "s": [
-    45
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
-     "o": "La Gazzetta del Mezzogiorno",
-     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaGtpTVlBeVdtX1ZZN1luQzhTTk02ZnBiZ0pRRUZVZU54a2ltZnk1X3ZwWVhKQnpBWldKRGdEN0NCMTJJS3dlWGg4WGw1eXBWd0V0enp0RFpKc2M0cWlyaVlTVzQ4cU94blZ5N1MwWTBla3JQSzBaUjBfRU9LYmQ5Z1JmczZZM01NU1V0dTg4NXM3Sk52NVl0Uk81Qlp0MG9YSTlkRGhCbndrOFFuc0p4MlBvSXFVUXlWR1ZDSHRYWUhrVkR5S1N3aHA3QmVpMkhxLUNFNTVvTHNWd2Vwelg1ck5fMA?oc=5",
-     "d": "2026-12-31"
-    }
-   ],
-   "terms": [
-    [
-     "ciucci studi",
-     "temi"
-    ],
-    [
-     "confermano grandi",
-     "temi"
-    ],
-    [
-     "grandi benefici",
-     "temi"
-    ],
-    [
-     "ponte sullo stretto",
-     "temi"
-    ],
-    [
-     "stretto ciucci",
-     "temi"
-    ],
-    [
-     "studi confermano",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-31-ponte-sullo-stretto-ciucci-studi-confermano-grand"
   },
   {
    "d": "2026-12-31",
@@ -324269,39 +324112,30 @@
   },
   {
    "d": "2026-12-31",
-   "t": "Sciopero",
+   "t": "Manifestazione",
    "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
+   "r": "Lazio",
+   "l": "Roma",
    "a": "da verificare",
-   "x": "Sciopero Trasporto Aereo",
+   "x": "Manifestazione Roma",
    "m": [
     "da verificare"
    ],
-   "o": "Sciopero Trasporto Aereo    Quotidiano Nazionale",
+   "o": "Manifestazione Roma    Quotidiano Nazionale",
    "s": [
     11
    ],
    "auto": true,
    "news": [
     {
-     "t": "Sciopero Trasporto Aereo",
+     "t": "Manifestazione Roma",
      "o": "Quotidiano.net",
-     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xdU83ME9Nc0g3OU04ZnJWUVNBRnVnRV90VnRyVjdBbjZ0UndjdExKd01pSmFaeDI0c1YycEpFcTQ4RmZNaHhlSWRYR1lDbjEyOGZiM012bmNsOXJ0SXFndGNtWVh5UQ?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmUmU0NlJzRUhEZEhDc0IwamJUeGFoejBQN1Y3bHRidm8tRVlUMkxQMTFkd0wzLUxtbHVJNXRTc0JoeWRnOUpYRS0tVUw4U0Z4SUR4NlNBYXM5RHRGdHBB?oc=5",
      "d": "2026-12-31"
     }
    ],
-   "terms": [
-    [
-     "aereo",
-     "temi"
-    ],
-    [
-     "trasporto",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-31-sciopero-trasporto-aereo"
+   "terms": [],
+   "v": "e-2026-12-31-manifestazione-roma"
   },
   {
    "d": "2026-12-31",
@@ -324498,6 +324332,311 @@
   },
   {
    "d": "2026-12-31",
+   "t": "Corteo",
+   "h": "Scuola e università",
+   "r": "Toscana",
+   "l": "Firenze",
+   "a": "studenti",
+   "x": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara",
+   "m": [
+    "student",
+    "scuola"
+   ],
+   "o": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara    055 Firenze",
+   "s": [
+    303
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara",
+     "o": "055 Firenze",
+     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOHJKUUNLN3FpWXNMd2R3bXI0UzNPNWNlV29uVGRfWlJFX0d6V2hWQUNsVHRsbnpWdndCVUpqMEFpQjE0RDJ5UnlTbGlTTk5KdjZSeWs0Sy1IQ3ZhZVVENmd3RndjbkVSQlNvZnhkcEVPWG8zYVdGV3Y2WGxNSE5IY19PTFFKYkRwZ2d2UEZic3ZZTGVmaEpzYzdWOTBzRHBJWmNCVzZ3UnFrb3VScTNYVnh0aWFlWllYMnREQ3U0OG55X2hrdGlCSk4wRkFCUlk?oc=5",
+     "d": "2026-12-31"
+    }
+   ],
+   "terms": [
+    [
+     "'prof",
+     "temi"
+    ],
+    [
+     "'prof studenti",
+     "temi"
+    ],
+    [
+     "dell'arrivo ministro",
+     "temi"
+    ],
+    [
+     "migliore'",
+     "temi"
+    ],
+    [
+     "ministro valditara",
+     "temi"
+    ],
+    [
+     "scuola migliore'",
+     "temi"
+    ],
+    [
+     "student",
+     "temi"
+    ],
+    [
+     "studenti scuola",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-31-prof-e-studenti-per-una-scuola-migliore-corteo-a-"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Manifestazione",
+   "h": "Ambiente e territorio",
+   "r": "Sicilia",
+   "l": "Palermo",
+   "a": "da verificare",
+   "x": "Caro gasolio, trattori in presidio su Aurelia e Palermo-Agrigento",
+   "m": [
+    "trattori"
+   ],
+   "o": "Caro gasolio, trattori in presidio su Aurelia e Palermo-Agrigento    OmniTrattore.it",
+   "s": [
+    669
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Caro gasolio, trattori in presidio su Aurelia e Palermo-Agrigento",
+     "o": "OmniTrattore.it",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORkV2SmkwcHpIcEN1Y2RBeEU5Ykk0MmhGbE5jWkRPZjRhNU9XWUJ2SHhYeUc1LWtnM1I3d0hzX2tCM2YxSGFwZ3VtazVzZ0J2RkI2QnlUbTVaT3BTMkJ0RElkVXBXYmJmQW0xT1JXMjhyX1NJSXAxXzJUT2wxRnJTTW9oWExscGc?oc=5",
+     "d": "2026-12-31"
+    }
+   ],
+   "terms": [
+    [
+     "aurelia palermo-agrigento",
+     "temi"
+    ],
+    [
+     "caro gasolio",
+     "temi"
+    ],
+    [
+     "gasolio trattori",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-31-caro-gasolio-trattori-in-presidio-su-aurelia-e-pa"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Blocco",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Ryanair, il capo parte per le ferie ma finisce a controllare i bagagli dei passeggeri al gate: quattro bloccati",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Michael O'Leary, amministratore delegato di Ryanair, si è improvvisato addetto al gate all'aeroporto di Dublino prima di partire per Tenerife. Ha controllato i bagagli a mano e ne ha contestati quattro perché fuori misura. A raccontare la s",
+   "s": [
+    27
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Ryanair, il capo parte per le ferie ma finisce a controllare i bagagli dei passeggeri al gate: quattro bloccati",
+     "o": "Fanpage",
+     "u": "https://www.fanpage.it/esteri/ryanair-il-capo-parte-per-le-ferie-ma-finisce-a-controllare-i-bagagli-dei-passeggeri-al-gate-quattro-bloccati/",
+     "d": "2026-12-31"
+    }
+   ],
+   "terms": [
+    [
+     "bagagli",
+     "temi"
+    ],
+    [
+     "bloccati",
+     "temi"
+    ],
+    [
+     "capo",
+     "temi"
+    ],
+    [
+     "ferie",
+     "temi"
+    ],
+    [
+     "finisce",
+     "temi"
+    ],
+    [
+     "passeggeri",
+     "temi"
+    ],
+    [
+     "quattro",
+     "temi"
+    ],
+    [
+     "ryanair",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-31-ryanair-il-capo-parte-per-le-ferie-ma-finisce-a-c"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Occupazione",
+   "h": "Scuola e università",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "“Lascia qui i tuoi pensieri”: all’aeroporto di Philadelphia arriva il deposito dei bagagli emotivi",
+   "m": [
+    "scuola"
+   ],
+   "o": "All'aeroporto di Philadelphia è comparso un insolito banco per depositare il \"bagaglio emotivo\": i passeggeri potevano scrivere su un biglietto pensieri e preoccupazioni da lasciarsi alle spalle e inserirlo in un contenitore destinato a bru",
+   "s": [
+    27
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "“Lascia qui i tuoi pensieri”: all’aeroporto di Philadelphia arriva il deposito dei bagagli emotivi",
+     "o": "Fanpage",
+     "u": "https://www.fanpage.it/esteri/lascia-qui-i-tuoi-pensieri-allaeroporto-di-philadelphia-arriva-il-deposito-dei-bagagli-emotivi/",
+     "d": "2026-12-31"
+    }
+   ],
+   "terms": [
+    [
+     "all'aeroporto",
+     "temi"
+    ],
+    [
+     "arriva",
+     "temi"
+    ],
+    [
+     "bagagli",
+     "temi"
+    ],
+    [
+     "deposito",
+     "temi"
+    ],
+    [
+     "lascia",
+     "temi"
+    ],
+    [
+     "scuola",
+     "temi"
+    ],
+    [
+     "tuoi",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-31-lascia-qui-i-tuoi-pensieri-all-aeroporto-di-phila"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Occupazione",
+   "h": "Ambiente e territorio",
+   "r": "Puglia",
+   "l": "Bari",
+   "a": "da verificare",
+   "x": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
+   "m": [
+    "ponte sullo stretto"
+   ],
+   "o": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"    La Gazzetta del Mezzogiorno",
+   "s": [
+    45
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
+     "o": "La Gazzetta del Mezzogiorno",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaGtpTVlBeVdtX1ZZN1luQzhTTk02ZnBiZ0pRRUZVZU54a2ltZnk1X3ZwWVhKQnpBWldKRGdEN0NCMTJJS3dlWGg4WGw1eXBWd0V0enp0RFpKc2M0cWlyaVlTVzQ4cU94blZ5N1MwWTBla3JQSzBaUjBfRU9LYmQ5Z1JmczZZM01NU1V0dTg4NXM3Sk52NVl0Uk81Qlp0MG9YSTlkRGhCbndrOFFuc0p4MlBvSXFVUXlWR1ZDSHRYWUhrVkR5S1N3aHA3QmVpMkhxLUNFNTVvTHNWd2Vwelg1ck5fMA?oc=5",
+     "d": "2026-12-31"
+    }
+   ],
+   "terms": [
+    [
+     "ciucci studi",
+     "temi"
+    ],
+    [
+     "confermano grandi",
+     "temi"
+    ],
+    [
+     "grandi benefici",
+     "temi"
+    ],
+    [
+     "ponte sullo stretto",
+     "temi"
+    ],
+    [
+     "stretto ciucci",
+     "temi"
+    ],
+    [
+     "studi confermano",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-31-ponte-sullo-stretto-ciucci-studi-confermano-grand"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Sciopero",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Sciopero Trasporto Aereo",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Sciopero Trasporto Aereo    Quotidiano Nazionale",
+   "s": [
+    11
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Sciopero Trasporto Aereo",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xdU83ME9Nc0g3OU04ZnJWUVNBRnVnRV90VnRyVjdBbjZ0UndjdExKd01pSmFaeDI0c1YycEpFcTQ4RmZNaHhlSWRYR1lDbjEyOGZiM012bmNsOXJ0SXFndGNtWVh5UQ?oc=5",
+     "d": "2026-12-31"
+    }
+   ],
+   "terms": [
+    [
+     "aereo",
+     "temi"
+    ],
+    [
+     "trasporto",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-31-sciopero-trasporto-aereo"
+  },
+  {
+   "d": "2026-12-31",
    "t": "Occupazione",
    "h": "Pace e riarmo",
    "r": "Nazionale",
@@ -324594,67 +324733,6 @@
   },
   {
    "d": "2026-12-31",
-   "t": "Corteo",
-   "h": "Scuola e università",
-   "r": "Toscana",
-   "l": "Firenze",
-   "a": "studenti",
-   "x": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara",
-   "m": [
-    "student",
-    "scuola"
-   ],
-   "o": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara    055 Firenze",
-   "s": [
-    303
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara",
-     "o": "055 Firenze",
-     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOHJKUUNLN3FpWXNMd2R3bXI0UzNPNWNlV29uVGRfWlJFX0d6V2hWQUNsVHRsbnpWdndCVUpqMEFpQjE0RDJ5UnlTbGlTTk5KdjZSeWs0Sy1IQ3ZhZVVENmd3RndjbkVSQlNvZnhkcEVPWG8zYVdGV3Y2WGxNSE5IY19PTFFKYkRwZ2d2UEZic3ZZTGVmaEpzYzdWOTBzRHBJWmNCVzZ3UnFrb3VScTNYVnh0aWFlWllYMnREQ3U0OG55X2hrdGlCSk4wRkFCUlk?oc=5",
-     "d": "2026-12-31"
-    }
-   ],
-   "terms": [
-    [
-     "'prof",
-     "temi"
-    ],
-    [
-     "'prof studenti",
-     "temi"
-    ],
-    [
-     "dell'arrivo ministro",
-     "temi"
-    ],
-    [
-     "migliore'",
-     "temi"
-    ],
-    [
-     "ministro valditara",
-     "temi"
-    ],
-    [
-     "scuola migliore'",
-     "temi"
-    ],
-    [
-     "student",
-     "temi"
-    ],
-    [
-     "studenti scuola",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-31-prof-e-studenti-per-una-scuola-migliore-corteo-a-"
-  },
-  {
-   "d": "2026-12-31",
    "t": "Manifestazione",
    "h": "Pace e riarmo",
    "r": "Nazionale",
@@ -324731,15 +324809,157 @@
      "temi"
     ],
     [
-     "portogallo",
+     "circola",
      "temi"
     ],
     [
-     "treni",
+     "treni portogallo",
      "temi"
     ]
    ],
    "v": "e-2026-12-31-sciopero-treni-cp-portogallo-31-dicembre-2026-cos"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Corteo",
+   "h": "Diritti e libertà",
+   "r": "Lazio",
+   "l": "Roma",
+   "a": "da verificare",
+   "x": "Roma Parade di Capodanno 2027: orari, percorso del corteo e programma della 20ª edizione",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Al via la Roma Parade in questo Capodanno 2027: la partenza è prevista in viale Adamo Mickiewicz, a Villa Borghese alle 15.30.  Continua a leggere",
+   "s": [
+    9,
+    12,
+    27,
+    57,
+    91,
+    99,
+    203,
+    221,
+    1161
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Roma Parade di Capodanno 2027: orari, percorso del corteo e programma della 20ª edizione",
+     "o": "Fanpage",
+     "u": "https://www.fanpage.it/roma/roma-parade-di-capodanno-2027-orari-percorso-del-corteo-e-programma-della-20a-edizione/",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Scioperi gennaio 2027, si fermano treni, aerei e trasporto pubblico locale: il calendario con date e orari",
+     "o": "Fanpage",
+     "u": "https://www.fanpage.it/attualita/scioperi-gennaio-2027-si-fermano-treni-aerei-e-trasporto-pubblico-locale-il-calendario-con-date-e-orari/",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Scioperi a gennaio 2027: calendario manifestazioni, date e orari",
+     "o": "Sky TG24",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4dk02bjEtdFFQYlF2N3BpcVJJbmx3S05XQzM3V3FqMFFmVm5ob3BzTWJGMHlhdl85ZnF1dkltZEpPRDVkWVVJalpiRk51LXNXTF9iMDlLVzdIZUk4by12TG91VDBxS1IwdUM1aw?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Il 2027 si apre con una nuova ondata di scioperi: tutte le agitazioni già in calendario",
+     "o": "Il Giornale",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVVFVWDc5aWJQRlM3dTdsUEF0ZTd0UXRJdVNWd0xBU3hQVXBlb29KVlpjWThFamhmT0tSVENZS2tmaEV1R1ZoNXBWcGhYdTNrWVBjU0pZYU5zWWYxdmxETkxHTmhFVlhNUVlWaThGcTliRFBaQTBPVGUzU0N3b2RfZ29Ca2M3VkxKVkozTFpBY2lITVYzeE9fMENvUl9OaU5pc2FlaTdfWldKbk1IYmxKdHBEaUs5ZmVOaG5zOXpVQnRJQ0FPMlE?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Sciopero dei trasporti gennaio 2027: calendario e orari città per città",
+     "o": "Virgilio",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3luNWJTRlZRODk5S2hEaDZBcGJwRTh0LVl0ZkMwX0J1QldWQ3g2R0NQcUFhODRLM2NvcDVZbjhNMkVLQlhDUVB6SUNSTC1mZmZvYVlkU1JhOVJ3Y3VSWFROS1RnQnZQYWpOamJnY1lVMzdOVlZ2bVdXTktyejE3a2dxeTAwOGFqc3J1OG50RF9DbkNBcW81bG12SHYtaEVDaHJvVkM2TE5HbDQ?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "I primi scioperi dei trasporti a gennaio. Si parte sabato 9, poi stop ai treni tra il 19 e il 20",
+     "o": "ParmaToday",
+     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQTVXT2drRHh1bFowZ2Z3dTYxd3V2d2s1azlQUmEwU1NkeDJmZ1FYR0JJUTkyeG1PZHJfdkczZm96dkMyZWlXaDM5ZXNKSmxZQ3hWMWFtUDR4N3BmZktidXQ1ZXU5MmZocE5tQVJ6NFdEdi13WUlsUV81WkNFRGpSX0x2MHNwQQ?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Guida agli scioperi dei trasporti di gennaio 2027: date, orari e fasce di garanzia per treni, aerei e mezzi pubblici",
+     "o": "Moveo by Telepass",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tLUVjQkRaaDFEN0pLNHFrNUk0cnpjU1JYVWVBdG1SZW56N1hMVXBkQ3hXdU9uQ3Z2bDRvQjE5dEdVLTdwaW9mVDF4eEQ2SkxqNDRlTERIaVhzQTZRNXVBSWRnVkFLdzNwWWJKMU9pcjA0ZG9x?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Scioperi trasporti gennaio 2027: calendario, date e fasce orarie per treni, voli e bus",
+     "o": "Leggo.it",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUW91dXk0YTQwRFhybm83Rk5GRU4taEdDalRWRVZTdzgzbmZobjE5NDZNUktyQXFRUUFkcnYzdF9yZlkzcjYwU05QVUR6TkF1UXlhZGE2VE1qUmRIVDJGRF9qZWJtUjQtUnFPaXBDbW50ZzFHNWFfcnd6UDQ0SFNFdE1QLUFxWDNoamtQY28tSFVOb2RDXzBzT29RR1J0TFhSeVHSAZIBQVVfeXFMTVNlY2ZlY2tMcDhNRF9PM1JBWW1heWlnMmJWVnRac3FSZklJNXdZa0lZZ3lYcWxmY0ZUOGh1UmFwX2Fsc0c2clB6YjM3NWJxM0wxeWMxdGZQTHlwaEhnNTF1c08tc2s2aXVyRGtQWDlBZ2RUbWhoenRhTE1mNEFBNXJPWmQ0ZkV0Tl90dWZKWFNESHc?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Il 2027 si apre con una nuova ondata di scioperi: tutte le agitazioni già in calendario",
+     "o": "il Giornale",
+     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVVFVWDc5aWJQRlM3dTdsUEF0ZTd0UXRJdVNWd0xBU3hQVXBlb29KVlpjWThFamhmT0tSVENZS2tmaEV1R1ZoNXBWcGhYdTNrWVBjU0pZYU5zWWYxdmxETkxHTmhFVlhNUVlWaThGcTliRFBaQTBPVGUzU0N3b2RfZ29Ca2M3VkxKVkozTFpBY2lITVYzeE9fMENvUl9OaU5pc2FlaTdfWldKbk1IYmxKdHBEaUs5ZmVOaG5zOXpVQnRJQ0FPMlE?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Scioperi gennaio 2027, calendario con date e orari di treni, aerei e trasporto pubblico locale",
+     "o": "bigodino.it",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTDhhRWZzREx6SHotY0RPVjhWbkZhQXEzdWtrSXJwTFJ1X0R1LVB2eHhCSnBGY3ZrSGRQSHpWOVZNbWRHcnZtaGVBYmZLLXBrZmltWW9UV01rRWhmdG4xVXlYQ21HUTBvZDk0cWZXSFBvZFBESll6ZkNtdEJFWEc4b2U5VTB5T1ZaZktIUDlvTkFLVU9ySnFLZThrdW1QdjhXNE5kS0tBa3E3MzNhVTF5SGNCZ3d4RWZZMlE?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Portogallo, sciopero del personale di cabina EasyJet fino al 3 gennaio: cancellati 280 voli",
+     "o": "Euronews",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU2lVcHNYTTQ3YmVJenhIMFhxWk8yWlJlVXdzc2NHUHRhcXQyUGRCM2Fja0t4bzdaZmc3V2RBUEkxeEdWUEVJbFJreFlNalQ2Nmk2WTF6RXRZQlJRM0hmU2tqMC1fdi1Ecjh6SUd5MFd6XzNSaUpVOFBRakhHRlI4ekppUS1Fejd1aGJxZkhIczN5V09kVTBJYWIyV04xUFJNZ3E0a1hHVklrRjFDbDNPUE1lanExd1VvWnFoN3VURXBBZw?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Portogallo, sciopero degli assistenti di volo Easyjet fino al 3 gennaio: già cancellati 280 voli",
+     "o": "Euronews",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT1JVdm9qNVA2QVBUZjFoNEk5OTdzVE9yQVBZTnNkcDM1cnJ4aFo1WXpKSHFuTDE3UnBCajVBR016a09ZTF9HSGdyOTI5M21uZmhaVVB4SHpOOUZLYVE5YnFyenc3VFNaSHR4bTF1Ni1IRkc4VjhrZGVGOVRiQ2RyTUxvQk5QWTVTMGJwMU01bHBCcE9TZHpTaHRaTWpjZFRwbnZFdVFLWDV6cmpwcmhiM1V1bDhzcTFpS0E0ajlTTXlaZw?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Portogallo, sciopero degli assistenti di volo Easyjet: cancellati 280 voli fino al 3 gennaio",
+     "o": "Euronews",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY09QeG9TdUE5NVg5WDI1OVFaX1U3NFhKMDZ1UFBQcWhjWGIzZWdGdHVjVGU1VThGbVM0VU9VWFpRRXNhMkpfZk1ubE4ySjdaVHN5QmJ3Y016OUE5S0pMb012WkVOb3F0U1RCV3NiS2ZzTTdHMlFMZVRZLTZIVldXMER2WU00QV9hTTlKYi04a3NUd1F5RkdyVVoxMjMtTkVSc2JJWDltTHZ4RFJOcGU0VWhOanMwbmRYUGo0Sm9OYUtwTW8?oc=5",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Portogallo, sciopero degli assistenti di volo Easyjet fino al 3 gennaio: cancellati 280 voli",
+     "o": "Euronews",
+     "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUWEyN1l3QzV2bFhhV3VmTmtrMEw4NWx3M2NJWGN3dUphZUdRbGI3QXhiaUVmVEZIOWZkZ0ZCQnRVUENlYV9UVk1zX0tGdnluTTNJalhwak5XZFFGLWxuWXJhM0pUa1ZlTGdIeU1IaVlDa0E3c19aa3VQXzY4VVRfb2VBSkVfOE1sak93Wjh4VEc2RW9TdWdvVHBKWEszRHNRYXBLUzhmMVh6QUxNTWp4aE1KMHIzbHVGOEhiUW1HOTd5WVU?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "terms": [
+    [
+     "2027",
+     "temi"
+    ],
+    [
+     "capodanno",
+     "temi"
+    ],
+    [
+     "edizione",
+     "temi"
+    ],
+    [
+     "orari",
+     "temi"
+    ],
+    [
+     "parade",
+     "temi"
+    ],
+    [
+     "percorso",
+     "temi"
+    ],
+    [
+     "programma",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-roma-parade-di-capodanno-2027-orari-percorso-del-"
   },
   {
    "d": "2027-01-01",
@@ -324796,6 +325016,94 @@
     ]
    ],
    "v": "e-2027-01-01-attacco-a-cuba-bologna-si-muove-oggi-il-presidio-"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Sciopero",
+   "h": "Diritti e libertà",
+   "r": "Piemonte",
+   "l": "Torino",
+   "a": "da verificare",
+   "x": "Sciopero, a Torino in piazza anche le maestre precarie",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Sciopero, a Torino in piazza anche le maestre precarie    Il Messaggero",
+   "s": [
+    41
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Sciopero, a Torino in piazza anche le maestre precarie",
+     "o": "Il Messaggero",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTVptUmE3aEFhRlNlZXRvZVd4NEpkSlF5RlM0NjBnVkdndWpwMnNKMW5McjgxYjhZcHlzT2xkaEJXdzJxenhFX2JOSGpMUEJJMzh5ZVhfRTlxLTFBYnRDbERaMnRfWF9xNF92b1I2RmwxSjBYbUZSRmFxVmR2YkZkeEVqNFhKa0NqQTdEQjBsMFRLREJDU21UZm4yOTd5VHF4V0hwbm11b2Q1ZHZkTGx2V196WFNLYVdKYU9KSWlwQTBjN0I1Q0Rr0gGYAUFVX3lxTE9LM0w5YjBCRi1JLThEMlVXUjlDdHZXZm85ZzRnX1M5LXQtMHZpeTB0aDB2eFdxcDFvTUVDYU91aGFRMXI3OVZFYUZZUTFENVFGdERWclJFbm1ENmEtd2tmOWtVM181Z0lab1IwRHdqc2NFQXBBWkVrZ1BWUzRLVmVRRjJ0R3FiM3d5c2VJT1J0ZmFnTk5xQWFx?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "piazza",
+     "temi"
+    ],
+    [
+     "precarie",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-sciopero-a-torino-in-piazza-anche-le-maestre-prec"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Occupazione",
+   "h": "Ambiente e territorio",
+   "r": "Puglia",
+   "l": "Bari",
+   "a": "da verificare",
+   "x": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
+   "m": [
+    "ponte sullo stretto"
+   ],
+   "o": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"    La Gazzetta del Mezzogiorno",
+   "s": [
+    45
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
+     "o": "La Gazzetta del Mezzogiorno",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeVBDTzlzTTMxbW52dWdqSUVGZjdVeDlCa1lBS2pxSUxVSE1LQnF1d0ViRTYwSDhraS1jbWhKR09MOWkxMmsxRHlEcGg2UU42LW1mYlA3RGZCM3FhTjBrVzdHSWpXOE8wM3VRMllINUlaNUxkcGdvdnYzSmZ3QXRHbGdqWFN2THVweG5QVlBDNUppNUlWYkNudlprd0dPY2l3RGFRVHFIQzBLRHpaVVFZSXMyaEFtU051cl9FREJfUGU2NG5HQ2tlS1gzeUhvN0pvRG9kOWp3UzQyNXNHdHNUSW1oUQ?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "ciucci studi",
+     "temi"
+    ],
+    [
+     "confermano grandi",
+     "temi"
+    ],
+    [
+     "grandi benefici",
+     "temi"
+    ],
+    [
+     "ponte sullo stretto",
+     "temi"
+    ],
+    [
+     "stretto ciucci",
+     "temi"
+    ],
+    [
+     "studi confermano",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-ponte-sullo-stretto-ciucci-studi-confermano-grand"
   },
   {
    "d": "2027-01-01",
@@ -325207,25 +325515,18 @@
    "r": "Nazionale",
    "l": "Oltranza",
    "a": "da verificare",
-   "x": "Sciopero aereo Italia 15 gennaio 2027: ENAV e Techno Sky",
+   "x": "Sciopero aerei il 15 gennaio 2027: stop di 24 ore del personale ENAV",
    "m": [
     "da verificare"
    ],
-   "o": "Sciopero aereo Italia 15 gennaio 2027: ENAV e Techno Sky    Pixidia",
+   "o": "Sciopero aerei il 15 gennaio 2027: stop di 24 ore del personale ENAV    https://web.sassaresemedio.it/",
    "s": [
     606,
-    245,
     659,
     1146
    ],
    "auto": true,
    "news": [
-    {
-     "t": "Sciopero aereo Italia 15 gennaio 2027: ENAV e Techno Sky",
-     "o": "Pixidia",
-     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vWHJISk1IVnZ4czU5RjdQQVRPYThBY0JscTVLa19fZVNOTzRfV3g2aUxlcE4wWWM1Ni1ST0Q3Xzk3MkZwbElPaVl2c0ExbEVVWWpYdTFQNjRNcWo0MVJ3dnB0MWdfMmhDM2p1MUJMWnBjb21KR2RsRWw4Zw?oc=5",
-     "d": "2026-12-27"
-    },
     {
      "t": "Sciopero aerei il 15 gennaio 2027: stop di 24 ore del personale ENAV",
      "o": "https://web.sassaresemedio.it/",
@@ -325247,15 +325548,23 @@
    ],
    "terms": [
     [
-     "aereo",
+     "2027 stop",
+     "temi"
+    ],
+    [
+     "aerei",
      "temi"
     ],
     [
      "gennaio 2027",
      "temi"
+    ],
+    [
+     "personale",
+     "temi"
     ]
    ],
-   "v": "e-2027-01-15-sciopero-aereo-italia-15-gennaio-2027-enav-e-tech"
+   "v": "e-2027-01-15-sciopero-aerei-il-15-gennaio-2027-stop-di-24-ore-"
   },
   {
    "d": "2027-01-20",
@@ -326326,6 +326635,46 @@
     ]
    ],
    "v": "e-2027-11-20-sciopero-generale-del-20-novembre-gli-edili-della"
+  },
+  {
+   "d": "2027-12-31",
+   "t": "Sciopero",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Sciopero treni CP Portogallo 31 dicembre 2026: cosa circola",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Sciopero treni CP Portogallo 31 dicembre 2026: cosa circola    Pixidia",
+   "s": [
+    245
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Sciopero treni CP Portogallo 31 dicembre 2026: cosa circola",
+     "o": "Pixidia",
+     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wSGthNDRFcDRKbHhEbVNCWXREczhJa2dOd2ljMnQyY05JTWlLWV9memgwTUhWQkN4WWtaSHhnNHRMU1RZYnNpUUhjVGZqS2wzdGJHLVRURWZlU1pfbVRUWVZMNjdKTnFVSzNzVTJCV3A3VFJHU0xGSA?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "2026",
+     "temi"
+    ],
+    [
+     "circola",
+     "temi"
+    ],
+    [
+     "treni portogallo",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-12-31-sciopero-treni-cp-portogallo-31-dicembre-2026-cos"
   }
  ]
 }
