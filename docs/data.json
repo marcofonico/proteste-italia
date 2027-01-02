@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:51",
+ "updated": "2027-01-02T06:45",
  "sources": [
   [
    "CGIL · calendario scioperi 12–18 ott",
@@ -22432,6 +22432,10 @@
    "t": "Hong Kong Manifestazione Contro Cina"
   },
   {
+   "id": "e-2026-12-29-fabrizio-corona-a-teatro-il-direttore-protesta-e-",
+   "t": "Fabrizio Corona a teatro, il direttore protesta e si dimette: \"Avevo chiesto di cancellare l'evento\""
+  },
+  {
    "id": "e-2026-12-29-beko-il-2027-sar-l-anno-della-verit-comunanza-att",
    "t": "Beko, il 2027 sarà l’anno della verità: Comunanza attende risposte su produzione e occupazione"
   },
@@ -22468,10 +22472,6 @@
    "t": "Blog | Le segretarie italiane: prime in Europa per occupazione, e prime a rischio AI"
   },
   {
-   "id": "e-2026-12-29-fabrizio-corona-a-teatro-il-direttore-protesta-e-",
-   "t": "Fabrizio Corona a teatro, il direttore protesta e si dimette: \"Avevo chiesto di cancellare l'evento\""
-  },
-  {
    "id": "e-2026-12-29-alcaraz-infortunio-al-ginocchio-al-six-kings-slam",
    "t": "Alcaraz, infortunio al ginocchio al Six Kings Slam? \"Sono preoccupato\""
   },
@@ -22504,12 +22504,12 @@
    "t": "Spari alla periferia di Roma, bloccato un uomo"
   },
   {
-   "id": "e-2026-12-30-direttore-d-orchestra-russo-al-capodanno-di-vienn",
-   "t": "Direttore d’orchestra russo al Capodanno di Vienna: Kiev protesta, i filarmonici lo difendono"
-  },
-  {
    "id": "e-2026-12-30-cpr-la-protesta-contro-il-nuovo-appalto-fermate-i",
    "t": "Cpr, la protesta contro il nuovo appalto: “Fermate il bando, non le persone”"
+  },
+  {
+   "id": "e-2026-12-30-direttore-d-orchestra-russo-al-capodanno-di-vienn",
+   "t": "Direttore d’orchestra russo al Capodanno di Vienna: Kiev protesta, i filarmonici lo difendono"
   },
   {
    "id": "e-2026-12-30-marr-lavoratori-in-presidio-contro-i-licenziament",
@@ -22672,8 +22672,8 @@
    "t": "\"No alla chiusura del punto nascita\". L’opposizione lancia la manifestazione"
   },
   {
-   "id": "e-2026-12-31-la-manifestazione-di-protesta-dei-tifosi-della-fi",
-   "t": "La manifestazione di protesta dei tifosi della Fiorentina"
+   "id": "e-2026-12-31-un-onda-viola-di-protesta-migliaia-sotto-il-nubif",
+   "t": "Un’onda viola di protesta. Migliaia sotto il nubifragio: \"Fermate questo circo\""
   },
   {
    "id": "e-2026-12-31-piancastagnaio-vertenza-acqua-sapone-franceschell",
@@ -22688,10 +22688,6 @@
    "t": "Strade sicure, l’Umbria passa da 32 a 80 militari. Prisco: \"Nuovo presidio a Fontivegge e a Terni\""
   },
   {
-   "id": "e-2026-12-31-aeroporto-dubbi-dei-lavoratori-le-richieste-del-s",
-   "t": "Aeroporto, dubbi dei lavoratori. Le richieste del sindacato Cub: \"Continuità occupazionale\""
-  },
-  {
    "id": "e-2026-12-31-manifestazione-per-i-mar-a-viterbo",
    "t": "Manifestazione per i marò a Viterbo"
   },
@@ -22702,6 +22698,10 @@
   {
    "id": "e-2026-12-31-il-capo-della-polizia-pisani-traccia-il-bilancio-",
    "t": "Il capo della Polizia Pisani traccia il bilancio del 2026: meno incidenti nelle manifestazioni e più controlli"
+  },
+  {
+   "id": "e-2026-12-31-commisso-arrivato-oggi-la-protesta-dei-tifosi",
+   "t": "Commisso è arrivato, oggi la protesta dei tifosi"
   },
   {
    "id": "e-2026-12-31-costo-dell-energia-occupazione-e-debito-pubblico-",
@@ -22724,10 +22724,6 @@
    "t": "Manifestazione contro l’ICE a Springfield dopo una settimana di arresti"
   },
   {
-   "id": "e-2026-12-31-fabrizio-corona-a-teatro-il-direttore-protesta-e-",
-   "t": "Fabrizio Corona a teatro, il direttore protesta e si dimette: \"Avevo chiesto di cancellare l'evento\""
-  },
-  {
    "id": "e-2026-12-31-berlino-gioved-31-dicembre-mobilitazione-a-sosteg",
    "t": "Berlino: giovedì 31 dicembre mobilitazione a sostegno di Rigaer 94. Sabato 9 gennaio corteo internazionale"
   },
@@ -22736,12 +22732,20 @@
    "t": "CCOO chiama 45.000 fattorini alla seconda giornata di sciopero del delivery il 1 gennaio"
   },
   {
+   "id": "e-2026-12-31-primo-maggio-di-cortei-le-iniziative-dei-sindacat",
+   "t": "Primo Maggio di cortei: le iniziative dei sindacati nel fiorentino"
+  },
+  {
    "id": "e-2026-12-31-prof-e-studenti-per-una-scuola-migliore-corteo-a-",
    "t": "'Prof e studenti per una scuola migliore': corteo a Firenze nel giorno dell'arrivo del Ministro Valditara"
   },
   {
-   "id": "e-2026-12-31-primo-maggio-di-cortei-le-iniziative-dei-sindacat",
-   "t": "Primo Maggio di cortei: le iniziative dei sindacati nel fiorentino"
+   "id": "e-2026-12-31-aeroporto-dubbi-dei-lavoratori-le-richieste-del-s",
+   "t": "Aeroporto, dubbi dei lavoratori. Le richieste del sindacato Cub: \"Continuità occupazionale\""
+  },
+  {
+   "id": "e-2026-12-31-fabrizio-corona-a-teatro-il-direttore-protesta-e-",
+   "t": "Fabrizio Corona a teatro, il direttore protesta e si dimette: \"Avevo chiesto di cancellare l'evento\""
   },
   {
    "id": "e-2026-12-31-soldati-peruviani-si-trasformano-in-torce-umane-d",
@@ -22796,6 +22800,10 @@
    "t": "Procura Stato Israele, uso granate stordenti in proteste è una risposta proporzionata"
   },
   {
+   "id": "e-2027-01-01-la-manifestazione-di-protesta-dei-tifosi-della-fi",
+   "t": "La manifestazione di protesta dei tifosi della Fiorentina"
+  },
+  {
    "id": "e-2027-01-01-attacco-a-cuba-bologna-si-muove-oggi-il-presidio-",
    "t": "Attacco a Cuba, Bologna si muove: oggi il presidio in solidarietà. La chiamata di Lepore: \"L'1 gennaio in marcia\""
   },
@@ -22816,8 +22824,8 @@
    "t": "Soldati peruviani si trasformano in torce umane durante una manifestazione"
   },
   {
-   "id": "e-2027-01-01-ponte-sullo-stretto-ciucci-studi-confermano-grand",
-   "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\""
+   "id": "e-2027-01-01-sciopero",
+   "t": "Sciopero"
   },
   {
    "id": "e-2027-01-01-bonifici-online-bloccati-per-tre-giorni-ecco-chi-",
@@ -22830,6 +22838,10 @@
   {
    "id": "e-2027-01-01-protesta-sociale-archives",
    "t": "protesta sociale Archives"
+  },
+  {
+   "id": "e-2027-01-01-ponte-sullo-stretto-ciucci-studi-confermano-grand",
+   "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\""
   },
   {
    "id": "e-2027-01-01-genova-corteo-per-la-pace-nel-centro-citt-con-tas",
@@ -22846,6 +22858,42 @@
   {
    "id": "e-2027-01-01-ccoo-chiama-45-000-fattorini-alla-seconda-giornat",
    "t": "CCOO chiama 45.000 fattorini alla seconda giornata di sciopero del delivery il 1 gennaio"
+  },
+  {
+   "id": "e-2027-01-02-autostrade-pi-care-scattano-gli-aumenti-pedaggi-s",
+   "t": "Autostrade più care, scattano gli aumenti. Pedaggi su del 2,1%"
+  },
+  {
+   "id": "e-2027-01-02-guido-maria-brera-tolgono-ai-giovani-la-curiosit-",
+   "t": "Guido Maria Brera: “Tolgono ai giovani la curiosità, ma chiamano terrorista chi protesta”"
+  },
+  {
+   "id": "e-2027-01-02-feste-e-rave-nell-area-un-film-gi-visto-l-occupaz",
+   "t": "Feste e rave nell’area, un film già visto. L’occupazione e il tentato sgombero: 48 ore di tensione minuto per minuto"
+  },
+  {
+   "id": "e-2027-01-02-la-brutta-sorpresa-dei-comuni-eliminati-dalla-lis",
+   "t": "La brutta sorpresa dei Comuni eliminati dalla lista dei montani. Gambini capo-popolo governa la protesta"
+  },
+  {
+   "id": "e-2027-01-02-europoligrafico-luned-sciopero-ventisei-lavorator",
+   "t": "Europoligrafico, lunedì è sciopero. Ventisei lavoratori a rischio esubero"
+  },
+  {
+   "id": "e-2027-01-02-attivit-di-fornacette-nel-mirino-dei-ladri-confco",
+   "t": "Attività di Fornacette nel mirino dei ladri. Confcommercio chiede un presidio visibile: \"A tutela di chi rende viva la frazione\""
+  },
+  {
+   "id": "e-2027-01-02-cassa-integrazione-niente-proroga-ora-35-dipenden",
+   "t": "Cassa integrazione, niente proroga. Ora 35 dipendenti di PayCare sono senza occupazione e sussidi"
+  },
+  {
+   "id": "e-2027-01-02-ponte-sullo-stretto-ciucci-studi-confermano-grand",
+   "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\""
+  },
+  {
+   "id": "e-2027-01-02-attacco-usa-a-cuba-oggi-la-manifestazione-davanti",
+   "t": "Attacco Usa a Cuba, oggi la manifestazione davanti a Camp Darby: \"Feroce accanimento\""
   },
   {
    "id": "e-2027-01-03-portogallo-sciopero-del-personale-di-cabina-easyj",
@@ -111369,6 +111417,10 @@
      "temi"
     ],
     [
+     "minuto",
+     "temi"
+    ],
+    [
      "morti",
      "temi"
     ],
@@ -133646,6 +133698,10 @@
     [
      "klee",
      "temi"
+    ],
+    [
+     "tentato",
+     "temi"
     ]
    ],
    "v": "e-2026-11-04-tentato-assalto-a-klee-e-cassini-occupati-li-abbi"
@@ -141158,6 +141214,10 @@
     [
      "vanno",
      "temi"
+    ],
+    [
+     "ventisei",
+     "temi"
     ]
    ],
    "v": "e-2026-11-06-sarte-in-fuga-dal-corteo-storico-ventisei-volonta"
@@ -146480,6 +146540,10 @@
    "terms": [
     [
      "campi flegrei",
+     "temi"
+    ],
+    [
+     "nell'area",
      "temi"
     ]
    ],
@@ -189298,6 +189362,10 @@
    ],
    "terms": [
     [
+     "gambini",
+     "temi"
+    ],
+    [
      "ingiusta",
      "temi"
     ],
@@ -228657,6 +228725,10 @@
      "temi"
     ],
     [
+     "film",
+     "temi"
+    ],
+    [
      "incidente",
      "temi"
     ],
@@ -229769,6 +229841,10 @@
     ],
     [
      "prefetto",
+     "temi"
+    ],
+    [
+     "proroga",
      "temi"
     ],
     [
@@ -280890,6 +280966,10 @@
     [
      "polizia",
      "temi"
+    ],
+    [
+     "rave",
+     "temi"
     ]
    ],
    "v": "e-2026-12-13-rave-party-a-poti-con-il-presidio-della-polizia-f"
@@ -314224,6 +314304,7 @@
     39,
     52,
     12,
+    136,
     944,
     48,
     34,
@@ -314664,15 +314745,15 @@
      "d": "2026-12-28"
     },
     {
-     "t": "Cuba, il Partito comunista convoca una protesta davanti all'ambasciata Usa",
-     "o": "Quotidiano.net",
-     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ3R2Z0hIWWMtWnk5WmNqUUtWdzdCN3Y5blNGRjd0UjhCeGtJeDRrbnVHZS1jaEdpNmIwQU5QN1JNcmNWMmxXLVhyU01Db2ZaX1dOWXZDQ3NlY2RJanAyeUF0SmVjZzdiQ0hCS1dlS1FrS25WZnN4cGhUVkRCeHVIVlV4MzFwZw?oc=5",
-     "d": "2026-12-28"
-    },
-    {
      "t": "Roma, protesta davanti all’ambasciata Usa contro l’attacco a Cuba · Video",
      "o": "Quotidiano.net",
      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZnBIdEpnWjFJanhJRFZMWWx3dUR2anZjanhYTVhOaW1OMTJsWEhWRUdDOERMVmowV1FYYjBLUEF6WFpsaVFFajBYNGhlRTlqMmZBM1hvcTFDc2s3R2JXMW5VY0VzNTFqSnRNdXJRYlA3a3ZUVUxLcXNrWGF6WmJwU2ZydHhNVXpEQUZQbS02QzlrUHBNQkdRSkE2SVVnZWpZSFhfaHBWWER4Z1pobHZaSFFR?oc=5",
+     "d": "2026-12-28"
+    },
+    {
+     "t": "Cuba, il Partito comunista convoca una protesta davanti all'ambasciata Usa",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ3R2Z0hIWWMtWnk5WmNqUUtWdzdCN3Y5blNGRjd0UjhCeGtJeDRrbnVHZS1jaEdpNmIwQU5QN1JNcmNWMmxXLVhyU01Db2ZaX1dOWXZDQ3NlY2RJanAyeUF0SmVjZzdiQ0hCS1dlS1FrS25WZnN4cGhUVkRCeHVIVlV4MzFwZw?oc=5",
      "d": "2026-12-28"
     },
     {
@@ -314745,6 +314826,12 @@
      "t": "L’Aquila, manifestazione per Cuba: domani corteo in centro",
      "o": "Abruzzo Sera",
      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcFUyZTBKLXNCRzJvXzFTVXRncjFzZVpReE02SzRfMElOU3RpeTV1QW13bzE3U18xT2daZnd4ZFExdTJZUGZPRFJLMTFlVDdIeW9nVWlpUGp1OWhqSFUza3ZnZVkxcHVoZThnRW9rV0V6aU5WQjVPaFBGMk15Tk5NQ21UZ0prQnhzRDR4YUxGV3FYZ1U?oc=5",
+     "d": "2026-12-28"
+    },
+    {
+     "t": "Sciopero dei facchini e magazzinieri Unicoop, presidio in piazza Duomo. “Vogliamo condizioni migliori” \\ VIDEO",
+     "o": "FirenzeToday",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzN1NWhLSXl6Q3B3UEx6aVpFZlJ1Y1pvRm5JZ0JkdVRldThHV0x5elE5dFZLR0V1YWdUd19ORk5WcGJEZ184RVhwY3lVNjB6a3ZmQm5YQ3ZNNEc4MTJvV05kZG5PczhmVEhoVm5PbHZlVHpTUEdXUk5USUx3Tk55ZG9jX1lfTFNZ?oc=5",
      "d": "2026-12-28"
     },
     {
@@ -317063,19 +317150,12 @@
    "m": [
     "da verificare"
    ],
-   "o": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah    ANSA",
+   "o": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah    Giornale di Brescia",
    "s": [
-    76,
     442
    ],
    "auto": true,
    "news": [
-    {
-     "t": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah",
-     "o": "ANSA",
-     "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOQk9zbFdrMl9oMzUwNy1IT2l1czdlajcxNEJJNjNVRzhJNzhVYjgtYmRkeU1OWExiLUlBR2twN2FWNDByQjBDbjV1UC1HaE1mVmRweFJqZm1IMnhWQ0FsT0xXT3p3Y3pCOEZZVm5GU05MU2F2b3lLRDhKTWt1MlFqZ1N6Um15a0l6dGduZURhR0lGT0ZkU1lEUjNYUnJfSFRpQ2s3djdpMF9HeWplNy1rWDRDMUo3Y0tMd3k3VVp6SjE2dEFSU2ZkQi1MQTJRcjh4Qld2RnpTX2RldUhPVWp3RDdoaDM5ZjRtelR5SkV1T1VaNmhBOVA5VTRHbXJWUTdQS0R2c3dDOUN3d9IBjwJBVV95cUxQYTdNSDZLTU1fM2NKQVRBX2JJSGpZY2FGUGNYNzlQOXcwQVZsUWJRcTRjVmk0VTJaZW10YVVjWFZmelZkLWc4c0U2d3QxWnVoZmxsLVhiNGROdFhvTUMxWXh3eUg4ZGNudUN1d3hReEV4MkplbmNDWng5RGFnNzBTTzNHd1BYdi14V3Q0SThQLUwyRW4ycjFhSVZHSEdIQnppRDlCekZROThWRnRwSzQ3SVhoMERWU0I1STRIdURaTEFWVGhnSFBoUHYxN0VtS3hGVDEtQlF3U01fVnE2d3ZqUGNzTmh6UFdmRU1KV0NHSXc4RTZqcnV1RnpfMFh5QzBtd0hkbHlWXzhfdUR4RGZj?oc=5",
-     "d": "2026-12-27"
-    },
     {
      "t": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah",
      "o": "Giornale di Brescia",
@@ -320558,6 +320638,62 @@
   },
   {
    "d": "2026-12-29",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Fabrizio Corona a teatro, il direttore protesta e si dimette: \"Avevo chiesto di cancellare l'evento\"",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Fabrizio Corona a teatro, il direttore protesta e si dimette: \"Avevo chiesto di cancellare l'evento\"    Today",
+   "s": [
+    66
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Fabrizio Corona a teatro, il direttore protesta e si dimette: \"Avevo chiesto di cancellare l'evento\"",
+     "o": "Today",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ21INHNFbG1VWTZNZzFyeG8zanVMTWJ0Q2JxVDVZa0kwNkVsMTk5eXktdDhDVHRLQmtLY053aFZCTy1Qb0ctTDVBdlF5QWd1OTIyR2haX25DZmppS1o1WFk5YWZFOUx6TXBTUGluR29mYS1NNXB0SGtqaTAtMWx0NVgtNGNJUk03ejdQNWdna2FrUUZGQkxhdGtR0gGaAUFVX3lxTE04eFRyZXo1OXYwY2NUZUIxSUEySTB1dnIwNER6OTI3aTU2cDF5dFBNem1zdHdfbmlYcnpqWTVQc2FyMUotTzZyMk1uYk8wUDFWZW5OM0JZRWotNnBVV1VDSnBXN2puOWhYUy02aG1aeTJVZlFRcXRiNGc5TE9LSEZwaE91bUY4UXVPRExTS1RkMTFKdE5RSzBweEE?oc=5",
+     "d": "2026-12-29"
+    }
+   ],
+   "terms": [
+    [
+     "avevo chiesto",
+     "temi"
+    ],
+    [
+     "cancellare l'evento",
+     "temi"
+    ],
+    [
+     "chiesto cancellare",
+     "temi"
+    ],
+    [
+     "corona teatro",
+     "temi"
+    ],
+    [
+     "dimette avevo",
+     "temi"
+    ],
+    [
+     "fabrizio corona",
+     "temi"
+    ],
+    [
+     "teatro direttore",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-29-fabrizio-corona-a-teatro-il-direttore-protesta-e-"
+  },
+  {
+   "d": "2026-12-29",
    "t": "Occupazione",
    "h": "Diritti e libertà",
    "r": "Marche",
@@ -320979,62 +321115,6 @@
   },
   {
    "d": "2026-12-29",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Fabrizio Corona a teatro, il direttore protesta e si dimette: \"Avevo chiesto di cancellare l'evento\"",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Fabrizio Corona a teatro, il direttore protesta e si dimette: \"Avevo chiesto di cancellare l'evento\"    Today",
-   "s": [
-    66
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Fabrizio Corona a teatro, il direttore protesta e si dimette: \"Avevo chiesto di cancellare l'evento\"",
-     "o": "Today",
-     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ21INHNFbG1VWTZNZzFyeG8zanVMTWJ0Q2JxVDVZa0kwNkVsMTk5eXktdDhDVHRLQmtLY053aFZCTy1Qb0ctTDVBdlF5QWd1OTIyR2haX25DZmppS1o1WFk5YWZFOUx6TXBTUGluR29mYS1NNXB0SGtqaTAtMWx0NVgtNGNJUk03ejdQNWdna2FrUUZGQkxhdGtR0gGaAUFVX3lxTE04eFRyZXo1OXYwY2NUZUIxSUEySTB1dnIwNER6OTI3aTU2cDF5dFBNem1zdHdfbmlYcnpqWTVQc2FyMUotTzZyMk1uYk8wUDFWZW5OM0JZRWotNnBVV1VDSnBXN2puOWhYUy02aG1aeTJVZlFRcXRiNGc5TE9LSEZwaE91bUY4UXVPRExTS1RkMTFKdE5RSzBweEE?oc=5",
-     "d": "2026-12-29"
-    }
-   ],
-   "terms": [
-    [
-     "avevo chiesto",
-     "temi"
-    ],
-    [
-     "cancellare l'evento",
-     "temi"
-    ],
-    [
-     "chiesto cancellare",
-     "temi"
-    ],
-    [
-     "corona teatro",
-     "temi"
-    ],
-    [
-     "dimette avevo",
-     "temi"
-    ],
-    [
-     "fabrizio corona",
-     "temi"
-    ],
-    [
-     "teatro direttore",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-29-fabrizio-corona-a-teatro-il-direttore-protesta-e-"
-  },
-  {
-   "d": "2026-12-29",
    "t": "Occupazione",
    "h": "Diritti e libertà",
    "r": "Nazionale",
@@ -321419,6 +321499,46 @@
   {
    "d": "2026-12-30",
    "t": "Manifestazione",
+   "h": "Migrazioni e accoglienza",
+   "r": "Piemonte",
+   "l": "Torino",
+   "a": "da verificare",
+   "x": "Cpr, la protesta contro il nuovo appalto: “Fermate il bando, non le persone”",
+   "m": [
+    "cpr"
+   ],
+   "o": "Cpr, la protesta contro il nuovo appalto: “Fermate il bando, non le persone”    La Stampa",
+   "s": [
+    29
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Cpr, la protesta contro il nuovo appalto: “Fermate il bando, non le persone”",
+     "o": "La Stampa",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNjJuM0F3enRUVVpNRmVVYS10aWNiOXA3VHpqbjFvUlVuUWFnZUpDTGtqQUFSN1B1R3hHLTc4Yll2UTNIZEhraUktWEdXUElBU29WV21PZEtnNDVHVGJ5cG1Fd0VEVnhOWG9XV0NhSWlieEVLV1k4NFk5dnZXSTVDa0E2V25EM2lkVW4tN1c4cHNwdzBjRmYzdjJTamUtUThQYmFzVkhBUW5MTmhaZ1M5S0R1Z1M0S2RtWFduYmFoQ054ZHhYU0pz?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "terms": [
+    [
+     "appalto",
+     "temi"
+    ],
+    [
+     "bando",
+     "temi"
+    ],
+    [
+     "fermate",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-30-cpr-la-protesta-contro-il-nuovo-appalto-fermate-i"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Piemonte",
    "l": "Torino",
@@ -321459,46 +321579,6 @@
     ]
    ],
    "v": "e-2026-12-30-direttore-d-orchestra-russo-al-capodanno-di-vienn"
-  },
-  {
-   "d": "2026-12-30",
-   "t": "Manifestazione",
-   "h": "Migrazioni e accoglienza",
-   "r": "Piemonte",
-   "l": "Torino",
-   "a": "da verificare",
-   "x": "Cpr, la protesta contro il nuovo appalto: “Fermate il bando, non le persone”",
-   "m": [
-    "cpr"
-   ],
-   "o": "Cpr, la protesta contro il nuovo appalto: “Fermate il bando, non le persone”    La Stampa",
-   "s": [
-    29
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Cpr, la protesta contro il nuovo appalto: “Fermate il bando, non le persone”",
-     "o": "La Stampa",
-     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNjJuM0F3enRUVVpNRmVVYS10aWNiOXA3VHpqbjFvUlVuUWFnZUpDTGtqQUFSN1B1R3hHLTc4Yll2UTNIZEhraUktWEdXUElBU29WV21PZEtnNDVHVGJ5cG1Fd0VEVnhOWG9XV0NhSWlieEVLV1k4NFk5dnZXSTVDa0E2V25EM2lkVW4tN1c4cHNwdzBjRmYzdjJTamUtUThQYmFzVkhBUW5MTmhaZ1M5S0R1Z1M0S2RtWFduYmFoQ054ZHhYU0pz?oc=5",
-     "d": "2026-12-30"
-    }
-   ],
-   "terms": [
-    [
-     "appalto",
-     "temi"
-    ],
-    [
-     "bando",
-     "temi"
-    ],
-    [
-     "fermate",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-30-cpr-la-protesta-contro-il-nuovo-appalto-fermate-i"
   },
   {
    "d": "2026-12-30",
@@ -321671,6 +321751,7 @@
     142,
     54,
     66,
+    965,
     99,
     108,
     1161,
@@ -321802,6 +321883,12 @@
      "t": "Cosa chiude e cosa apre a Lisbona questo venerdì, 1° gennaio: la maggior parte dei supermercati chiude; ci sono scioperi nei trasporti, ma anche attrazioni aperte",
      "o": "Lisboa Secreta",
      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjBNZVJWajM5QmlBMnJqM3ptV3VMQjRWZVhHc1BNUXUzUkdQWTJsenVoV0FESXhLQUQ3TV9NUHVlbUFmTy0tNTJDaTJTWWxNZXJNai05WlRSU0IxaGVKY1hoeUxraVlEdllsQ0ViUnVuRmJpOEgwMUkyOGdkcm1JeXIxTzQzSW9WMWhIaTRqbEtfNFU?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "Sciopero nazionale dei treni, possibili disagi per i pendolari del Vco",
+     "o": "Vconews",
+     "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPaThrZkFWVmZkTjlhTS1jV3VGbTBhdms4M0ktRWd4Slp6RFkzR09DanNLRVhlTF8xQUJXN2RDdXI0QTBSVGVJR2Rfc01OMnJjZUQtbi1GelYzNWpuTWU0NTFRZkZzXzlmUGg0eXc4QjMwZklzbnQxOVl4emNfSTRsTE5XVG1ONDRCTHF2NnhFSUJuRlk4Ykg5VWNvNDJ4LUpwSVkwZElRUkQwM005YzRBX1pxWVdTQWVNX3NjUDA3NUN6UHZSQkFLck9zcWlPLXdSVVA0SjN1RGtvZmloRllBMzVVM0FtakVfTk9CMjF5SEJHNmZhSHFqc9IB6wFBVV95cUxOaVhpWHBwS0xaamdXMWtRU1JGTEZwajBEUVBzU1V0RUE0WllkejlUdHN4bWpJUDM4MVdWQU5ZaFhGYkE5cFlZNHVYdXlXaFItQjhVSk5XQXRJTGZWUEFGMnE2NkZSN25fT1MwWWRRU1RJVjNzVGJ4Ty1TbzNvZG9QUGxKUno4WDAyak9nSEc2dTFmdmM4aFZhdlFtZUZJMWZ4WV9Db0xjMzRKRzhoVlVpcFNwVUI5WWVqaW9pTUlILU9QU21KN1JWRGFsWlI2UXI3cnFzUm9wX2RsTEhDMzdyaGdZMVVVcnFiSTlR?oc=5",
      "d": "2027-01-01"
     },
     {
@@ -322049,6 +322136,7 @@
    "s": [
     9,
     37,
+    41,
     44,
     53,
     54,
@@ -322092,6 +322180,12 @@
      "o": "Sky TG24",
      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbm5NRWI3Q0xZeWZjZEk0Uk1ZTlk0aTlnVGZGWVl1b085UlhrYVdhWTNQemNxMGEtc1lNM0dyYl9OLXlSY0Z1bHh4LWhTNmhaTW5qMEVDMmlmdTNYV0sxcm9yLWFtWVJQeG0tMmo3Y3lwc1d2eDFISk1mSVRPZF9nWVJPU2tKWGxsWGsyTzlsSjl1aHJPVWNERGxUUGVpTzl3YXRRd05TcjFEMkZEX3NkUg?oc=5",
      "d": "2026-12-31"
+    },
+    {
+     "t": "Violenza sulle donne, presidio rumoroso di 'Non una di meno' in piazza Pia a Roma",
+     "o": "Il Messaggero",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU3luU1Q0VjVrMTd2bTNBNFNmblFHQktUVkFSVzVxRXB6ZFVqNEZkU0NXbDZwekMxS1dqUFVJZkNHWllEdG1qQ0RJSzROeHVrYk1nZnpqN2dVNDNJQlJUUVRxR2FVbHhyN0h6dGJERzg4cUNoMTNZQWNoNjBhVDVGOExkZzYxOFlvUUpYUWwtUC03TjIwX2dtLXowUHlSdGlZdGpWMVVPTUk3TGtXaXRNV01TZElzdlBrRURNZ3I2Zkl5SjVHSV9zRXVKV2J4bWVJVTdN?oc=5",
+     "d": "2027-01-01"
     },
     {
      "t": "Violenza sulle donne, presidio rumoroso di 'Non una di meno' in piazza Pia a Roma",
@@ -323197,6 +323291,33 @@
   },
   {
    "d": "2026-12-30",
+   "t": "Corteo",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Cortei",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Cortei    Quotidiano Nazionale",
+   "s": [
+    11
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Cortei",
+     "o": "Quotidiano.net",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmRU9yUXd1dHZ0OHRjeFR0dWh1b0FiTVVER2YtckhPcTZoazVTcEMxUmhFaEdPYXVZZGN6b2ZpejZ4aFJjNUVmX2oyT2tLdw?oc=5",
+     "d": "2026-12-30"
+    }
+   ],
+   "terms": [],
+   "v": "e-2026-12-30-cortei"
+  },
+  {
+   "d": "2026-12-30",
    "t": "Sciopero",
    "h": "Diritti e libertà",
    "r": "Toscana",
@@ -323886,19 +324007,16 @@
    "d": "2026-12-31",
    "t": "Manifestazione",
    "h": "Ambiente e territorio",
-   "r": "Nazionale",
-   "l": "Italia",
+   "r": "Toscana",
+   "l": "Firenze",
    "a": "da verificare",
-   "x": "La manifestazione di protesta dei tifosi della Fiorentina",
+   "x": "Un’onda viola di protesta. Migliaia sotto il nubifragio: \"Fermate questo circo\"",
    "m": [
     "clima"
    ],
-   "o": "La manifestazione di protesta dei tifosi della Fiorentina    Il Resto del Carlino",
+   "o": "Un’onda viola di protesta. Migliaia sotto il nubifragio: \"Fermate questo circo\"    La Nazione",
    "s": [
-    28,
-    37,
-    38,
-    53
+    38
    ],
    "auto": true,
    "news": [
@@ -323909,45 +324027,31 @@
      "d": "2026-12-31"
     },
     {
-     "t": "Carote, letame e pannolini: la protesta dei tifosi della Fiorentina nel giorno di Capodanno",
-     "o": "Il Fatto Quotidiano",
-     "u": "https://www.ilfattoquotidiano.it/2027/01/01/contestazione-fiorentina-viola-park-capodanno-carote-letame-pannolini-striscione/8617363/",
-     "d": "2027-01-01"
-    },
-    {
-     "t": "La manifestazione di protesta dei tifosi della Fiorentina",
-     "o": "Il Resto del Carlino",
-     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRFB3ejlRSDJaYlJHNXJOX1dhSEtDcjVraFI3YTJMNXBodk00a1pxVDVDYjRxbUszTU1PYUoxcDdBX216WldGa1oxT3NDX1RheDhnWE9Bc1lJOHgxRThicDQ4OXh2Rkl6cWJid2xuWWczMU55UlVEekZwSS1GekZUd3NReTM1VjF2WmRFYzNvRjlIdlRYTEtDajUyTE5ESGR0SkF0VmRNbzFOQXpOS0E4?oc=5",
-     "d": "2027-01-01"
-    },
-    {
-     "t": "La manifestazione di protesta dei tifosi della Fiorentina",
+     "t": "Un’onda viola di protesta. Migliaia sotto il nubifragio: \"Fermate questo circo\"",
      "o": "La Nazione",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVlRHYWFyNFFKbDAtcmphVmJCY1haalNpNFBfUXk4UXIxMHpfMWgyWFY0V1kzS3JzSnlFVkVkNWZNMVBkc1ZabE53ME1xUFpjTHhVaTNqNEUySnVuR3cyalpzN1Y5cy1WLXFINWpjT3BsUmdISndYUTA0b1JJaFY2NlY1VFlHak1Yck94N2dRUlpaRXlsVjRwcjdLQWd3dw?oc=5",
-     "d": "2027-01-01"
-    },
-    {
-     "t": "Commisso è arrivato, oggi la protesta dei tifosi",
-     "o": "Rai News",
-     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWXQydHBZWTBLZ3dZdVJyTVBGU0FKZ3BUVF9rdXlVS1lQemVhcVN5ODRfY2RObU11SWx6cm1YLXpjRkhWVDgtdzJhV1FMQzZmb3BfVmQ4Q3IyWFRrcTFTc3owQkxwbWdmVXI5R1dFMGtfNElTQ0lnVnNHdlVWak1oVklWX3RIX2VPNmUxS05Nb0JmT2lUTk5VdTFKMjVtM3RFSldzS2JRamxBcnRZYUxlQUgwbXowb3QyV1hIRERuQUQ5UHNCMFJ2ZE10Q0h4RHNqQ3Ywc9IB2gFBVV95cUxPWkx5Mk9NbExlY2h6eEJocGkwSHA3cHpvOW5LaGJHWklWUjdQNkRFVW5sRmJRSDJtd3lCYzhQbi13Szhyc1VOeDVrblRpWU1rZ0JTU3VtUW9yMEhMLW5NR3ZMVy01VG5UOUh2WGkzM2RXb3lERWl0ZmhpSFhQSkFTZ2c1LWlCb0hycDlqblBLc3RBMTJZN3oyeXRVMlpINEo4VC1wTlU1bmlKUTEycjRSU1duRDFRaEpIajhfal9wejVnYUl3bi1wWF9DUUh5VnhRLXlVcHkzQ1RXQQ?oc=5",
-     "d": "2026-12-31"
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0M4ZTQ2OXVqUzNTUmswV3p1QWtqdmlvTkR2dkY0eWxyQnFLR1MtUmVkMmQ2STgwVEZrbXA1NUdtandFMlhtbUJtcVhUWjFPcXNGdVM3OGo1YmZiZDhzV3ZsRW92V2I2SGFyWEtIaFFzRHJyRGtMU01wbW5MR0doanRycGkwVkQ2TVow?oc=5",
+     "d": "2027-01-02"
     }
    ],
    "terms": [
+    [
+     "circo",
+     "temi"
+    ],
     [
      "clima",
      "temi"
     ],
     [
-     "fiorentina",
+     "fermate",
      "temi"
     ],
     [
-     "tifosi",
+     "viola",
      "temi"
     ]
    ],
-   "v": "e-2026-12-31-la-manifestazione-di-protesta-dei-tifosi-della-fi"
+   "v": "e-2026-12-31-un-onda-viola-di-protesta-migliaia-sotto-il-nubif"
   },
   {
    "d": "2026-12-31",
@@ -324093,67 +324197,6 @@
   },
   {
    "d": "2026-12-31",
-   "t": "Occupazione",
-   "h": "Lavoro",
-   "r": "Toscana",
-   "l": "Firenze",
-   "a": "lavoratori",
-   "x": "Aeroporto, dubbi dei lavoratori. Le richieste del sindacato Cub: \"Continuità occupazionale\"",
-   "m": [
-    "lavorator",
-    "sindacat"
-   ],
-   "o": "Aeroporto, dubbi dei lavoratori. Le richieste del sindacato Cub: \"Continuità occupazionale\"    La Nazione",
-   "s": [
-    38
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Aeroporto, dubbi dei lavoratori. Le richieste del sindacato Cub: \"Continuità occupazionale\"",
-     "o": "La Nazione",
-     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTi1UTkl4NXJwTGl1WWh2bVRRbEJTN25jVVZsQnpheFNxcVFwLUpsODlZZ2VVWmpVOU40OVpZSVNMYWtXVEhWWEhybG1ZTmdpVWFsTGpTN1YyVzQtcDdQN1JHbmIwcUFzN0g5V0pFZlczd0gzb19CaHZuRXczWnBNQmo1TUtLYUU?oc=5",
-     "d": "2026-12-31"
-    }
-   ],
-   "terms": [
-    [
-     "aeroporto",
-     "temi"
-    ],
-    [
-     "continuità occupazionale",
-     "temi"
-    ],
-    [
-     "cub",
-     "attori"
-    ],
-    [
-     "dubbi",
-     "temi"
-    ],
-    [
-     "lavorator",
-     "temi"
-    ],
-    [
-     "richieste",
-     "temi"
-    ],
-    [
-     "sindacat",
-     "temi"
-    ],
-    [
-     "sindacati",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-31-aeroporto-dubbi-dei-lavoratori-le-richieste-del-s"
-  },
-  {
-   "d": "2026-12-31",
    "t": "Manifestazione",
    "h": "Diritti e libertà",
    "r": "Lazio",
@@ -324192,9 +324235,8 @@
    ],
    "o": "Cgil, Cisl e Uil: sciopero dei lavoratori Eurospin in Sicilia    Giornale di Sicilia",
    "s": [
-    48,
-    302,
-    632
+    632,
+    48
    ],
    "auto": true,
    "news": [
@@ -324208,12 +324250,6 @@
      "t": "Lavoratori Eurospin in sciopero, presidi in Sicilia: nel mirino turni, sicurezza e inventario di Capodanno",
      "o": "BlogSicilia",
      "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTjZ1VVFERGE3V25JOXFOanFtM0VqY1lidl85emtOUmdFZlJNaHY4RmdSOVh4c2IyWmZUUUNNU2ltQnM0U3hTM2NFeUNHZXBmYUY3S1YzZUxfRGJRWGM3LVhxMHVUSlJJdldWX0h2V2R6bXI5YWZpNHZEZWJrdmhULXlLQVRmdHloUThDUjdFeG1nU2RpOUlhNHp3NjBObDB3YkdjWGk5WnZ1QWMxWW93bW9zeGo3ZWNNSWdvODVCa3dJZTFQUkx1bUtlWWl3dWcyNnZxZFJxaThFcWpkRy0zaDZB?oc=5",
-     "d": "2026-12-31"
-    },
-    {
-     "t": "Eurospin, sciopero in Campania il 31 dicembre dalle 13.30: I sindacati contestano i turni per l’inventario",
-     "o": "Teleclubitalia",
-     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZUZwSGJfZDRwX0VhS08xT2lkMWlsWGh2M1MzNlR1VVVCX2pHcVlqdDR5MGcteDN5cjJYb1ZOTEE2ZzZZTFdBZUw4cU5IU3pXQUlFNm84OHBJYnctUkhlYzhkSWRzRGxPdzViaUU1d3U2WTdDYzlJOGVzUkZnSHF6cXRFdmpFaWNpZkdOTDdUYw?oc=5",
      "d": "2026-12-31"
     }
    ],
@@ -324296,6 +324332,42 @@
     ]
    ],
    "v": "e-2026-12-31-il-capo-della-polizia-pisani-traccia-il-bilancio-"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Commisso è arrivato, oggi la protesta dei tifosi",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Commisso è arrivato, oggi la protesta dei tifosi    RaiNews",
+   "s": [
+    53
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Commisso è arrivato, oggi la protesta dei tifosi",
+     "o": "Rai News",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWXQydHBZWTBLZ3dZdVJyTVBGU0FKZ3BUVF9rdXlVS1lQemVhcVN5ODRfY2RObU11SWx6cm1YLXpjRkhWVDgtdzJhV1FMQzZmb3BfVmQ4Q3IyWFRrcTFTc3owQkxwbWdmVXI5R1dFMGtfNElTQ0lnVnNHdlVWak1oVklWX3RIX2VPNmUxS05Nb0JmT2lUTk5VdTFKMjVtM3RFSldzS2JRamxBcnRZYUxlQUgwbXowb3QyV1hIRERuQUQ5UHNCMFJ2ZE10Q0h4RHNqQ3Ywc9IB2gFBVV95cUxPWkx5Mk9NbExlY2h6eEJocGkwSHA3cHpvOW5LaGJHWklWUjdQNkRFVW5sRmJRSDJtd3lCYzhQbi13Szhyc1VOeDVrblRpWU1rZ0JTU3VtUW9yMEhMLW5NR3ZMVy01VG5UOUh2WGkzM2RXb3lERWl0ZmhpSFhQSkFTZ2c1LWlCb0hycDlqblBLc3RBMTJZN3oyeXRVMlpINEo4VC1wTlU1bmlKUTEycjRSU1duRDFRaEpIajhfal9wejVnYUl3bi1wWF9DUUh5VnhRLXlVcHkzQ1RXQQ?oc=5",
+     "d": "2026-12-31"
+    }
+   ],
+   "terms": [
+    [
+     "arrivato",
+     "temi"
+    ],
+    [
+     "tifosi",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-31-commisso-arrivato-oggi-la-protesta-dei-tifosi"
   },
   {
    "d": "2026-12-31",
@@ -324521,62 +324593,6 @@
   },
   {
    "d": "2026-12-31",
-   "t": "Manifestazione",
-   "h": "Diritti e libertà",
-   "r": "Nazionale",
-   "l": "Italia",
-   "a": "da verificare",
-   "x": "Fabrizio Corona a teatro, il direttore protesta e si dimette: \"Avevo chiesto di cancellare l'evento\"",
-   "m": [
-    "da verificare"
-   ],
-   "o": "Fabrizio Corona a teatro, il direttore protesta e si dimette: \"Avevo chiesto di cancellare l'evento\"    Today",
-   "s": [
-    66
-   ],
-   "auto": true,
-   "news": [
-    {
-     "t": "Fabrizio Corona a teatro, il direttore protesta e si dimette: \"Avevo chiesto di cancellare l'evento\"",
-     "o": "Today",
-     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ21INHNFbG1VWTZNZzFyeG8zanVMTWJ0Q2JxVDVZa0kwNkVsMTk5eXktdDhDVHRLQmtLY053aFZCTy1Qb0ctTDVBdlF5QWd1OTIyR2haX25DZmppS1o1WFk5YWZFOUx6TXBTUGluR29mYS1NNXB0SGtqaTAtMWx0NVgtNGNJUk03ejdQNWdna2FrUUZGQkxhdGtR0gGaAUFVX3lxTE04eFRyZXo1OXYwY2NUZUIxSUEySTB1dnIwNER6OTI3aTU2cDF5dFBNem1zdHdfbmlYcnpqWTVQc2FyMUotTzZyMk1uYk8wUDFWZW5OM0JZRWotNnBVV1VDSnBXN2puOWhYUy02aG1aeTJVZlFRcXRiNGc5TE9LSEZwaE91bUY4UXVPRExTS1RkMTFKdE5RSzBweEE?oc=5",
-     "d": "2026-12-31"
-    }
-   ],
-   "terms": [
-    [
-     "avevo chiesto",
-     "temi"
-    ],
-    [
-     "cancellare l'evento",
-     "temi"
-    ],
-    [
-     "chiesto cancellare",
-     "temi"
-    ],
-    [
-     "corona teatro",
-     "temi"
-    ],
-    [
-     "dimette avevo",
-     "temi"
-    ],
-    [
-     "fabrizio corona",
-     "temi"
-    ],
-    [
-     "teatro direttore",
-     "temi"
-    ]
-   ],
-   "v": "e-2026-12-31-fabrizio-corona-a-teatro-il-direttore-protesta-e-"
-  },
-  {
-   "d": "2026-12-31",
    "t": "Corteo",
    "h": "Diritti e libertà",
    "r": "Nazionale",
@@ -324600,12 +324616,6 @@
      "d": "2026-12-30"
     },
     {
-     "t": "Sciopero generale e mobilitazione internazionale, la tramvia di Firenze a servizio limitato",
-     "o": "055 Firenze",
-     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMlF6cGNlYmpwQ1F6V1JkWERHU0I4YUN2YzJRVUZWOTNTS1Z0cEd4TWtHV01qNzZHNzZjem43ZVNQNTNLNEQ5d0xPTXR4Vjg4WG16ZG9QNWNVbEpmZW1GTFhoVnkwUFV0ZzhJbEVzbDFheTg5b0swRlR1TVhENEcyTjVoVklyOGFJQ0t4akZLTFlhUmVMNkxQeWRVRkN4WmlyNFZDOWJRNUhJNC1hZ194Q2VJSE43TE0tT2lGS3FZQzA?oc=5",
-     "d": "2026-12-31"
-    },
-    {
      "t": "Sciopero generale, in migliaia in corteo a Firenze: 'Contro guerra e carovita blocchiamo tutto'",
      "o": "055 Firenze",
      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYWlfazJQSi1BWEpOTFlxb1lqSnFaUXdwM0dpWGFWenpVU2Y3QmdUMlV3QWNuenlHYmwzOVp4MGwwNExQQ3I1SkFMNWlGMTJlbnRyRGI2SkdtaXBFbHBscXpxSmg5djhtRXV6Wk5lX1pSbThPRzg0ZFQxNVNwRWMxU2c4UzdMSzZKTWhQVmpxWU9tdE80ODlwTVJFWU5ZZm1UUzJiTTd1eExWTzJFYXdWLVZ2MlpMVTZWemhFTi1ELUtWZw?oc=5",
@@ -324616,6 +324626,12 @@
      "o": "055 Firenze",
      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmIxTm5XaTU0b2ZzOElZY0VXLWZVUzV3eDF6UWZpM0VUZ2s4V2JUUXgtbi1PQmRPS2lLSkFuTEJqaHNxcVp0cEEyOFFrWVcyLWFsVFlUZkVMRm1renhFbEY1MGY3RkZCdUR1Yi1ieHQxakZhZlZ0WU92T2tCY2YzSDRaUmxXcTY1dzNxWTBfUEF3YzFhVzVqLU5NbDNoNURqOElFc3B0X3NTblR5SUV6NkJB?oc=5",
      "d": "2027-01-01"
+    },
+    {
+     "t": "Sciopero generale e mobilitazione internazionale, la tramvia di Firenze a servizio limitato",
+     "o": "055 Firenze",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMlF6cGNlYmpwQ1F6V1JkWERHU0I4YUN2YzJRVUZWOTNTS1Z0cEd4TWtHV01qNzZHNzZjem43ZVNQNTNLNEQ5d0xPTXR4Vjg4WG16ZG9QNWNVbEpmZW1GTFhoVnkwUFV0ZzhJbEVzbDFheTg5b0swRlR1TVhENEcyTjVoVklyOGFJQ0t4akZLTFlhUmVMNkxQeWRVRkN4WmlyNFZDOWJRNUhJNC1hZ194Q2VJSE43TE0tT2lGS3FZQzA?oc=5",
+     "d": "2027-01-02"
     }
    ],
    "terms": [
@@ -324691,6 +324707,50 @@
   {
    "d": "2026-12-31",
    "t": "Corteo",
+   "h": "Lavoro",
+   "r": "Toscana",
+   "l": "Firenze",
+   "a": "da verificare",
+   "x": "Primo Maggio di cortei: le iniziative dei sindacati nel fiorentino",
+   "m": [
+    "sindacat"
+   ],
+   "o": "Primo Maggio di cortei: le iniziative dei sindacati nel fiorentino    055 Firenze",
+   "s": [
+    303
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Primo Maggio di cortei: le iniziative dei sindacati nel fiorentino",
+     "o": "055 Firenze",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSDBSUDBRNnNwMVZ4YVp0MFYxbTNRTHdkZXdBV0xxeTFRbkJWVnNZLVl2UnBHN21Zc2tqTmxGYkJmWGkwTU90ZTJfMk1XVzhQcm5rTUdyWEd3N2VqRVBqcktVbFZtZ2Z5NzhqQXNCWHF6ZmtvWF9RRXhQa2FoM0xYWktUWndJU05zMWIyZDR1RjU5Vng4NFlSZkNLOW53MGFIbU9tZWVacm9JNEY0SmJRbzhqcGpVYzQ?oc=5",
+     "d": "2026-12-31"
+    }
+   ],
+   "terms": [
+    [
+     "iniziative sindacati",
+     "temi"
+    ],
+    [
+     "maggio",
+     "temi"
+    ],
+    [
+     "sindacat",
+     "temi"
+    ],
+    [
+     "sindacati fiorentino",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-31-primo-maggio-di-cortei-le-iniziative-dei-sindacat"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Corteo",
    "h": "Scuola e università",
    "r": "Toscana",
    "l": "Firenze",
@@ -324751,35 +324811,52 @@
   },
   {
    "d": "2026-12-31",
-   "t": "Corteo",
+   "t": "Occupazione",
    "h": "Lavoro",
    "r": "Toscana",
    "l": "Firenze",
-   "a": "da verificare",
-   "x": "Primo Maggio di cortei: le iniziative dei sindacati nel fiorentino",
+   "a": "lavoratori",
+   "x": "Aeroporto, dubbi dei lavoratori. Le richieste del sindacato Cub: \"Continuità occupazionale\"",
    "m": [
+    "lavorator",
     "sindacat"
    ],
-   "o": "Primo Maggio di cortei: le iniziative dei sindacati nel fiorentino    055 Firenze",
+   "o": "Aeroporto, dubbi dei lavoratori. Le richieste del sindacato Cub: \"Continuità occupazionale\"    La Nazione",
    "s": [
-    303
+    38
    ],
    "auto": true,
    "news": [
     {
-     "t": "Primo Maggio di cortei: le iniziative dei sindacati nel fiorentino",
-     "o": "055 Firenze",
-     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSDBSUDBRNnNwMVZ4YVp0MFYxbTNRTHdkZXdBV0xxeTFRbkJWVnNZLVl2UnBHN21Zc2tqTmxGYkJmWGkwTU90ZTJfMk1XVzhQcm5rTUdyWEd3N2VqRVBqcktVbFZtZ2Z5NzhqQXNCWHF6ZmtvWF9RRXhQa2FoM0xYWktUWndJU05zMWIyZDR1RjU5Vng4NFlSZkNLOW53MGFIbU9tZWVacm9JNEY0SmJRbzhqcGpVYzQ?oc=5",
+     "t": "Aeroporto, dubbi dei lavoratori. Le richieste del sindacato Cub: \"Continuità occupazionale\"",
+     "o": "La Nazione",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTi1UTkl4NXJwTGl1WWh2bVRRbEJTN25jVVZsQnpheFNxcVFwLUpsODlZZ2VVWmpVOU40OVpZSVNMYWtXVEhWWEhybG1ZTmdpVWFsTGpTN1YyVzQtcDdQN1JHbmIwcUFzN0g5V0pFZlczd0gzb19CaHZuRXczWnBNQmo1TUtLYUU?oc=5",
      "d": "2026-12-31"
     }
    ],
    "terms": [
     [
-     "iniziative sindacati",
+     "aeroporto",
      "temi"
     ],
     [
-     "maggio",
+     "continuità occupazionale",
+     "temi"
+    ],
+    [
+     "cub",
+     "attori"
+    ],
+    [
+     "dubbi",
+     "temi"
+    ],
+    [
+     "lavorator",
+     "temi"
+    ],
+    [
+     "richieste",
      "temi"
     ],
     [
@@ -324787,11 +324864,67 @@
      "temi"
     ],
     [
-     "sindacati fiorentino",
+     "sindacati",
      "temi"
     ]
    ],
-   "v": "e-2026-12-31-primo-maggio-di-cortei-le-iniziative-dei-sindacat"
+   "v": "e-2026-12-31-aeroporto-dubbi-dei-lavoratori-le-richieste-del-s"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Fabrizio Corona a teatro, il direttore protesta e si dimette: \"Avevo chiesto di cancellare l'evento\"",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Fabrizio Corona a teatro, il direttore protesta e si dimette: \"Avevo chiesto di cancellare l'evento\"    Today",
+   "s": [
+    66
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Fabrizio Corona a teatro, il direttore protesta e si dimette: \"Avevo chiesto di cancellare l'evento\"",
+     "o": "Today",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ21INHNFbG1VWTZNZzFyeG8zanVMTWJ0Q2JxVDVZa0kwNkVsMTk5eXktdDhDVHRLQmtLY053aFZCTy1Qb0ctTDVBdlF5QWd1OTIyR2haX25DZmppS1o1WFk5YWZFOUx6TXBTUGluR29mYS1NNXB0SGtqaTAtMWx0NVgtNGNJUk03ejdQNWdna2FrUUZGQkxhdGtR0gGaAUFVX3lxTE04eFRyZXo1OXYwY2NUZUIxSUEySTB1dnIwNER6OTI3aTU2cDF5dFBNem1zdHdfbmlYcnpqWTVQc2FyMUotTzZyMk1uYk8wUDFWZW5OM0JZRWotNnBVV1VDSnBXN2puOWhYUy02aG1aeTJVZlFRcXRiNGc5TE9LSEZwaE91bUY4UXVPRExTS1RkMTFKdE5RSzBweEE?oc=5",
+     "d": "2026-12-31"
+    }
+   ],
+   "terms": [
+    [
+     "avevo chiesto",
+     "temi"
+    ],
+    [
+     "cancellare l'evento",
+     "temi"
+    ],
+    [
+     "chiesto cancellare",
+     "temi"
+    ],
+    [
+     "corona teatro",
+     "temi"
+    ],
+    [
+     "dimette avevo",
+     "temi"
+    ],
+    [
+     "fabrizio corona",
+     "temi"
+    ],
+    [
+     "teatro direttore",
+     "temi"
+    ]
+   ],
+   "v": "e-2026-12-31-fabrizio-corona-a-teatro-il-direttore-protesta-e-"
   },
   {
    "d": "2026-12-31",
@@ -325346,7 +325479,7 @@
     {
      "t": "Il giallo dei furti a Villa Piacenza, allarme degli eredi a Fubine: “Temiamo occupazioni abusive”",
      "o": "La Stampa",
-     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTWFCdjUxSWZ5bmRBQm5QcUVod1dQVS14NmU0dVpycmNXTkY2QnE2eFctX19Td2stb3F2c2s5M09YTXJrTEpOajd5OGZhNWxWZWtQV1FwMldFb2hFVjR5T01jMFducWNUa3UySDdMM3d6S1NqR1dJQzBaQ3JSN2lQZUhKZUtUcnBxTXNxY1dpYW5XbEcxazhSUHJ6NGFRc2RuRldXaGZaaXJjTF9ucVltWTdR0gGyAUFVX3lxTE1NYUJ2NTFJZnluZEFCblBxRWh3V1BVLXg2ZTR1WnJyY1dORjZCcTZ4Vy1fX1N3ay1vcXZzazkzT1hNcmtMSk5qN3k4ZmE1bFZla1BXUXAyV0VvaEVWNHlPTWMwV25xY1RrdTJIN0wzd3pLU2pHV0lDMFpDclI3aVBlSEplS1RycHFNc3FjV2lhbldsRzFrOFJQcno0YVFzZG5GV1doZlppcmNMX25xWW1ZN1E?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdlVxWS1JUzAzRkhMeHMzU3VJTU1KOHVSVDlXLTh6N1FBT3NHcGFCSGlfZGQ3UWVxWDZ2bUJHWHlOODhnaDd6dFl6TjBkcTh2UXRiUEV0bTE3WVkyRmxZeWc1ZXJxbnhJdzVUX2x4T0JraXZyU3FmQ19JTmJkMmpxVk9DM2JMa0ExWmdVOVNreGNtZmRSM3FwN3owY3l5b2twMjBxZlgtX3BMdDls?oc=5",
      "d": "2027-01-01"
     }
    ],
@@ -325489,6 +325622,49 @@
     ]
    ],
    "v": "e-2027-01-01-procura-stato-israele-uso-granate-stordenti-in-pr"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "La manifestazione di protesta dei tifosi della Fiorentina",
+   "m": [
+    "da verificare"
+   ],
+   "o": "La manifestazione di protesta dei tifosi della Fiorentina    Il Resto del Carlino",
+   "s": [
+    37,
+    38
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "La manifestazione di protesta dei tifosi della Fiorentina",
+     "o": "Il Resto del Carlino",
+     "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRFB3ejlRSDJaYlJHNXJOX1dhSEtDcjVraFI3YTJMNXBodk00a1pxVDVDYjRxbUszTU1PYUoxcDdBX216WldGa1oxT3NDX1RheDhnWE9Bc1lJOHgxRThicDQ4OXh2Rkl6cWJid2xuWWczMU55UlVEekZwSS1GekZUd3NReTM1VjF2WmRFYzNvRjlIdlRYTEtDajUyTE5ESGR0SkF0VmRNbzFOQXpOS0E4?oc=5",
+     "d": "2027-01-01"
+    },
+    {
+     "t": "La manifestazione di protesta dei tifosi della Fiorentina",
+     "o": "La Nazione",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVlRHYWFyNFFKbDAtcmphVmJCY1haalNpNFBfUXk4UXIxMHpfMWgyWFY0V1kzS3JzSnlFVkVkNWZNMVBkc1ZabE53ME1xUFpjTHhVaTNqNEUySnVuR3cyalpzN1Y5cy1WLXFINWpjT3BsUmdISndYUTA0b1JJaFY2NlY1VFlHak1Yck94N2dRUlpaRXlsVjRwcjdLQWd3dw?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "fiorentina",
+     "temi"
+    ],
+    [
+     "tifosi",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-la-manifestazione-di-protesta-dei-tifosi-della-fi"
   },
   {
    "d": "2027-01-01",
@@ -325729,55 +325905,30 @@
   },
   {
    "d": "2027-01-01",
-   "t": "Occupazione",
-   "h": "Ambiente e territorio",
-   "r": "Puglia",
-   "l": "Bari",
+   "t": "Sciopero",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
    "a": "da verificare",
-   "x": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
+   "x": "Sciopero",
    "m": [
-    "ponte sullo stretto"
+    "da verificare"
    ],
-   "o": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"    La Gazzetta del Mezzogiorno",
+   "o": "Sciopero    Libero Quotidiano",
    "s": [
-    45
+    58
    ],
    "auto": true,
    "news": [
     {
-     "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
-     "o": "La Gazzetta del Mezzogiorno",
-     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObmM3aFB4bEpuMldXblhvSHdpVTZGbE1XZGFJMkdzczZpR2QwajlXWU1GR09wcmp5RUZqSnh4eEFmZ1ZKV2FhWk1ydFlsc1dzQUhrMUM5OHpnNGtFWWYxbkdIVGNSU1N1eXRWeFh3SWxWeVVLczE3Nm5fSC12YmcwZ3lNNU4tMVRzaVB5ZWdaZ1RfeWFIWmFkZnU5N2tTSEN1eG41d2NCbEtqMlVOX2p4Mzl6TkNCNGNLTW5SYXkxRU5DMkZUYXJ3ZEp6M2MxYVBwNzVJZks1UjZUOEE0bk5Ya21KRQ?oc=5",
+     "t": "Sciopero",
+     "o": "Libero",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDa3cxU1JmMVg2TWlZNWY0Rk5jaG1uQ0c3eWlCajBWWFNydm9sU0dkSTAtUkMyX2tQaWtvcnpQbnA4TXRHWFV5ZDZmUjlES0dMcFZrdXNpd2lyNzMx?oc=5",
      "d": "2027-01-01"
     }
    ],
-   "terms": [
-    [
-     "ciucci studi",
-     "temi"
-    ],
-    [
-     "confermano grandi",
-     "temi"
-    ],
-    [
-     "grandi benefici",
-     "temi"
-    ],
-    [
-     "ponte sullo stretto",
-     "temi"
-    ],
-    [
-     "stretto ciucci",
-     "temi"
-    ],
-    [
-     "studi confermano",
-     "temi"
-    ]
-   ],
-   "v": "e-2027-01-01-ponte-sullo-stretto-ciucci-studi-confermano-grand"
+   "terms": [],
+   "v": "e-2027-01-01-sciopero"
   },
   {
    "d": "2027-01-01",
@@ -325898,6 +326049,58 @@
     ]
    ],
    "v": "e-2027-01-01-protesta-sociale-archives"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Occupazione",
+   "h": "Ambiente e territorio",
+   "r": "Puglia",
+   "l": "Bari",
+   "a": "da verificare",
+   "x": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
+   "m": [
+    "ponte sullo stretto"
+   ],
+   "o": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"    La Gazzetta del Mezzogiorno",
+   "s": [
+    45
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
+     "o": "La Gazzetta del Mezzogiorno",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObmM3aFB4bEpuMldXblhvSHdpVTZGbE1XZGFJMkdzczZpR2QwajlXWU1GR09wcmp5RUZqSnh4eEFmZ1ZKV2FhWk1ydFlsc1dzQUhrMUM5OHpnNGtFWWYxbkdIVGNSU1N1eXRWeFh3SWxWeVVLczE3Nm5fSC12YmcwZ3lNNU4tMVRzaVB5ZWdaZ1RfeWFIWmFkZnU5N2tTSEN1eG41d2NCbEtqMlVOX2p4Mzl6TkNCNGNLTW5SYXkxRU5DMkZUYXJ3ZEp6M2MxYVBwNzVJZks1UjZUOEE0bk5Ya21KRQ?oc=5",
+     "d": "2027-01-01"
+    }
+   ],
+   "terms": [
+    [
+     "ciucci studi",
+     "temi"
+    ],
+    [
+     "confermano grandi",
+     "temi"
+    ],
+    [
+     "grandi benefici",
+     "temi"
+    ],
+    [
+     "ponte sullo stretto",
+     "temi"
+    ],
+    [
+     "stretto ciucci",
+     "temi"
+    ],
+    [
+     "studi confermano",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-01-ponte-sullo-stretto-ciucci-studi-confermano-grand"
   },
   {
    "d": "2027-01-01",
@@ -326396,6 +326599,441 @@
     ]
    ],
    "v": "e-2027-01-01-ccoo-chiama-45-000-fattorini-alla-seconda-giornat"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Italia",
+   "a": "da verificare",
+   "x": "Autostrade più care, scattano gli aumenti. Pedaggi su del 2,1%",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Il Mit dà il via libera. Su alcune tratte, come la Pedemontana, la crescita delle tariffe è anche più alta. Protestano le opposizioni",
+   "s": [
+    25
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Autostrade più care, scattano gli aumenti. Pedaggi su del 2,1%",
+     "o": "la Repubblica · Homepage",
+     "u": "https://www.repubblica.it/economia/2027/01/02/news/autostrade_pedaggi_rincari_primo_gennaio-425840528/",
+     "d": "2027-01-02"
+    }
+   ],
+   "terms": [
+    [
+     "aumenti",
+     "temi"
+    ],
+    [
+     "autostrade",
+     "temi"
+    ],
+    [
+     "care",
+     "temi"
+    ],
+    [
+     "scattano",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-02-autostrade-pi-care-scattano-gli-aumenti-pedaggi-s"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Piemonte",
+   "l": "Torino",
+   "a": "da verificare",
+   "x": "Guido Maria Brera: “Tolgono ai giovani la curiosità, ma chiamano terrorista chi protesta”",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Guido Maria Brera: “Tolgono ai giovani la curiosità, ma chiamano terrorista chi protesta”    La Stampa",
+   "s": [
+    29
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Guido Maria Brera: “Tolgono ai giovani la curiosità, ma chiamano terrorista chi protesta”",
+     "o": "La Stampa",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdEM1bDBid2dhQUFTWVh4YVMyT25JOVdrS3pJSnlBSkNRaUgtSlZHc3FhbW9GMmd1UEZLS2JWRDdxX3pCUFlDb29GMDlYenJBdHhXUVI0alRsRmgxRF96NExNTkx1cUlxVnpCMnYyR25TTWpzX0tvQ1dDSC1EenpRVklfVWtvbWpFcjVkSnUzSnlTOWpPUVZXUzVleTAza0lVWlpadUJMVVRhOVFoSDJlNTV3RFpCUQ?oc=5",
+     "d": "2027-01-02"
+    }
+   ],
+   "terms": [
+    [
+     "giovani",
+     "temi"
+    ],
+    [
+     "guido",
+     "temi"
+    ],
+    [
+     "maria",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-02-guido-maria-brera-tolgono-ai-giovani-la-curiosit-"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Occupazione",
+   "h": "Diritti e libertà",
+   "r": "Emilia-Romagna",
+   "l": "Bologna",
+   "a": "da verificare",
+   "x": "Feste e rave nell’area, un film già visto. L’occupazione e il tentato sgombero: 48 ore di tensione minuto per minuto",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Feste e rave nell’area, un film già visto. L’occupazione e il tentato sgombero: 48 ore di tensione minuto per minuto    Il Resto del Carlino",
+   "s": [
+    37
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Feste e rave nell’area, un film già visto. L’occupazione e il tentato sgombero: 48 ore di tensione minuto per minuto",
+     "o": "Il Resto del Carlino",
+     "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ0pGU3RQMTJ4aWxuV0wxaVA4bXBXTUFZb2F2cmtzSjBlMnk1Tll4YUtqd3JJMnZtUTNxTjZzdnFJbGs5R2RFLXdJWTNPdlQ1b19TTEZ0T3VCNjBOaGE4WktKMzRuVXh3ektURzIwUDhQaFhXU1RaUHNIRUEzUUNHZF9TZVAteWRnenc?oc=5",
+     "d": "2027-01-02"
+    }
+   ],
+   "terms": [
+    [
+     "feste",
+     "temi"
+    ],
+    [
+     "film",
+     "temi"
+    ],
+    [
+     "l'occupazione",
+     "temi"
+    ],
+    [
+     "minuto",
+     "temi"
+    ],
+    [
+     "nell'area",
+     "temi"
+    ],
+    [
+     "rave",
+     "temi"
+    ],
+    [
+     "sgombero",
+     "temi"
+    ],
+    [
+     "tensione",
+     "temi"
+    ],
+    [
+     "tentato",
+     "temi"
+    ],
+    [
+     "visto",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-02-feste-e-rave-nell-area-un-film-gi-visto-l-occupaz"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Emilia-Romagna",
+   "l": "Bologna",
+   "a": "da verificare",
+   "x": "La brutta sorpresa dei Comuni eliminati dalla lista dei montani. Gambini capo-popolo governa la protesta",
+   "m": [
+    "da verificare"
+   ],
+   "o": "La brutta sorpresa dei Comuni eliminati dalla lista dei montani. Gambini capo-popolo governa la protesta    Il Resto del Carlino",
+   "s": [
+    37
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "La brutta sorpresa dei Comuni eliminati dalla lista dei montani. Gambini capo-popolo governa la protesta",
+     "o": "Il Resto del Carlino",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQjZwTVBDQ0ZlNkR6cUxIN0dvZFI0MVRFR3RCTzNfaWNCY2JpZnNkN3Faa01ub0lIUS05WG82VjdCZzhHSTJWbmlSUEI1bUJJeDg4NDJVZEJSU2VuT0pKclJETm5jTmpZZVlEcmc0MkpHbTdOZEtvSG11RFF5ZDFPTEdvU2ktcjdRRldtTFI0dw?oc=5",
+     "d": "2027-01-02"
+    }
+   ],
+   "terms": [
+    [
+     "comuni",
+     "temi"
+    ],
+    [
+     "gambini",
+     "temi"
+    ],
+    [
+     "lista",
+     "temi"
+    ],
+    [
+     "montani",
+     "temi"
+    ],
+    [
+     "sorpresa",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-02-la-brutta-sorpresa-dei-comuni-eliminati-dalla-lis"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Sciopero",
+   "h": "Lavoro",
+   "r": "Toscana",
+   "l": "Firenze",
+   "a": "lavoratori",
+   "x": "Europoligrafico, lunedì è sciopero. Ventisei lavoratori a rischio esubero",
+   "m": [
+    "lavorator"
+   ],
+   "o": "Europoligrafico, lunedì è sciopero. Ventisei lavoratori a rischio esubero    La Nazione",
+   "s": [
+    38,
+    39
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Europoligrafico, lunedì è sciopero. Ventisei lavoratori a rischio esubero",
+     "o": "La Nazione",
+     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdldzc0hjb2V4OWVfZTdBcml5VWFaaHRuSzNXWFZPOG5HcVVZNkp2eWhvbXZ1c1BBZUM0cGxfUXdQVmpPUE90cTNBeW03WVA2bUhTU1pLbXo3Z1BUb2ZObVVRQ21leklyeFFqRDZDZnQyVEE2b1FzdUIyYzNtVUI2REp0SHljUW5hR2lFU1R3MzZyN1BNcGc?oc=5",
+     "d": "2027-01-02"
+    },
+    {
+     "t": "Sciopero all’Europoligrafico: è perugina la prima vertenza dell’anno in Umbria che termina nell’astensione dal lavoro per protesta",
+     "o": "Corriere dell'Umbria",
+     "u": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPNkUxTE9CTnBIOTBsYUlVQWdGX2pvQzhNcWhFWTdZUVRtMEp4RFhWNlRQWEVJcGk1LU5SUEU5eVFXaFVzalR3TGVWNEdHUXU1MWFrLUxJckxmSG5uZVZvOXNaZUx1Zk5DQzZsbi13VEJPUlhJQWlkYndiRXZjWlRSTXZwcVR5NDV3SEZJV29xTUlwRXIxYnVydGZIRHVsZHp3X24wUkdDX1BLWWFIZzV5ckRhaGx5ampFczE2aTlESnhWZG1rcDFtYUNoMjQwWE1NbDZmZnMtSkFuZjFIa0otLTZQOFdBcmxLMEMwaUR5bXBLRF9hUDU1c3ZsLWpyN1VtMFZNSDFpb2wtZklpYmE4ODBDYzlpdw?oc=5",
+     "d": "2027-01-02"
+    }
+   ],
+   "terms": [
+    [
+     "lavorator",
+     "temi"
+    ],
+    [
+     "lunedì",
+     "temi"
+    ],
+    [
+     "rischio",
+     "temi"
+    ],
+    [
+     "ventisei",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-02-europoligrafico-luned-sciopero-ventisei-lavorator"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Toscana",
+   "l": "Firenze",
+   "a": "da verificare",
+   "x": "Attività di Fornacette nel mirino dei ladri. Confcommercio chiede un presidio visibile: \"A tutela di chi rende viva la frazione\"",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Attività di Fornacette nel mirino dei ladri. Confcommercio chiede un presidio visibile: \"A tutela di chi rende viva la frazione\"    La Nazione",
+   "s": [
+    38
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Attività di Fornacette nel mirino dei ladri. Confcommercio chiede un presidio visibile: \"A tutela di chi rende viva la frazione\"",
+     "o": "La Nazione",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU3F2aU1uZHNYVHJLdFRDdThWdVFHV3FJVTFwV21YdXJiR0pRZ0FzczFuOWpqXzJvTVhDclN4OWo0NFBROUc1dGljNEdLNmc3SkdFendPd054WkVOSmZ6bk9TR0tXVGFGdS1aOUhQUjZBdmp5THV6ZnRjalVGcUNUbXVXTmlfZWhpSVRidkNB?oc=5",
+     "d": "2027-01-02"
+    }
+   ],
+   "terms": [
+    [
+     "attività",
+     "temi"
+    ],
+    [
+     "chiede",
+     "temi"
+    ],
+    [
+     "confcommercio",
+     "temi"
+    ],
+    [
+     "ladri",
+     "temi"
+    ],
+    [
+     "mirino",
+     "temi"
+    ],
+    [
+     "rende",
+     "temi"
+    ],
+    [
+     "tutela",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-02-attivit-di-fornacette-nel-mirino-dei-ladri-confco"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Occupazione",
+   "h": "Lavoro",
+   "r": "Toscana",
+   "l": "Firenze",
+   "a": "da verificare",
+   "x": "Cassa integrazione, niente proroga. Ora 35 dipendenti di PayCare sono senza occupazione e sussidi",
+   "m": [
+    "cassa integrazione"
+   ],
+   "o": "Cassa integrazione, niente proroga. Ora 35 dipendenti di PayCare sono senza occupazione e sussidi    La Nazione",
+   "s": [
+    38
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Cassa integrazione, niente proroga. Ora 35 dipendenti di PayCare sono senza occupazione e sussidi",
+     "o": "La Nazione",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZy1LVUhGSEt3U2tlWnRGNEk1d2ZUWGtJdTctSzhXWEcyOTdLVE9EOXhIQ1JKREpQM3lZYmNIenp2QXFhNm9KQ1l5dFFCY3FRNVktR2puSjV1YWdqbmNQUmlCTWVadldJRnpUR3BMY0ZxWmNPTy1iTzhnSUY5MWMxbnprQ1F2ZjJWamp1dWdR?oc=5",
+     "d": "2027-01-02"
+    }
+   ],
+   "terms": [
+    [
+     "cassa integrazione",
+     "temi"
+    ],
+    [
+     "dipendenti",
+     "temi"
+    ],
+    [
+     "niente",
+     "temi"
+    ],
+    [
+     "proroga",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-02-cassa-integrazione-niente-proroga-ora-35-dipenden"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Occupazione",
+   "h": "Ambiente e territorio",
+   "r": "Puglia",
+   "l": "Bari",
+   "a": "da verificare",
+   "x": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
+   "m": [
+    "ponte sullo stretto"
+   ],
+   "o": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"    La Gazzetta del Mezzogiorno",
+   "s": [
+    45
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
+     "o": "La Gazzetta del Mezzogiorno",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVkE2MlFhZ0tHSzJScmdnMldoczdzS2daUWhIWFE1dElnOXBFUDVhb1FiVHkxNlIzYTZTY083cE9CZ1VnQlRYM2h3THN1R21OOUVyeHk3ZjVWbVhsT09GdDdnbnZDX0RialJCMVF2dHZsczZQb09jcUM4WG5ibEU4czB5WGRCTWZRYnlyT3BwSHJPdnV0bi1VS09YMEJ3WG9JTE1USHJpMTdmM3U5SnRUU2x4TzZCem10S3B4cUtFRndoN0RCeW9TdC1DU0pkTEdvcDN5M3p5bzBwVUxhSHpfWkZ0NA?oc=5",
+     "d": "2027-01-02"
+    }
+   ],
+   "terms": [
+    [
+     "ciucci studi",
+     "temi"
+    ],
+    [
+     "confermano grandi",
+     "temi"
+    ],
+    [
+     "grandi benefici",
+     "temi"
+    ],
+    [
+     "ponte sullo stretto",
+     "temi"
+    ],
+    [
+     "stretto ciucci",
+     "temi"
+    ],
+    [
+     "studi confermano",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-02-ponte-sullo-stretto-ciucci-studi-confermano-grand"
+  },
+  {
+   "d": "2027-01-02",
+   "t": "Manifestazione",
+   "h": "Diritti e libertà",
+   "r": "Nazionale",
+   "l": "Cuba",
+   "a": "da verificare",
+   "x": "Attacco Usa a Cuba, oggi la manifestazione davanti a Camp Darby: \"Feroce accanimento\"",
+   "m": [
+    "da verificare"
+   ],
+   "o": "Attacco Usa a Cuba, oggi la manifestazione davanti a Camp Darby: \"Feroce accanimento\"    LivornoToday",
+   "s": [
+    414
+   ],
+   "auto": true,
+   "news": [
+    {
+     "t": "Attacco Usa a Cuba, oggi la manifestazione davanti a Camp Darby: \"Feroce accanimento\"",
+     "o": "LivornoToday",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjBhdUZ3WkJxWXhWaDBneFJ2TmQyZkQyS2JYc3BDX2VPUUt4dm1OSWphanpFQ3RMVlB4ZVdDVWxtMzRyYk1fem96aVRzZThDSlpMUS1PRDNGeWQtZldqcVRXYm9JaVN5dFZnS0otUUtHM0MxVWtGcEtiVXlnMDQ0R1dHQ3JvbWNnZHR1Qm1DNjY?oc=5",
+     "d": "2027-01-02"
+    }
+   ],
+   "terms": [
+    [
+     "attacco cuba",
+     "temi"
+    ]
+   ],
+   "v": "e-2027-01-02-attacco-usa-a-cuba-oggi-la-manifestazione-davanti"
   },
   {
    "d": "2027-01-03",
